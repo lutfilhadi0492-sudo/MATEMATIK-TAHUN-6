@@ -42,3 +42,41 @@ jobs:
         with:
           name: 4RaisyaAdelia-Android-APK
           path: android/app/build/outputs/apk/debug/app-debug.apk
+            build-ios:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Initialize Capacitor & Add iOS
+        run: |
+          mkdir -p www
+          rsync -av --exclude='www' --exclude='.git' --exclude='.github' ./ www/
+          npm init -y
+          npm install @capacitor/core@6 @capacitor/cli@6 @capacitor/ios@6
+          npx cap init "4RaisyaAdelia" "com.lutfilhadi.raisyaadelia" --web-dir="www"
+          npx cap add ios
+
+      - name: Build Unsigned iOS IPA
+        run: |
+          cd ios/App
+          xcodebuild -project App.xcodeproj \
+            -scheme App \
+            -configuration Release \
+            -sdk iphoneos \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+          mkdir -p Payload
+          cp -r build/Release-iphoneos/App.app Payload/
+          zip -r ../../4RaisyaAdelia-iOS-unsigned.ipa Payload
+
+      - name: Upload iOS IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: 4RaisyaAdelia-iOS-IPA
+          path: 4RaisyaAdelia-iOS-unsigned.ipa
+
