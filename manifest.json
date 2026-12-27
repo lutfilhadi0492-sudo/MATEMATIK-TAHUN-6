@@ -1,0 +1,16 @@
+{
+  "name": "4RaisyaAdelia",
+  "short_name": "4RaisyaAdelia",
+  "start_url": "/4RAISYAADELIA/",
+  "scope": "/4RAISYAADELIA/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
