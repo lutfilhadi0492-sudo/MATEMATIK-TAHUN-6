@@ -107,24 +107,29 @@ function renderExamDiagram(v) {
       </div>`;
   }
 
-  // 4. BULATAN: PUSAT, JEJARI & DIAMETER (Tajuk 6)
+   // 4. BULATAN LENGKAP: PUSAT O, LILITAN, JEJARI & DIAMETER (Tajuk 6, m/s 186-189)
   if (v.type === "circle") {
-    const rLabel = v.radius ? `Jejari = ${v.radius}` : (v.diameter ? `Diameter = ${v.diameter}` : "Jejari (r)");
-    const isDia = Boolean(v.diameter);
+    const p1 = v.p1 || "P", p2 = v.p2 || "Q", p3 = v.p3 || "T";
+    const infoTxt = v.info || "Diameter = 2 × Jejari";
     return `
       <div class="exam-diagram">
-        <svg width="240" height="165" viewBox="0 0 240 165">
-          <circle cx="120" cy="80" r="58" fill="#eff6ff" stroke="#0f172a" stroke-width="2.2"/>
-          <circle cx="120" cy="80" r="4" fill="#dc2626"/>
-          <text x="120" y="70" fill="#dc2626" font-size="11" font-weight="bold" text-anchor="middle">O</text>
-          ${isDia
-            ? `<line x1="62" y1="80" x2="178" y2="80" stroke="#1d4ed8" stroke-width="2.2"/>`
-            : `<line x1="120" y1="80" x2="178" y2="80" stroke="#1d4ed8" stroke-width="2.2"/>`}
-          <text x="148" y="96" fill="#1d4ed8" font-size="11" font-weight="bold" text-anchor="middle">${rLabel}</text>
+        <svg width="290" height="175" viewBox="0 0 290 175">
+          <circle cx="135" cy="85" r="60" fill="#e0f2fe" stroke="#0f172a" stroke-width="2.4"/>
+          <line x1="75" y1="85" x2="195" y2="85" stroke="#dc2626" stroke-width="2.4"/>
+          <text x="65" y="89" fill="#dc2626" font-size="11" font-weight="bold">${p1}</text>
+          <text x="203" y="89" fill="#dc2626" font-size="11" font-weight="bold">${p2}</text>
+          <line x1="135" y1="85" x2="177" y2="43" stroke="#1d4ed8" stroke-width="2.4"/>
+          <text x="184" y="39" fill="#1d4ed8" font-size="11" font-weight="bold">${p3}</text>
+          <circle cx="135" cy="85" r="4.5" fill="#0f172a"/>
+          <text x="135" y="101" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">O</text>
+          <text x="238" y="45" fill="#0f172a" font-size="9.5" font-weight="bold" text-anchor="middle">Lilitan</text>
+          <text x="238" y="57" fill="#0f172a" font-size="9.5" font-weight="bold" text-anchor="middle">Bulatan</text>
+          <text x="135" y="163" fill="#1e3a8a" font-size="10.5" font-weight="bold" text-anchor="middle">${infoTxt}</text>
         </svg>
-        <div class="diagram-caption">${v.caption || "Rajah Bulatan berpusat di O"}</div>
+        <div class="diagram-caption">${v.caption || "Rajah Bulatan berpusat di O (Buku Teks m/s 186-189)"}</div>
       </div>`;
   }
+
   // 5. CARTA PAI (Tajuk 8)
   if (v.type === "pie") {
     const slices = v.slices || [];
