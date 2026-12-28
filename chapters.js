@@ -2666,7 +2666,6 @@ const CHAPTERS = [
       }
     ]
   },
-];
   {
     id: "t6_bab8",
     title: "Tajuk 8: Pengurusan Data dan Kebolehjadian",
@@ -2676,234 +2675,216 @@ const CHAPTERS = [
         visual: {
           type: "pie",
           slices: [
-            { label: "Bas (40%)", short: "40%", pct: 40 },
-            { label: "Kereta (30%)", short: "30%", pct: 30 },
-            { label: "Basikal (20%)", short: "20%", pct: 20 },
-            { label: "Jalan Kaki (10%)", short: "10%", pct: 10 }
+            { label: "Merah: 8 (180°)", short: "180°", deg: 180 },
+            { label: "Hijau: 4 (90°)", short: "90°", deg: 90 },
+            { label: "Biru: 2 (45°)", short: "45°", deg: 45 },
+            { label: "Kuning: 2 (45°)", short: "45°", deg: 45 }
           ],
-          caption: "Nota Bergambar 1: Carta Pai Cara Murid ke Sekolah (Jumlah = 200 orang)"
+          caption: "Nota Bergambar 1: Carta Pai Warna Guli (Buku Teks m/s 215)"
         },
-        question: "Carta pai di atas menunjukkan cara 200 orang murid datang ke sekolah. Berapakah bilangan murid yang menaiki BAS?",
-        steps: [
-          "Lihat petunjuk pada carta pai: Bas mewakili 40% daripada keseluruhan bulatan (100%).",
-          "Darabkan peratusan dengan jumlah murid: 40% × 200.",
-          "(40/100) × 200 = 40 × 2 = 80 orang murid."
-        ],
-        options: ["40 orang", "60 orang", "80 orang", "100 orang"],
-        answer: 2,
-        explanation: "40% × 200 = 80 orang murid."
-      },
-      {
-        sp: "8.1.1",
-        visual: {
-          type: "pie",
-          slices: [
-            { label: "Merah (35%)", short: "35%", pct: 35 },
-            { label: "Biru (25%)", short: "25%", pct: 25 },
-            { label: "Hijau (25%)", short: "25%", pct: 25 },
-            { label: "Kuning (?%)", short: "?%", pct: 15 }
-          ],
-          caption: "Nota Bergambar 2: Mencari Peratusan Bahagian yang Tidak Dinyatakan (Jumlah = 100%)"
-        },
-        question: "Carta pai menunjukkan rumah sukan 120 orang murid: Merah (35%), Biru (25%), Hijau (25%) dan selebihnya Kuning. Hitung bilangan murid Rumah Kuning.",
-        steps: [
-          "Satu bulatan penuh carta pai bersamaan 100%.",
-          "Cari peratus Rumah Kuning: 100% - (35% + 25% + 25%) = 100% - 85% = 15%.",
-          "Hitung bilangan murid: 15% × 120 = (15/100) × 120 = 18 orang."
-        ],
-        options: ["15 orang", "18 orang", "20 orang", "24 orang"],
-        answer: 1,
-        explanation: "Peratus Kuning = 15%. Bilangan murid = 15% × 120 = 18 orang."
-      },
-      {
-        sp: "8.1.1",
-        visual: {
-          type: "pie",
-          slices: [
-            { label: "Nasi Lemak (50%)", short: "180°", pct: 50 },
-            { label: "Mi Goreng (25%)", short: "90°", pct: 25 },
-            { label: "Roti Canai (25%)", short: "90°", pct: 25 }
-          ],
-          caption: "Nota Bergambar 3: Sudut Sektor pada Carta Pai (Bulatan Penuh = 360°)"
-        },
-        question: "Satu bulatan penuh carta pai mempunyai sudut 360°. Jika sektor Mi Goreng mewakili 1/4 daripada bulatan (25%), berapakah sudut sektornya?",
+        question: "Carta pai menunjukkan bilangan 16 biji guli: Merah (180°), Hijau (90°), Biru (45°) dan Kuning (45°). Berapakah pecahan bagi guli MERAH daripada jumlah guli?",
         steps: [
           "Sudut satu bulatan penuh ialah 360°.",
-          "1/4 daripada 360° = 360° ÷ 4 = 90° (sudut tegak).",
-          "Manakala separuh bulatan (50%) = 180°."
+          "Guli merah mempunyai sudut 180°, iaitu separuh bulatan: 180° / 360° = 1/2.",
+          "Bilangan guli merah = 1/2 × 16 = 8 biji."
         ],
-        options: ["45°", "90°", "120°", "180°"],
-        answer: 1,
-        explanation: "25% (1/4) daripada 360° = 90°."
-      },
-      {
-        sp: "8.1.1",
-        visual: {
-          type: "bar",
-          items: [
-            { label: "Isnin", val: 30 },
-            { label: "Selasa", val: 45 },
-            { label: "Rabu", val: 25 },
-            { label: "Khamis", val: 50 }
-          ],
-          caption: "Nota Bergambar 4: Carta Palang Jualan Buku Latihan"
-        },
-        question: "Berdasarkan carta palang di atas, hitung BEZA antara jualan buku pada hari Khamis dengan hari Rabu.",
-        steps: [
-          "Baca nilai palang tertinggi (Khamis) = 50 buah.",
-          "Baca nilai palang terendah (Rabu) = 25 buah.",
-          "Beza = 50 - 25 = 25 buah buku."
-        ],
-        options: ["15 buah", "20 buah", "25 buah", "30 buah"],
+        options: ["1/8", "1/4", "1/2", "3/4"],
         answer: 2,
-        explanation: "50 - 25 = 25 buah buku."
+        explanation: "180° daripada 360° ialah 1/2 (separuh bulatan), mewakili 8 biji guli."
       },
       {
         sp: "8.1.1",
         visual: {
-          type: "bar_model",
-          topLabel: "Min (Purata) = Jumlah Semua Nilai ÷ Bilangan Data",
-          part1: "Data: 12, 15, 18, 15 → Jumlah = 60",
-          part2: "Min = 60 ÷ 4 = 15",
-          splitPct: 55,
-          formula: "Mod = Paling kerap | Median = Nilai tengah (susun menaik) | Min = Purata",
-          caption: "Nota Bergambar 5: Rumus Mod, Median, Min dan Julat"
+          type: "pie",
+          slices: [
+            { label: "Serangga: 20 (180°)", short: "180°", deg: 180 },
+            { label: "Burung: 10 (90°)", short: "90°", deg: 90 },
+            { label: "Bunga: ? (45°)", short: "45°", deg: 45 },
+            { label: "Tumbuhan: ? (45°)", short: "45°", deg: 45 }
+          ],
+          caption: "Nota Bergambar 2: Koleksi Setem (Buku Teks m/s 214)"
         },
-        question: "Diberi set data markah kuiz: 12, 15, 18, 15. Hitung nilai MIN (purata) bagi data tersebut.",
+        question: "Dalam carta pai Koleksi Setem di atas, sudut 90° mewakili 10 setem burung. Berapakah bilangan setem BUNGA yang diwakili oleh sudut 45°?",
         steps: [
-          "Jumlahkan semua nilai data: 12 + 15 + 18 + 15 = 60.",
-          "Bahagikan dengan bilangan data (4 nombor): 60 ÷ 4 = 15.",
-          "Nilai Min = 15 (dan Mod juga 15 kerana muncul 2 kali)."
+          "Bandingkan sudut: 45° ialah separuh daripada 90° (90° ÷ 2 = 45°).",
+          "Jika 90° = 10 setem burung, maka 45° = 10 ÷ 2 = 5 setem.",
+          "Bilangan setem bunga = 5 keping."
         ],
-        options: ["14", "15", "16", "18"],
+        options: ["4", "5", "8", "10"],
         answer: 1,
-        explanation: "Min = (12 + 15 + 18 + 15) ÷ 4 = 60 ÷ 4 = 15."
+        explanation: "45° adalah separuh daripada 90°, jadi bilangan setem bunga ialah 10 ÷ 2 = 5."
+      },
+      {
+        sp: "8.1.1",
+        visual: {
+          type: "pie",
+          slices: [
+            { label: "Strawberi: 12 (180°)", short: "180°", deg: 180 },
+            { label: "Vanila: 6 (90°)", short: "90°", deg: 90 },
+            { label: "Coklat: ? (45°)", short: "45°", deg: 45 },
+            { label: "Kacang: ? (45°)", short: "45°", deg: 45 }
+          ],
+          caption: "Nota Bergambar 3: Perisa Donat Kegemaran 24 Orang Murid (Buku Teks m/s 216)"
+        },
+        question: "Carta pai menunjukkan perisa donat kegemaran 24 orang murid. Donat coklat dan kacang masing-masing bersudut 45°. Berapakah bilangan murid yang menggemari donat COKLAT?",
+        steps: [
+          "45° daripada 360° bersamaan pecahan 1/8 bulatan (360° ÷ 45° = 8 bahagian).",
+          "Jumlah murid = 24 orang.",
+          "Bilangan murid gemar coklat = 1/8 × 24 = 3 orang."
+        ],
+        options: ["2 orang", "3 orang", "4 orang", "6 orang"],
+        answer: 1,
+        explanation: "45° = 1/8 bulatan. 1/8 × 24 orang murid = 3 orang."
+      },
+      {
+        sp: "8.1.1",
+        visual: {
+          type: "pie",
+          slices: [
+            { label: "Gred A: 22 orang (90°)", short: "90°", deg: 90 },
+            { label: "Gred B (180°)", short: "180°", deg: 180 },
+            { label: "Gred C (45°)", short: "45°", deg: 45 },
+            { label: "Gred D (45°)", short: "45°", deg: 45 }
+          ],
+          caption: "Nota Bergambar 4: Soalan Cerdas Minda — Pencapaian Gred Ujian (Buku Teks m/s 217)"
+        },
+        question: "Carta pai menunjukkan pencapaian gred ujian Matematik. Diberi 22 orang murid mendapat Gred A yang diwakili sudut 90°. Hitung JUMLAH MURID yang mengambil ujian itu.",
+        steps: [
+          "Sudut 90° bersamaan 1/4 daripada satu bulatan penuh (360° ÷ 90° = 4).",
+          "Jika 1/4 bulatan = 22 orang murid, maka 1 bulatan penuh = 4 × 22 orang.",
+          "Jumlah murid = 88 orang."
+        ],
+        options: ["44 orang", "66 orang", "88 orang", "90 orang"],
+        answer: 2,
+        explanation: "90° = 1/4 bulatan = 22 orang. Jumlah keseluruhan = 22 × 4 = 88 orang."
+      },
+      {
+        sp: "8.1.1",
+        visual: {
+          type: "pie",
+          slices: [
+            { label: "Nasi Lemak: 32 (180°)", short: "180°", deg: 180 },
+            { label: "Nasi Goreng: 16 (90°)", short: "90°", deg: 90 },
+            { label: "Mi Goreng: 8 (45°)", short: "45°", deg: 45 },
+            { label: "Lontong: 8 (45°)", short: "45°", deg: 45 }
+          ],
+          caption: "Nota Bergambar 5: Makanan Kegemaran 64 Kanak-kanak (Buku Teks m/s 219)"
+        },
+        question: "Berdasarkan carta pai makanan kegemaran 64 orang kanak-kanak, makanan manakah yang merupakan MOD (paling digemari)?",
+        steps: [
+          "Dalam carta pai, sektor yang paling besar sudutnya mewakili MOD.",
+          "Nasi lemak mempunyai sudut terbesar iaitu 180° (32 orang).",
+          "Maka, mod ialah Nasi lemak."
+        ],
+        options: ["Nasi lemak", "Mi goreng", "Nasi goreng", "Lontong"],
+        answer: 0,
+        explanation: "Nasi lemak mempunyai sektor terbesar (180° = 32 orang), menjadikannya mod."
       },
       {
         sp: "8.2.1",
         visual: {
           type: "bar_model",
-          topLabel: "Skala Kebolehjadian: Pasti → Kemungkinan Besar → Sama Kemungkinan → Kemungkinan Kecil → Mustahil",
-          part1: "Mustahil (0%): Tidak mungkin berlaku",
-          part2: "Pasti (100%): Tetap akan berlaku",
-          splitPct: 50,
-          formula: "5 Tahap Kebolehjadian dalam Matematik Tahun 6",
-          caption: "Nota Bergambar 6: Lima Tahap Kebolehjadian Suatu Peristiwa"
+          topLabel: "Skala Kebolehjadian (Buku Teks m/s 220)",
+          part1: "Tidak Mungkin Berlaku: MUSTAHIL",
+          part2: "Mungkin Berlaku: Kecil → Sama → Besar → Pasti",
+          splitPct: 35,
+          formula: "5 tahap: Mustahil | Kecil | Sama | Besar | Pasti",
+          caption: "Nota Bergambar 6: Carta 5 Tahap Kebolehjadian (Buku Teks m/s 220)"
         },
-        question: "Sebuah kotak hanya mengandungi 10 biji guli MERAH. Apakah kebolehjadian mengambil sebiji guli BIRU dari kotak itu?",
+        question: "Peristiwa: 'Penyu memanjat pokok.' Berdasarkan buku teks m/s 220, apakah kebolehjadian peristiwa ini?",
         steps: [
-          "Kotak itu hanya ada guli merah dan langsung tiada guli biru.",
-          "Peristiwa mendapat guli biru tidak mungkin berlaku sama sekali.",
+          "Penyu tidak mempunyai kaki yang boleh memanjat pokok, jadi peristiwa ini tidak mungkin berlaku.",
+          "Peristiwa yang langsung tidak mungkin berlaku mempunyai kebolehjadian MUSTAHIL.",
+          "Jawapan = Mustahil."
+        ],
+        options: ["Pasti", "Kemungkinan besar", "Kemungkinan kecil", "Mustahil"],
+        answer: 3,
+        explanation: "Penyu tidak boleh memanjat pokok, maka peristiwa itu Mustahil berlaku."
+      },
+      {
+        sp: "8.2.2",
+        visual: {
+          type: "bar_model",
+          topLabel: "Peristiwa: Anak itik menetas daripada telur ayam (Buku Teks m/s 221)",
+          part1: "Sebab: Anak ayam menetas daripada telur ayam",
+          part2: "Kebolehjadian = MUSTAHIL",
+          splitPct: 55,
+          formula: "Tidak mungkin berlaku = Mustahil",
+          caption: "Nota Bergambar 7: Menyatakan Sebab Kebolehjadian (Buku Teks m/s 221)"
+        },
+        question: "Apakah kebolehjadian bagi peristiwa 'Anak itik menetas daripada telur ayam'?",
+        steps: [
+          "Telur ayam hanya akan menetas menjadi anak ayam, bukan anak itik.",
+          "Peristiwa ini tidak mungkin berlaku.",
           "Maka, kebolehjadiannya ialah MUSTAHIL."
         ],
-        options: [
-          "Pasti",
-          "Kemungkinan besar",
-          "Kemungkinan kecil",
-          "Mustahil"
-        ],
-        answer: 3,
-        explanation: "Tiada guli biru di dalam kotak, maka peristiwa itu Mustahil berlaku."
+        options: ["Mustahil", "Kemungkinan kecil", "Sama kemungkinan", "Pasti"],
+        answer: 0,
+        explanation: "Mustahil kerana anak ayam menetas daripada telur ayam, bukan anak itik."
       },
       {
-        sp: "8.2.1",
+        sp: "8.2.2",
         visual: {
           type: "bar_model",
-          topLabel: "1 Tahun = 12 Bulan (Januari hingga Disember)",
-          part1: "Selepas bulan Mac ialah bulan April",
-          part2: "Kebenaran fakta = 100% berlaku",
+          topLabel: "Campuran Cat: Warna Biru melebihi Warna Kuning (Buku Teks m/s 221)",
+          part1: "Biru + Kuning = Hijau",
+          part2: "Biru lebih banyak → Warna Hijau Tua (Kemungkinan Besar)",
           splitPct: 50,
-          formula: "Peristiwa yang sentiasa benar = PASTI",
-          caption: "Nota Bergambar 7: Kebolehjadian 'Pasti'"
+          formula: "Warna biru dicampurkan melebihi warna kuning = Kemungkinan Besar",
+          caption: "Nota Bergambar 8: Eksperimen Warna Hijau Tua (Buku Teks m/s 221)"
         },
-        question: "Apakah kebolehjadian bahawa bulan selepas bulan Julai ialah bulan Ogos?",
+        question: "Zaki mencampurkan cat warna biru melebihi cat warna kuning. Apakah kebolehjadian warna hijau tua terhasil?",
         steps: [
-          "Dalam kalendar, selepas bulan Julai sentiasa bulan Ogos.",
-          "Peristiwa ini 100% benar dan tidak akan berubah.",
-          "Maka, kebolehjadiannya ialah PASTI."
-        ],
-        options: [
-          "Mustahil",
-          "Kemungkinan kecil",
-          "Sama kemungkinan",
-          "Pasti"
-        ],
-        answer: 3,
-        explanation: "Selepas Julai sentiasa Ogos, maka peristiwa ini Pasti berlaku."
-      },
-      {
-        sp: "8.2.1",
-        visual: {
-          type: "bar_model",
-          topLabel: "Lambungan Duit Syiling Adil (2 Permukaan: Kepala & Bunga)",
-          part1: "Kepala (1 peluang = 50%)",
-          part2: "Bunga (1 peluang = 50%)",
-          splitPct: 50,
-          formula: "Bilangan peluang sama banyak (50% vs 50%) = SAMA KEMUNGKINAN",
-          caption: "Nota Bergambar 8: Kebolehjadian 'Sama Kemungkinan'"
-        },
-        question: "Sekeping duit syiling adil dilambung sekali. Apakah kebolehjadian untuk mendapat permukaan 'Kepala'?",
-        steps: [
-          "Duit syiling mempunyai 2 permukaan sahaja: Kepala dan Bunga.",
-          "Peluang mendapat Kepala (1) adalah sama dengan peluang mendapat Bunga (1).",
-          "Maka, kebolehjadiannya ialah SAMA KEMUNGKINAN."
-        ],
-        options: [
-          "Pasti",
-          "Kemungkinan besar",
-          "Sama kemungkinan",
-          "Kemungkinan kecil"
-        ],
-        answer: 2,
-        explanation: "Kedua-dua permukaan mempunyai peluang yang sama rata (1 daripada 2), iaitu Sama Kemungkinan."
-      },
-      {
-        sp: "8.2.1",
-        visual: {
-          type: "bar_model",
-          topLabel: "Jumlah Bola dalam Beg = 10 biji (8 Merah, 2 Kuning)",
-          part1: "Bola Merah: 8 biji (Majoriti / Lebih banyak)",
-          part2: "Bola Kuning: 2 biji (Minoriti)",
-          splitPct: 80,
-          formula: "Bilangan jauh lebih banyak (tetapi bukan semua) = KEMUNGKINAN BESAR",
-          caption: "Nota Bergambar 9: Kebolehjadian 'Kemungkinan Besar'"
-        },
-        question: "Sebuah beg mengandungi 8 biji bola merah dan 2 biji bola kuning. Apakah kebolehjadian mengeluarkan sebiji bola MERAH secara rawak?",
-        steps: [
-          "Bilangan bola merah (8) jauh lebih banyak daripada bola kuning (2).",
-          "Namun ia bukan 'Pasti' kerana masih ada 2 biji bola kuning.",
+          "Campuran warna biru dan kuning menghasilkan warna hijau.",
+          "Apabila warna biru lebih banyak daripada kuning, warna hijau tua mungkin berlaku dengan peluang tinggi.",
           "Maka, kebolehjadiannya ialah KEMUNGKINAN BESAR."
         ],
-        options: [
-          "Pasti",
-          "Kemungkinan besar",
-          "Sama kemungkinan",
-          "Kemungkinan kecil"
+        options: ["Mustahil", "Kemungkinan kecil", "Kemungkinan besar", "Pasti"],
+        answer: 2,
+        explanation: "Kemungkinan besar kerana warna biru dicampurkan melebihi warna kuning."
+      },
+      {
+        sp: "8.2.2",
+        visual: {
+          type: "bar_model",
+          topLabel: "Lambungan Duit Syiling Adil (Kepala vs Bunga)",
+          part1: "Kepala (1/2 = 50%)",
+          part2: "Bunga (1/2 = 50%)",
+          splitPct: 50,
+          formula: "Bilangan kesudahan sama banyak = SAMA KEMUNGKINAN",
+          caption: "Nota Bergambar 9: Peristiwa 'Sama Kemungkinan'"
+        },
+        question: "Sekeping duit syiling adil dilambung sekali. Apakah kebolehjadian mendapat permukaan 'Bunga'?",
+        steps: [
+          "Duit syiling mempunyai 2 permukaan yang sama saiz (Kepala dan Bunga).",
+          "Peluang kedua-duanya adalah sama rata (1 daripada 2).",
+          "Maka, kebolehjadiannya ialah SAMA KEMUNGKINAN."
         ],
-        answer: 1,
-        explanation: "Bola merah lebih banyak (8 daripada 10), tetapi masih ada bola kuning, jadi Kemungkinan Besar."
+        options: ["Pasti", "Kemungkinan besar", "Sama kemungkinan", "Kemungkinan kecil"],
+        answer: 2,
+        explanation: "Peluang mendapat Kepala atau Bunga adalah sama banyak, iaitu Sama Kemungkinan."
       },
       {
         sp: "8.3.1",
         visual: {
           type: "pie",
           slices: [
-            { label: "Sains (45%)", short: "45%", pct: 45 },
-            { label: "Matematik (30%)", short: "30%", pct: 30 },
-            { label: "Bahasa Melayu (15%)", short: "15%", pct: 15 },
-            { label: "Sejarah (10%)", short: "10%", pct: 10 }
+            { label: "Sekolah S (180°)", short: "180°", deg: 180 },
+            { label: "Sekolah Q (90°)", short: "90°", deg: 90 },
+            { label: "Sekolah P: 3 orang (45°)", short: "45°", deg: 45 },
+            { label: "Sekolah R (45°)", short: "45°", deg: 45 }
           ],
-          caption: "Nota Bergambar 10: Penyelesaian Masalah Carta Pai (Jumlah = 80 murid)"
+          caption: "Nota Bergambar 10: Soalan Celik Minda No. 2 — Peserta Olahraga (Buku Teks m/s 219)"
         },
-        question: "Carta pai menunjukkan subjek kegemaran 80 orang murid. Hitung BEZA bilangan murid yang meminati Sains (45%) dengan Sejarah (10%).",
+        question: "Carta pai menunjukkan bilangan peserta olahraga 4 buah sekolah. Jika bilangan peserta Sekolah P (45°) ialah 3 orang, hitung BEZA peserta antara Sekolah S (180°) dengan Sekolah P (45°).",
         steps: [
-          "Cari beza peratus dahulu: 45% - 10% = 35%.",
-          "Darabkan 35% dengan jumlah murid (80): (35/100) × 80.",
-          "35 × 0.8 = 28 orang murid."
+          "Sudut 45° = 3 orang peserta (Sekolah P).",
+          "Sudut 180° ialah 4 kali ganda 45° (180° ÷ 45° = 4) → Sekolah S = 4 × 3 = 12 orang.",
+          "Beza peserta Sekolah S dan P = 12 - 3 = 9 orang."
         ],
-        options: ["24 orang", "28 orang", "32 orang", "36 orang"],
+        options: ["6 orang", "9 orang", "12 orang", "15 orang"],
         answer: 1,
-        explanation: "Beza peratus = 35%. 35% × 80 = 28 orang murid."
+        explanation: "Sekolah S (180°) = 4 × 3 = 12 orang. Beza dengan Sekolah P (3 orang) = 12 - 3 = 9 orang."
       }
     ],
     quiz: [
@@ -2911,159 +2892,167 @@ const CHAPTERS = [
         visual: {
           type: "pie",
           slices: [
-            { label: "Epal (50%)", short: "50%", pct: 50 },
-            { label: "Oren (25%)", short: "25%", pct: 25 },
-            { label: "Mangga (15%)", short: "15%", pct: 15 },
-            { label: "Pisang (10%)", short: "10%", pct: 10 }
+            { label: "Burung: 24 (180°)", short: "180°", deg: 180 },
+            { label: "Mamalia: 12 (90°)", short: "90°", deg: 90 },
+            { label: "Reptilia: 6 (45°)", short: "45°", deg: 45 },
+            { label: "Ikan: 6 (45°)", short: "45°", deg: 45 }
           ],
-          caption: "Rajah 1 (Jumlah Buah = 160 biji)"
+          caption: "Rajah 1: Haiwan Vertebrata (Buku Teks m/s 219)"
         },
-        question: "Berdasarkan Carta Pai Rajah 1 (jumlah 160 biji buah), berapakah bilangan buah OREN?",
-        options: ["25 biji", "40 biji", "50 biji", "80 biji"],
+        question: "Berdasarkan carta pai Haiwan Vertebrata (jumlah 48 ekor), berapakah pecahan bagi bilangan MAMALIA (90°)?",
+        options: ["1/8", "1/4", "1/2", "3/4"],
         answer: 1,
-        explanation: "25% × 160 = 40 biji buah oren."
+        explanation: "90° daripada 360° bersamaan pecahan 1/4."
       },
       {
-        question: "Dalam satu carta pai, sektor A ialah 35%, sektor B ialah 40%, dan selebihnya ialah sektor C. Berapakah peratusan sektor C?",
-        options: ["15%", "20%", "25%", "30%"],
+        question: "Dalam satu carta pai, nilai sudut 180° mewakili berapa bahagian daripada satu bulatan penuh?",
+        options: ["1/8", "1/4", "1/2", "3/4"],
         answer: 2,
-        explanation: "100% - (35% + 40%) = 25%."
+        explanation: "180° ÷ 360° = 1/2 (separuh bulatan)."
       },
       {
-        question: "Berapakah sudut sektor bagi bahagian yang mewakili 50% dalam sebuah carta pai?",
-        options: ["90°", "120°", "180°", "360°"],
-        answer: 2,
-        explanation: "50% (separuh bulatan) = 180°."
-      },
-      {
-        visual: {
-          type: "bar",
-          items: [
-            { label: "Merah", val: 40 },
-            { label: "Biru", val: 55 },
-            { label: "Hijau", val: 35 },
-            { label: "Kuning", val: 50 }
-          ],
-          caption: "Rajah 2: Mata Rumah Sukan"
-        },
-        question: "Berdasarkan carta palang dalam Rajah 2, hitung jumlah mata bagi keempat-empat rumah sukan itu.",
-        options: ["160", "170", "180", "190"],
-        answer: 2,
-        explanation: "40 + 55 + 35 + 50 = 180."
-      },
-      {
-        question: "Cari MOD bagi set data berikut: 6, 8, 9, 8, 7, 8, 10.",
-        options: ["7", "8", "9", "10"],
+        question: "Sebuah carta pai mempunyai empat sektor: 180°, 90°, 45°, dan X. Berapakah nilai sudut X?",
+        options: ["30°", "45°", "60°", "90°"],
         answer: 1,
-        explanation: "Mod ialah nilai paling kerap muncul, iaitu 8 (muncul 3 kali)."
-      },
-      {
-        question: "Tentukan MEDIAN bagi set nombor: 14, 10, 19, 12, 16.",
-        options: ["12", "14", "16", "19"],
-        answer: 1,
-        explanation: "Susun menaik: 10, 12, 14, 16, 19. Nilai tengah ialah 14."
-      },
-      {
-        question: "Hitung JULAT bagi markah berikut: 65, 82, 54, 90, 73.",
-        options: ["28", "36", "44", "90"],
-        answer: 1,
-        explanation: "Julat = Nilai maksimum (90) - Nilai minimum (54) = 36."
-      },
-      {
-        question: "Hitung MIN bagi wang saku 5 orang murid: RM4, RM6, RM5, RM8, RM7.",
-        options: ["RM5", "RM6", "RM7", "RM30"],
-        answer: 1,
-        explanation: "Min = (4 + 6 + 5 + 8 + 7) ÷ 5 = 30 ÷ 5 = RM6."
-      },
-      {
-        question: "Apakah kebolehjadian bahawa ikan dapat hidup di darat tanpa air selama sebulan?",
-        options: ["Pasti", "Kemungkinan besar", "Kemungkinan kecil", "Mustahil"],
-        answer: 3,
-        explanation: "Peristiwa ini tidak mungkin berlaku, maka Mustahil."
-      },
-      {
-        question: "Apakah kebolehjadian bahawa hari selepas hari Jumaat ialah hari Sabtu?",
-        options: ["Mustahil", "Kemungkinan kecil", "Sama kemungkinan", "Pasti"],
-        answer: 3,
-        explanation: "Selepas Jumaat sentiasa Sabtu, maka Pasti."
-      },
-      {
-        question: "Sebiji dadu adil enam muka dilambung sekali. Apakah kebolehjadian mendapat nombor ganjil (1, 3, atau 5)?",
-        options: ["Mustahil", "Kemungkinan kecil", "Sama kemungkinan", "Pasti"],
-        answer: 2,
-        explanation: "Ada 3 nombor ganjil (1, 3, 5) dan 3 nombor genap (2, 4, 6), maka peluangnya Sama Kemungkinan."
-      },
-      {
-        question: "Di dalam sebuah kotak terdapat 1 biji pen biru dan 19 biji pen hitam. Apakah kebolehjadian mengambil pen BIRU secara rawak?",
-        options: ["Mustahil", "Kemungkinan kecil", "Kemungkinan besar", "Pasti"],
-        answer: 1,
-        explanation: "Pen biru hanya 1 daripada 20 batang (sangat sedikit), maka Kemungkinan Kecil."
-      },
-      {
-        question: "Sebuah bakul ada 15 biji mangga manis dan 2 biji mangga masam. Apakah kebolehjadian mengambil sebiji mangga MANIS?",
-        options: ["Pasti", "Kemungkinan besar", "Sama kemungkinan", "Kemungkinan kecil"],
-        answer: 1,
-        explanation: "Mangga manis jauh lebih banyak (15 daripada 17), maka Kemungkinan Besar."
+        explanation: "360° - (180° + 90° + 45°) = 360° - 315° = 45°."
       },
       {
         visual: {
           type: "pie",
           slices: [
-            { label: "Simpanan (30%)", short: "30%", pct: 30 },
-            { label: "Makanan (45%)", short: "45%", pct: 45 },
-            { label: "Buku (25%)", short: "25%", pct: 25 }
+            { label: "Bola Sepak: 20 (180°)", short: "180°", deg: 180 },
+            { label: "Badminton: 10 (90°)", short: "90°", deg: 90 },
+            { label: "Hoki: 5 (45°)", short: "45°", deg: 45 },
+            { label: "Pingpong: 5 (45°)", short: "45°", deg: 45 }
           ],
-          caption: "Rajah 3: Perbelanjaan Bulanan (Jumlah = RM400)"
+          caption: "Rajah 2: Sukan yang Diminati 40 Orang Murid (Buku Teks m/s 217)"
         },
-        question: "Berdasarkan Carta Pai Rajah 3 (jumlah wang RM400), berapakah wang yang disimpan oleh Aisyah?",
-        options: ["RM100", "RM120", "RM150", "RM180"],
+        question: "Berdasarkan Rajah 2, sukan manakah yang diwakili oleh sudut 90°?",
+        options: ["Bola sepak", "Badminton", "Hoki", "Pingpong"],
         answer: 1,
-        explanation: "Simpanan = 30% × RM400 = RM120."
+        explanation: "Badminton mempunyai 10 orang murid (1/4 daripada 40) = 90°."
       },
       {
-        question: "Min bagi 4 nombor ialah 15. Jika tiga daripada nombor itu ialah 12, 14, dan 16, cari nombor yang keempat.",
-        options: ["15", "16", "18", "20"],
+        question: "Dalam carta pai Buah-buahan (Epal 8, Kiwi 16, Mangga 8, Oren 32), buah manakah yang diwakili oleh sudut 180°?",
+        options: ["Epal", "Kiwi", "Mangga", "Oren"],
+        answer: 3,
+        explanation: "Jumlah = 64 biji. Oren = 32 biji (separuh daripada 64) = 180°."
+      },
+      {
+        question: "Cari MOD bagi data berikut: 2, 4, 8, 2, 16, 2, 4.",
+        options: ["2", "4", "8", "16"],
+        answer: 0,
+        explanation: "Nombor 2 muncul paling kerap (3 kali), maka mod ialah 2."
+      },
+      {
+        question: "Tentukan MEDIAN bagi set nombor: 18, 12, 24, 15, 20.",
+        options: ["15", "18", "20", "24"],
+        answer: 1,
+        explanation: "Susun menaik: 12, 15, 18, 20, 24. Nilai di tengah ialah 18."
+      },
+      {
+        question: "Hitung JULAT bagi data: 32, 16, 8, 8.",
+        options: ["8", "16", "24", "32"],
         answer: 2,
-        explanation: "Jumlah 4 nombor = 4 × 15 = 60. Nombor keempat = 60 - (12 + 14 + 16) = 60 - 42 = 18."
+        explanation: "Julat = Nilai terbesar (32) - Nilai terkecil (8) = 24."
       },
       {
-        question: "Dalam satu ujian, 25% daripada 80 orang murid mendapat gred A. Berapakah bilangan murid yang TIDAK mendapat gred A?",
-        options: ["20 orang", "40 orang", "60 orang", "75 orang"],
-        answer: 2,
-        explanation: "75% tidak mendapat gred A: 75% × 80 = 60 orang murid."
+        question: "Hitung MIN bagi bilangan guli: 8, 2, 4, 2.",
+        options: ["2", "4", "6", "8"],
+        answer: 1,
+        explanation: "Min = (8 + 2 + 4 + 2) ÷ 4 = 16 ÷ 4 = 4."
       },
       {
-        question: "Sebuah bekas mempunyai 6 guli merah, 6 guli hijau dan 6 guli kuning. Apakah kebolehjadian mengambil guli ungu?",
+        question: "Apakah kebolehjadian bahawa seekor kucing bertelur?",
+        options: ["Pasti", "Kemungkinan besar", "Kemungkinan kecil", "Mustahil"],
+        answer: 3,
+        explanation: "Kucing melahirkan anak, tidak bertelur. Maka peristiwa itu Mustahil."
+      },
+      {
+        question: "Apakah kebolehjadian bahawa bulan Februari mempunyai 30 hari?",
         options: ["Mustahil", "Kemungkinan kecil", "Sama kemungkinan", "Pasti"],
         answer: 0,
-        explanation: "Tiada guli ungu di dalam bekas, maka Mustahil."
+        explanation: "Bulan Februari hanya ada 28 atau 29 hari sahaja, maka Mustahil ada 30 hari."
       },
       {
-        question: "Jualan nasi lemak selama 4 hari ialah 45, 50, 55, dan 70 bungkus. Hitung min jualan sehari.",
-        options: ["50 bungkus", "52 bungkus", "55 bungkus", "60 bungkus"],
+        question: "Apakah kebolehjadian bahawa semua segi empat sama mempunyai 4 sisi yang sama panjang?",
+        options: ["Mustahil", "Kemungkinan kecil", "Sama kemungkinan", "Pasti"],
+        answer: 3,
+        explanation: "Ini adalah sifat geometri yang sentiasa benar, maka Pasti."
+      },
+      {
+        question: "Sebuah kotak ada 12 batang pensel merah dan 2 batang pensel biru. Apakah kebolehjadian mengambil pensel MERAH secara rawak?",
+        options: ["Mustahil", "Kemungkinan kecil", "Kemungkinan besar", "Pasti"],
         answer: 2,
-        explanation: "(45 + 50 + 55 + 70) ÷ 4 = 220 ÷ 4 = 55 bungkus."
+        explanation: "Pensel merah jauh lebih banyak (12 daripada 14), maka Kemungkinan Besar."
       },
       {
-        question: "Satu sektor dalam carta pai mewakili 20% daripada 250 orang pelawat. Hitung bilangan pelawat bagi sektor itu.",
-        options: ["25 orang", "40 orang", "50 orang", "60 orang"],
+        question: "Dalam satu balang terdapat 1 biji gula-gula oren dan 15 biji gula-gula anggur. Apakah kebolehjadian mengambil gula-gula OREN?",
+        options: ["Mustahil", "Kemungkinan kecil", "Sama kemungkinan", "Kemungkinan besar"],
+        answer: 1,
+        explanation: "Hanya 1 daripada 16 biji gula-gula adalah oren, maka Kemungkinan Kecil."
+      },
+      {
+        question: "Sebiji dadu adil dilambung sekali. Apakah kebolehjadian mendapat nombor genap (2, 4, atau 6)?",
+        options: ["Mustahil", "Kemungkinan kecil", "Sama kemungkinan", "Pasti"],
         answer: 2,
-        explanation: "20% × 250 = 50 orang pelawat."
+        explanation: "Ada 3 nombor genap dan 3 nombor ganjil pada dadu, maka Sama Kemungkinan."
       },
       {
-        question: "Manakah antara peristiwa berikut mempunyai kebolehjadian 'Kemungkinan Kecil'?",
+        visual: {
+          type: "pie",
+          slices: [
+            { label: "Sektor P (180°)", short: "180°", deg: 180 },
+            { label: "Sektor Q (90°)", short: "90°", deg: 90 },
+            { label: "Sektor R (45°)", short: "45°", deg: 45 },
+            { label: "Sektor S: 15 (45°)", short: "45°", deg: 45 }
+          ],
+          caption: "Rajah 3"
+        },
+        question: "Berdasarkan Rajah 3, sudut 45° mewakili 15 orang. Hitung bilangan yang diwakili oleh sudut 180°.",
+        options: ["30 orang", "45 orang", "60 orang", "90 orang"],
+        answer: 2,
+        explanation: "180° ialah 4 kali ganda 45°, maka 4 × 15 = 60 orang."
+      },
+      {
+        question: "Min bagi 3 nombor ialah 10. Dua daripada nombor itu ialah 8 dan 9. Apakah nombor yang ketiga?",
+        options: ["11", "12", "13", "15"],
+        answer: 2,
+        explanation: "Jumlah = 3 × 10 = 30. Nombor ketiga = 30 - (8 + 9) = 13."
+      },
+      {
+        question: "Peristiwa manakah yang mempunyai kebolehjadian 'Mustahil'?",
         options: [
-          "Matahari terbit di sebelah barat",
-          "Memilih huruf vokal daripada perkataan 'MATEMATIK' secara rawak",
-          "Memilih nombor 6 apabila melambung sebiji dadu sekali",
-          "Air mendidih pada suhu 100°C"
+          "Hari hujan pada waktu petang",
+          "Memilih nombor 7 apabila melambung sebiji dadu biasa (1 hingga 6)",
+          "Mendapat gambar 'Kepala' apabila melambung syiling",
+          "Hari esok selepas hari Isnin ialah hari Selasa"
         ],
+        answer: 1,
+        explanation: "Dadu biasa hanya ada nombor 1 hingga 6, jadi nombor 7 Mustahil diperoleh."
+      },
+      {
+        question: "Dalam satu carta pai, 1/4 daripada bulatan mewakili 18 orang murid. Berapakah jumlah murid keseluruhan?",
+        options: ["36 orang", "54 orang", "72 orang", "90 orang"],
         answer: 2,
-        explanation: "Peluang mendapat nombor 6 pada dadu hanya 1 daripada 6 (1/6), iaitu Kemungkinan Kecil."
+        explanation: "1/4 = 18 orang, maka 1 bulatan penuh = 4 × 18 = 72 orang."
+      },
+      {
+        question: "Antara berikut, yang manakah merupakan susunan 5 tahap kebolehjadian daripada paling rendah kepada paling tinggi?",
+        options: [
+          "Mustahil → Kemungkinan kecil → Sama kemungkinan → Kemungkinan besar → Pasti",
+          "Pasti → Kemungkinan besar → Sama kemungkinan → Kemungkinan kecil → Mustahil",
+          "Mustahil → Sama kemungkinan → Kemungkinan kecil → Kemungkinan besar → Pasti",
+          "Kemungkinan kecil → Mustahil → Sama kemungkinan → Pasti → Kemungkinan besar"
+        ],
+        answer: 0,
+        explanation: "Susunan menaik dari 0% ke 100%: Mustahil → Kemungkinan kecil → Sama kemungkinan → Kemungkinan besar → Pasti."
       }
     ]
   }
 ];
+
+
 
 
 
