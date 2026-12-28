@@ -130,23 +130,24 @@ function renderExamDiagram(v) {
       </div>`;
   }
 
-  // 5. CARTA PAI (Tajuk 8)
+    // 5. CARTA PAI SUDUT 180°, 90°, 45° (Tajuk 8 Tahun 6, m/s 214-219)
   if (v.type === "pie") {
     const slices = v.slices || [];
-    const colors = ["#38bdf8", "#4ade80", "#fbbf24", "#f87171", "#c084fc"];
+    const colors = ["#f87171", "#4ade80", "#38bdf8", "#facc15", "#c084fc"];
     const cx = 85, cy = 85, r = 64;
     let startAngle = -Math.PI / 2, paths = "", legend = "";
 
     slices.forEach((s, idx) => {
       const col = colors[idx % colors.length];
-      const sliceAngle = (s.pct / 100) * Math.PI * 2;
+      const deg = s.deg || Math.round((s.pct / 100) * 360);
+      const sliceAngle = (deg / 360) * Math.PI * 2;
       const endAngle = startAngle + sliceAngle;
       const x1 = (cx + r * Math.cos(startAngle)).toFixed(1), y1 = (cy + r * Math.sin(startAngle)).toFixed(1);
       const x2 = (cx + r * Math.cos(endAngle)).toFixed(1), y2 = (cy + r * Math.sin(endAngle)).toFixed(1);
-      paths += `<path d="M ${cx} ${cy} L ${x1} ${y1} A ${r} ${r} 0 ${s.pct > 50 ? 1 : 0} 1 ${x2} ${y2} Z" fill="${col}" stroke="#0f172a" stroke-width="1.8"/>`;
+      paths += `<path d="M ${cx} ${cy} L ${x1} ${y1} A ${r} ${r} 0 ${deg > 180 ? 1 : 0} 1 ${x2} ${y2} Z" fill="${col}" stroke="#0f172a" stroke-width="1.8"/>`;
       const midAng = startAngle + sliceAngle / 2;
-      if (s.pct >= 10) {
-        paths += `<text x="${(cx + r * 0.58 * Math.cos(midAng)).toFixed(1)}" y="${(cy + r * 0.58 * Math.sin(midAng)).toFixed(1)}" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">${s.short || s.label}</text>`;
+      if (deg >= 30) {
+        paths += `<text x="${(cx + r * 0.56 * Math.cos(midAng)).toFixed(1)}" y="${(cy + r * 0.56 * Math.sin(midAng)).toFixed(1)}" fill="#0f172a" font-size="10.5" font-weight="bold" text-anchor="middle">${s.short || deg + "°"}</text>`;
       }
       const legY = 34 + idx * 25;
       legend += `<rect x="172" y="${legY - 10}" width="13" height="13" fill="${col}" stroke="#0f172a" stroke-width="1"/>`;
@@ -156,10 +157,11 @@ function renderExamDiagram(v) {
 
     return `
       <div class="exam-diagram">
-        <svg width="320" height="170" viewBox="0 0 320 170">${paths}${legend}</svg>
-        <div class="diagram-caption">${v.caption || "Carta Pai"}</div>
+        <svg width="335" height="170" viewBox="0 0 335 170">${paths}${legend}</svg>
+        <div class="diagram-caption">${v.caption || "Carta Pai (Satu bulatan penuh = 360°)"}</div>
       </div>`;
   }
+
 
   // 6. CARTA PALANG (Tajuk 8)
   if (v.type === "bar") {
