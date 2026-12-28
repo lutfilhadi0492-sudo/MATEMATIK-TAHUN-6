@@ -7,7 +7,7 @@ const ASSETS = [
   "./chapters.js",
   "./game.js",
   "./manifest.json",
-  "./icon-512.png"
+ "./icon-512.png.jpg"
 ];
 
 self.addEventListener("install", e => {
