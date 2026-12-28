@@ -795,5 +795,386 @@ const CHAPTERS = [
         explanation: "Baki = 75% × 15.6 ℓ = 0.75 × 15.6 = 11.7 ℓ."
       }
     ]
+  },
+];
+  {
+    id: "t6_bab3",
+    title: "Tajuk 3: Wang (Perniagaan & Celik Kewangan)",
+    guided: [
+      {
+        sp: "3.1.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Harga Jual: RM180",
+          part1: "Harga Kos (Modal): RM135",
+          part2: "Untung: RM180 - RM135 = RM45",
+          splitPct: 75,
+          formula: "Untung = Harga Jual - Harga Kos",
+          caption: "Nota Bergambar 1: Konsep Harga Kos, Harga Jual dan Untung"
+        },
+        question: "Seorang peniaga membeli sebuah basikal pada harga kos RM135 dan menjualnya pada harga RM180. Hitung keuntungan yang diperoleh.",
+        steps: [
+          "Kenal pasti Harga Kos = RM135 dan Harga Jual = RM180.",
+          "Kerana Harga Jual lebih tinggi daripada Harga Kos, peniaga mendapat UNTUNG.",
+          "Untung = RM180 - RM135 = RM45."
+        ],
+        options: ["RM35", "RM45", "RM55", "RM315"],
+        answer: 1,
+        explanation: "Untung = Harga Jual (RM180) - Harga Kos (RM135) = RM45."
+      },
+      {
+        sp: "3.1.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Harga Kos (Modal): RM420",
+          part1: "Harga Jual: RM350",
+          part2: "Rugi: RM420 - RM350 = RM70",
+          splitPct: 83,
+          formula: "Rugi = Harga Kos - Harga Jual",
+          caption: "Nota Bergambar 2: Konsep Kerugian dalam Jual Beli"
+        },
+        question: "Harga kos sebuah telefon pintar terpakai ialah RM420. Peniaga terpaksa menjualnya pada harga RM350. Berapakah kerugiannya?",
+        steps: [
+          "Bandingkan Harga Kos (RM420) dan Harga Jual (RM350).",
+          "Kerana Harga Jual lebih rendah daripada Harga Kos, peniaga mengalami RUGI.",
+          "Rugi = RM420 - RM350 = RM70."
+        ],
+        options: ["RM60", "RM70", "RM80", "RM170"],
+        answer: 1,
+        explanation: "Rugi = Harga Kos (RM420) - Harga Jual (RM350) = RM70."
+      },
+      {
+        sp: "3.1.2",
+        visual: {
+          type: "bar_model",
+          topLabel: "Harga Asal: RM200 (100%)",
+          part1: "Harga Selepas Diskaun (80% = RM160)",
+          part2: "Diskaun 20% (RM40)",
+          splitPct: 80,
+          formula: "Diskaun = 20% × RM200 = RM40 | Harga Baharu = RM160",
+          caption: "Nota Bergambar 3: Pengiraan Diskaun"
+        },
+        question: "Harga asal sepasang kasut ialah RM200. Sempena jualan murah, diskaun sebanyak 20% diberikan. Hitung harga kasut itu selepas diskaun.",
+        steps: [
+          "Kira nilai diskaun: 20% × RM200 = (20/100) × 200 = RM40.",
+          "Tolakkan diskaun daripada harga asal: RM200 - RM40 = RM160.",
+          "Atau terus darab 80% × RM200 = RM160."
+        ],
+        options: ["RM40", "RM140", "RM160", "RM180"],
+        answer: 2,
+        explanation: "Diskaun = RM40. Harga selepas diskaun = RM200 - RM40 = RM160."
+      },
+      {
+        sp: "3.1.2",
+        visual: {
+          type: "bar_model",
+          topLabel: "Jumlah Belian: RM250",
+          part1: "Bayaran Sebenar: RM250 - RM30 = RM220",
+          part2: "Rebat / Baucar: RM30",
+          splitPct: 88,
+          formula: "Rebat & Baucar = Potongan wang terus daripada jumlah bil",
+          caption: "Nota Bergambar 4: Penggunaan Rebat dan Baucar"
+        },
+        question: "Aina membeli barang berjumlah RM250 dan menggunakan baucar rebat bernilai RM30. Berapakah wang yang perlu dibayar oleh Aina?",
+        steps: [
+          "Rebat dan baucar mengurangkan jumlah bayaran secara terus.",
+          "Jumlah perlu dibayar = RM250 - RM30.",
+          "Jawapan = RM220."
+        ],
+        options: ["RM210", "RM220", "RM230", "RM280"],
+        answer: 1,
+        explanation: "RM250 - RM30 = RM220."
+      },
+      {
+        sp: "3.1.3",
+        visual: {
+          type: "bar_model",
+          topLabel: "Resit (Bukti Tunai) vs Invois (Belian Kredit/Hutang)",
+          part1: "Resit: Sudah dibayar penuh",
+          part2: "Invois: Senarai barang & harga untuk dibayar",
+          splitPct: 50,
+          formula: "Invois = Sebelum bayar | Resit = Bukti selepas bayar",
+          caption: "Nota Bergambar 5: Perbezaan Invois dan Resit"
+        },
+        question: "Dokumen perniagaan manakah yang dikeluarkan oleh penjual kepada pembeli sebagai bukti pembayaran telah diterima?",
+        steps: [
+          "Invois dikeluarkan sebelum bayaran dibuat untuk memaklumkan jumlah hutang.",
+          "Resit dikeluarkan selepas pembeli membuat pembayaran sebagai bukti sah.",
+          "Maka, jawapannya ialah Resit."
+        ],
+        options: ["Invois", "Resit", "Sebut harga", "Baucar"],
+        answer: 1,
+        explanation: "Resit ialah dokumen bukti penerimaan bayaran."
+      },
+      {
+        sp: "3.1.4",
+        visual: {
+          type: "bar_model",
+          topLabel: "Jumlah Bil Akhir: RM100 + RM6 = RM106",
+          part1: "Harga Makanan: RM100",
+          part2: "Cukai Perkhidmatan (6%): RM6",
+          splitPct: 90,
+          formula: "Cukai Perkhidmatan = 6% × RM100 = RM6 (Ditambah pada bil)",
+          caption: "Nota Bergambar 6: Pengiraan Cukai Perkhidmatan (6%)"
+        },
+        question: "Harga makanan di sebuah restoran ialah RM100. Jika cukai perkhidmatan sebanyak 6% dikenakan, berapakah jumlah bil yang perlu dibayar?",
+        steps: [
+          "Kira cukai perkhidmatan: 6% × RM100 = RM6.",
+          "Cukai ditambahkan kepada harga makanan: RM100 + RM6.",
+          "Jumlah bil = RM106."
+        ],
+        options: ["RM94", "RM100", "RM106", "RM160"],
+        answer: 2,
+        explanation: "Cukai 6% × RM100 = RM6. Jumlah bil = RM100 + RM6 = RM106."
+      },
+      {
+        sp: "3.2.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Jumlah Wang Selepas 1 Tahun: RM5 000 + RM150 = RM5 150",
+          part1: "Simpanan Pokok: RM5 000",
+          part2: "Faedah (3% setahun): RM150",
+          splitPct: 85,
+          formula: "Faedah = Kadar % × Simpanan Pokok",
+          caption: "Nota Bergambar 7: Faedah Simpanan Bank"
+        },
+        question: "Encik Lim menyimpan RM5 000 di dalam bank dengan kadar faedah 3% setahun. Hitung jumlah faedah yang diterimanya selepas 1 tahun.",
+        steps: [
+          "Faedah setahun = 3% × RM5 000.",
+          "(3/100) × 5 000 = 3 × 50 = RM150.",
+          "Jumlah faedah selepas 1 tahun ialah RM150."
+        ],
+        options: ["RM15", "RM150", "RM300", "RM5 150"],
+        answer: 1,
+        explanation: "3% × RM5 000 = RM150."
+      },
+      {
+        sp: "3.2.2",
+        visual: {
+          type: "bar_model",
+          topLabel: "Aset (Harta Dimiliki) vs Liabiliti (Hutang Perlu Dibayar)",
+          part1: "Aset: Wang tunai, rumah, simpanan",
+          part2: "Liabiliti: Pinjaman kereta, hutang kad kredit",
+          splitPct: 50,
+          formula: "Aset = Harta yang memberi nilai | Liabiliti = Tanggungan hutang",
+          caption: "Nota Bergambar 8: Aset dan Liabiliti"
+        },
+        question: "Antara berikut, yang manakah merupakan LIABILITI?",
+        steps: [
+          "Aset ialah harta yang dimiliki seperti wang simpanan, rumah dan barang kemas.",
+          "Liabiliti ialah tanggungan hutang yang wajib dibayar seperti pinjaman kereta.",
+          "Maka, pinjaman perumahan ialah liabiliti."
+        ],
+        options: ["Wang simpanan bank", "Barang kemas", "Pinjaman perumahan", "Wang tunai di tangan"],
+        answer: 2,
+        explanation: "Pinjaman perumahan ialah tanggungan hutang (liabiliti)."
+      },
+      {
+        sp: "3.3.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Insurans & Takaful (Perlindungan Risiko Kewangan)",
+          part1: "Tujuan: Melindungi diri & harta",
+          part2: "Contoh: Kemalangan, kebakaran, perubatan",
+          splitPct: 50,
+          formula: "Insurans Konvensional | Takaful (Patuh Syariah - bantu-membantu)",
+          caption: "Nota Bergambar 9: Kepentingan Insurans dan Takaful"
+        },
+        question: "Apakah tujuan utama seseorang membeli polisi insurans perubatan atau takaful?",
+        steps: [
+          "Insurans dan takaful memberi perlindungan kewangan apabila berlaku musibah.",
+          "Ia membantu menampung kos rawatan hospital yang tinggi.",
+          "Maka, ia mengurangkan beban kewangan semasa kecemasan."
+        ],
+        options: [
+          "Mendapat keuntungan saham setiap hari",
+          "Melindungi diri daripada beban kos rawatan apabila sakit atau kemalangan",
+          "Mengelakkan daripada membayar cukai jalan",
+          "Menggandakan wang simpanan dalam sebulan"
+        ],
+        answer: 1,
+        explanation: "Insurans dan takaful melindungi pemegang polisi daripada beban kewangan akibat risiko kesihatan atau kemalangan."
+      },
+      {
+        sp: "3.4.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Jumlah Jualan: 10 baju × RM45 = RM450",
+          part1: "Modal (Kos): 10 × RM30 = RM300",
+          part2: "Untung Bersih: RM450 - RM300 = RM150",
+          splitPct: 66,
+          formula: "Untung = Jumlah Jualan - Jumlah Kos",
+          caption: "Nota Bergambar 10: Penyelesaian Masalah Jual Beli (KBAT)"
+        },
+        question: "Puan Sara membeli 10 helai tudung dengan jumlah kos RM300. Dia menjual kesemuanya pada harga RM45 sehelai. Berapakah jumlah keuntungannya?",
+        steps: [
+          "Hitung jumlah hasil jualan: 10 × RM45 = RM450.",
+          "Tolakkan jumlah kos: RM450 - RM300 = RM150.",
+          "Keuntungan bersih = RM150."
+        ],
+        options: ["RM15", "RM150", "RM255", "RM750"],
+        answer: 1,
+        explanation: "Jumlah jualan = RM450. Untung = RM450 - RM300 = RM150."
+      }
+    ],
+    quiz: [
+      {
+        visual: {
+          type: "bar_model",
+          topLabel: "Harga Jual: RM95",
+          part1: "Harga Kos: RM68",
+          part2: "Untung (?)",
+          splitPct: 70,
+          formula: "RM95 - RM68",
+          caption: "Rajah 1"
+        },
+        question: "Harga kos sebuah beg ialah RM68 dan dijual pada harga RM95. Hitung keuntungan.",
+        options: ["RM27", "RM33", "RM37", "RM163"],
+        answer: 0,
+        explanation: "RM95 - RM68 = RM27."
+      },
+      {
+        question: "Harga kos sebuah jam tangan ialah RM240. Peniaga menjualnya dengan kerugian RM35. Berapakah harga jual jam itu?",
+        options: ["RM205", "RM215", "RM275", "RM285"],
+        answer: 0,
+        explanation: "Harga Jual = RM240 - RM35 = RM205."
+      },
+      {
+        question: "Sebuah meja dijual pada harga RM320 dengan keuntungan RM75. Hitung harga kos meja tersebut.",
+        options: ["RM245", "RM255", "RM395", "RM235"],
+        answer: 0,
+        explanation: "Harga Kos = RM320 - RM75 = RM245."
+      },
+      {
+        visual: {
+          type: "bar_model",
+          topLabel: "Harga Asal: RM150",
+          part1: "Harga Jual: RM120",
+          part2: "Diskaun = RM30 (?%)",
+          splitPct: 80,
+          formula: "(RM30 ÷ RM150) × 100%",
+          caption: "Rajah 2"
+        },
+        question: "Harga asal sehelai jaket ialah RM150 dan dijual pada harga RM120 selepas diskaun. Hitung peratus diskaun yang diberikan.",
+        options: ["15%", "20%", "25%", "30%"],
+        answer: 1,
+        explanation: "Diskaun = RM30. Peratus diskaun = (30 ÷ 150) × 100% = 20%."
+      },
+      {
+        question: "Harga sebuah ketuhar ialah RM400. Jika diskaun 15% diberikan, berapakah harga selepas diskaun?",
+        options: ["RM60", "RM340", "RM360", "RM385"],
+        answer: 1,
+        explanation: "Diskaun = 15% × RM400 = RM60. Harga baharu = RM400 - RM60 = RM340."
+      },
+      {
+        question: "Farah membeli dua pasang baju bernilai RM180 dan menggunakan baucar rebat RM25. Berapakah baki yang perlu dibayar?",
+        options: ["RM145", "RM155", "RM165", "RM205"],
+        answer: 1,
+        explanation: "RM180 - RM25 = RM155."
+      },
+      {
+        question: "Antara berikut, yang manakah ialah ASET?",
+        options: ["Pinjaman pendidikan", "Hutang kad kredit", "Rumah kediaman milik sendiri", "Pinjaman kereta"],
+        answer: 2,
+        explanation: "Rumah milik sendiri ialah harta (aset), manakala pinjaman dan hutang ialah liabiliti."
+      },
+      {
+        question: "Harga seunit telefon ialah RM1 200. Cukai jualan sebanyak 10% dikenakan. Hitung jumlah harga termasuk cukai.",
+        options: ["RM1 080", "RM1 210", "RM1 320", "RM1 400"],
+        answer: 2,
+        explanation: "Cukai = 10% × RM1 200 = RM120. Jumlah = RM1 200 + RM120 = RM1 320."
+      },
+      {
+        question: "Encik Tan menyimpan RM8 000 dengan kadar faedah 4% setahun. Berapakah jumlah wangnya selepas 1 tahun?",
+        options: ["RM320", "RM8 032", "RM8 320", "RM8 400"],
+        answer: 2,
+        explanation: "Faedah = 4% × RM8 000 = RM320. Jumlah wang = RM8 000 + RM320 = RM8 320."
+      },
+      {
+        question: "Dividen sebanyak 5% diisytiharkan ke atas pelaburan RM6 000. Hitung nilai dividen tersebut.",
+        options: ["RM30", "RM300", "RM500", "RM6 300"],
+        answer: 1,
+        explanation: "5% × RM6 000 = RM300."
+      },
+      {
+        question: "Manakah antara berikut menunjukkan situasi RUGI?",
+        options: [
+          "Harga kos RM50, Harga jual RM65",
+          "Harga kos RM120, Harga jual RM120",
+          "Harga kos RM90, Harga jual RM78",
+          "Harga kos RM200, Harga jual RM240"
+        ],
+        answer: 2,
+        explanation: "Apabila Harga Jual (RM78) kurang daripada Harga Kos (RM90), peniaga mengalami kerugian."
+      },
+      {
+        question: "Sebuah kedai memberi rebat RM15 bagi setiap pembelian RM100. Jika Amir berbelanja RM300, berapakah jumlah rebat yang diperoleh?",
+        options: ["RM15", "RM30", "RM45", "RM60"],
+        answer: 2,
+        explanation: "RM300 mengandungi 3 kali RM100, maka rebat = 3 × RM15 = RM45."
+      },
+      {
+        question: "Harga asal kamera ialah RM800. Selepas diskaun 25%, berapakah wang yang dapat dijimatkan?",
+        options: ["RM150", "RM200", "RM250", "RM600"],
+        answer: 1,
+        explanation: "Wang yang dijimatkan = nilai diskaun = 25% × RM800 = RM200."
+      },
+      {
+        question: "Apakah perbezaan utama antara Takaful dengan Insurans konvensional?",
+        options: [
+          "Takaful berdasarkan konsep syariah dan saling membantu",
+          "Takaful hanya untuk kenderaan sahaja",
+          "Insurans tidak mempunyai polisi bertulis",
+          "Takaful tidak memerlukan caruman"
+        ],
+        answer: 0,
+        explanation: "Takaful beroperasi berlandaskan prinsip syariah melalui konsep kerjasama dan saling membantu."
+      },
+      {
+        visual: {
+          type: "bar_model",
+          topLabel: "Jualan 20 kotak × RM18 = RM360",
+          part1: "Kos Belian: RM250",
+          part2: "Untung (?)",
+          splitPct: 69,
+          formula: "RM360 - RM250",
+          caption: "Rajah 3"
+        },
+        question: "Seorang penjaja membeli 20 kotak air mineral dengan harga RM250 dan menjual semuanya pada harga RM18 sekotak. Hitung keuntungannya.",
+        options: ["RM90", "RM110", "RM130", "RM150"],
+        answer: 1,
+        explanation: "Jumlah jualan = 20 × RM18 = RM360. Untung = RM360 - RM250 = RM110."
+      },
+      {
+        question: "Harga bil makan malam ialah RM80. Jika dikenakan cukai perkhidmatan 6%, berapakah nilai cukai tersebut?",
+        options: ["RM4.80", "RM6.00", "RM8.00", "RM84.80"],
+        answer: 0,
+        explanation: "6% × RM80 = (6/100) × 80 = RM4.80."
+      },
+      {
+        question: "Puan Mei ada aset bernilai RM45 000 dan liabiliti bernilai RM18 500. Hitung nilai harta bersihnya.",
+        options: ["RM26 500", "RM27 500", "RM63 500", "RM25 500"],
+        answer: 0,
+        explanation: "Harta bersih = Aset (RM45 000) - Liabiliti (RM18 500) = RM26 500."
+      },
+      {
+        question: "Sebuah basikal berharga RM500 diberi diskaun 10% dan kemudian rebat RM20. Berapakah harga akhir basikal itu?",
+        options: ["RM430", "RM450", "RM470", "RM480"],
+        answer: 0,
+        explanation: "Selepas diskaun 10%: RM500 - RM50 = RM450. Selepas rebat RM20: RM450 - RM20 = RM430."
+      },
+      {
+        question: "Dokumen manakah yang menyenaraikan kuantiti dan harga barang yang dipesan secara kredit sebelum bayaran dibuat?",
+        options: ["Resit", "Invois", "Penyata bank", "Cek"],
+        answer: 1,
+        explanation: "Invois ialah penyata tuntutan bayaran bagi barang yang dibeli secara kredit."
+      },
+      {
+        question: "Modal perniagaan Ali ialah RM1 200. Pada hari pertama dia mendapat jualan RM750 dan hari kedua RM680. Hitung keuntungan bersih Ali.",
+        options: ["RM130", "RM230", "RM330", "RM1 430"],
+        answer: 1,
+        explanation: "Jumlah jualan = RM750 + RM680 = RM1 430. Untung = RM1 430 - RM1 200 = RM230."
+      }
+    ]
   }
 ];
