@@ -1176,5 +1176,407 @@ const CHAPTERS = [
         explanation: "Jumlah jualan = RM750 + RM680 = RM1 430. Untung = RM1 430 - RM1 200 = RM230."
       }
     ]
+  },
+];
+  {
+    id: "t6_bab4",
+    title: "Tajuk 4: Masa dan Waktu (Zon Masa Dunia)",
+    guided: [
+      {
+        sp: "4.1.1",
+        visual: {
+          type: "earth_time",
+          caption: "Nota Bergambar 1: Putaran Bumi di atas Paksinya (Buku Teks m/s 148)"
+        },
+        question: "Berdasarkan rajah di atas, apakah yang menyebabkan berlakunya kejadian siang dan malam serta perbezaan waktu di dunia?",
+        steps: [
+          "Bumi berputar di atas paksinya dari arah barat ke timur.",
+          "Bahagian Bumi yang menghadap Matahari menjadi terang (waktu siang).",
+          "Bahagian Bumi yang membelakangi Matahari menjadi gelap (waktu malam)."
+        ],
+        options: [
+          "Peredaran Bulan mengelilingi Bumi",
+          "Putaran Bumi di atas paksinya",
+          "Perubahan musim sejuk dan panas",
+          "Jarak Bumi dengan bintang lain"
+        ],
+        answer: 1,
+        explanation: "Putaran Bumi di atas paksinya selama 24 jam menyebabkan bahagian berbeza menerima cahaya Matahari pada masa berlainan."
+      },
+      {
+        sp: "4.1.1",
+        visual: {
+          type: "timezone",
+          west: { city: "New York", gmt: "GMT -5", time: "Waktu Lebih Lewat" },
+          center: { city: "Greenwich", gmt: "GMT 0", time: "Garisan Rujukan" },
+          east: { city: "Kuala Lumpur", gmt: "GMT +8", time: "Waktu Lebih Awal" },
+          caption: "Nota Bergambar 2: Meridian Greenwich (GMT 0) sebagai Rujukan Zon Masa"
+        },
+        question: "Negara manakah yang akan mengalami waktu siang LEBIH AWAL berbanding London (GMT 0)?",
+        steps: [
+          "Bumi berputar dari barat ke timur, jadi kawasan di sebelah TIMUR menerima cahaya Matahari lebih awal.",
+          "Kuala Lumpur (GMT +8) terletak di sebelah timur London (GMT 0).",
+          "Maka, Kuala Lumpur mengalami waktu lebih awal (8 jam lebih awal) daripada London."
+        ],
+        options: [
+          "Kuala Lumpur (GMT +8)",
+          "New York (GMT -5)",
+          "Mexico City (GMT -6)",
+          "Los Angeles (GMT -8)"
+        ],
+        answer: 0,
+        explanation: "Bandar di sebelah timur Meridian Greenwich (GMT +) mempunyai waktu lebih awal."
+      },
+      {
+        sp: "4.1.2",
+        visual: {
+          type: "timezone",
+          west: { city: "London", gmt: "GMT 0", time: "2:00 a.m. (Selasa)" },
+          center: { city: "Beza = 8 jam", gmt: "8 - 0 = 8", time: "Tambah (+) 8 jam" },
+          east: { city: "Kuala Lumpur", gmt: "GMT +8", time: "10:00 a.m. (Selasa)" },
+          caption: "Nota Bergambar 3: Menentukan Waktu di Sebelah Timur (Tambah Jam)"
+        },
+        question: "Kuala Lumpur (GMT +8) berada 8 jam lebih awal daripada London (GMT 0). Jika waktu di London ialah 2:00 a.m. hari Selasa, pukul berapakah waktu di Kuala Lumpur?",
+        steps: [
+          "Kuala Lumpur berada di sebelah timur London, jadi waktu lebih awal (TAMBAH 8 jam).",
+          "2:00 a.m. + 8 jam = 10:00 a.m.",
+          "Hari masih sama iaitu hari Selasa."
+        ],
+        options: [
+          "6:00 p.m. (Isnin)",
+          "10:00 a.m. (Selasa)",
+          "10:00 p.m. (Selasa)",
+          "6:00 a.m. (Selasa)"
+        ],
+        answer: 1,
+        explanation: "2:00 a.m. + 8 jam = 10:00 a.m. hari Selasa."
+      },
+      {
+        sp: "4.1.2",
+        visual: {
+          type: "timezone",
+          west: { city: "Mexico City", gmt: "GMT -6", time: "8:12 p.m. (Isnin)" },
+          center: { city: "Greenwich", gmt: "GMT 0", time: "2:12 a.m. (Selasa)" },
+          east: { city: "Beza = 6 jam", gmt: "Tolak 6 jam", time: "Undur ke hari Isnin" },
+          caption: "Nota Bergambar 4: Menentukan Waktu di Sebelah Barat (Buku Teks m/s 149)"
+        },
+        question: "Waktu di Greenwich (GMT 0) ialah 2:12 a.m. hari Selasa. Mexico City (GMT -6) berada 6 jam lebih lewat. Pukul berapakah waktu di Mexico City?",
+        steps: [
+          "Mexico City berada di sebelah barat, jadi waktu lebih lewat (TOLAK 6 jam).",
+          "Tolak 2 jam 12 minit dahulu untuk sampai ke 12:00 tengah malam (Isnin).",
+          "Baki tolak 3 jam 48 minit lagi → 8:12 p.m. hari Isnin."
+        ],
+        options: [
+          "8:12 a.m. (Selasa)",
+          "8:12 p.m. (Isnin)",
+          "8:12 p.m. (Selasa)",
+          "9:12 p.m. (Isnin)"
+        ],
+        answer: 1,
+        explanation: "2:12 a.m. Selasa tolak 6 jam menjadi 8:12 p.m. hari Isnin."
+      },
+      {
+        sp: "4.1.2",
+        visual: {
+          type: "timezone",
+          west: { city: "Kaherah", gmt: "GMT +2", time: "6:00 a.m." },
+          center: { city: "Beza = 6 jam", gmt: "8 - 2 = 6", time: "Kedua-duanya Timur" },
+          east: { city: "Kuala Lumpur", gmt: "GMT +8", time: "12:00 tengah hari" },
+          caption: "Nota Bergambar 5: Beza Masa Dua Bandar di Zon Timur (GMT +)"
+        },
+        question: "Kaherah berada di GMT +2 manakala Kuala Lumpur berada di GMT +8. Berapakah beza masa antara kedua-dua bandar ini?",
+        steps: [
+          "Kedua-dua bandar berada di zon timur (tanda + yang sama).",
+          "Tolakkan nilai zon masa: 8 - 2 = 6 jam.",
+          "Kuala Lumpur 6 jam lebih awal daripada Kaherah."
+        ],
+        options: ["4 jam", "6 jam", "8 jam", "10 jam"],
+        answer: 1,
+        explanation: "Kedua-duanya di zon GMT +, jadi beza masa = 8 - 2 = 6 jam."
+      },
+      {
+        sp: "4.1.2",
+        visual: {
+          type: "timezone",
+          west: { city: "New York", gmt: "GMT -5", time: "Barat (5 jam)" },
+          center: { city: "Greenwich", gmt: "GMT 0", time: "5 + 8 = 13 jam" },
+          east: { city: "Kuala Lumpur", gmt: "GMT +8", time: "Timur (8 jam)" },
+          caption: "Nota Bergambar 6: Beza Masa Merentasi GMT 0 (Barat & Timur)"
+        },
+        question: "New York berada di zon GMT -5 manakala Kuala Lumpur berada di zon GMT +8. Hitung beza masa antara New York dengan Kuala Lumpur.",
+        steps: [
+          "New York (GMT -5) di sebelah barat Greenwich, Kuala Lumpur (GMT +8) di sebelah timur.",
+          "Apabila berlainan arah (Barat & Timur), TAMBAHKAN kedua-dua angka: 5 + 8.",
+          "Beza masa = 13 jam."
+        ],
+        options: ["3 jam", "8 jam", "13 jam", "15 jam"],
+        answer: 2,
+        explanation: "Berlainan arah dari GMT 0: 5 jam + 8 jam = 13 jam."
+      },
+      {
+        sp: "4.1.2",
+        visual: {
+          type: "timezone",
+          west: { city: "Kuala Lumpur", gmt: "GMT +8", time: "3:30 p.m." },
+          center: { city: "Beza = +1 jam", gmt: "9 - 8 = 1", time: "Tokyo lebih awal" },
+          east: { city: "Tokyo", gmt: "GMT +9", time: "4:30 p.m." },
+          caption: "Nota Bergambar 7: Kuala Lumpur (GMT +8) dan Tokyo (GMT +9)"
+        },
+        question: "Waktu di Kuala Lumpur (GMT +8) ialah jam 1530. Pukul berapakah waktu di Tokyo (GMT +9) dalam sistem 24 jam?",
+        steps: [
+          "Tokyo (GMT +9) berada 1 jam lebih awal daripada Kuala Lumpur (GMT +8).",
+          "Tambahkan 1 jam kepada jam 1530.",
+          "Jam 1530 + 1 jam = Jam 1630."
+        ],
+        options: ["Jam 1430", "Jam 1630", "Jam 1730", "Jam 0430"],
+        answer: 1,
+        explanation: "Tokyo 1 jam lebih awal: Jam 1530 + 1 jam = Jam 1630."
+      },
+      {
+        sp: "4.1.2",
+        visual: {
+          type: "timezone",
+          west: { city: "Riyadh", gmt: "GMT +3", time: "10:15 a.m." },
+          center: { city: "Beza = 5 jam", gmt: "8 - 3 = 5", time: "Riyadh lebih lewat" },
+          east: { city: "Kuala Lumpur", gmt: "GMT +8", time: "3:15 p.m." },
+          caption: "Nota Bergambar 8: Menentukan Waktu di Riyadh (GMT +3)"
+        },
+        question: "Waktu di Kuala Lumpur (GMT +8) ialah 3:15 p.m. Hitung waktu di Riyadh (GMT +3).",
+        steps: [
+          "Beza masa antara Kuala Lumpur (+8) dan Riyadh (+3) ialah 8 - 3 = 5 jam.",
+          "Riyadh terletak lebih ke barat daripada Kuala Lumpur, jadi waktunya lebih lewat (TOLAK 5 jam).",
+          "3:15 p.m. - 5 jam = 10:15 a.m."
+        ],
+        options: ["8:15 p.m.", "10:15 a.m.", "10:15 p.m.", "11:15 a.m."],
+        answer: 1,
+        explanation: "3:15 p.m. tolak 5 jam = 10:15 a.m."
+      },
+      {
+        sp: "4.2.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Waktu Tiba di Tokyo = Waktu Berlepas + Tempoh Penerbangan + Beza Zon Masa",
+          part1: "Berlepas KL: 8:00 a.m. + 7 jam terbang = 3:00 p.m. (waktu KL)",
+          part2: "Tukar ke waktu Tokyo (+1 jam): 4:00 p.m.",
+          splitPct: 60,
+          formula: "8:00 a.m. + 7 jam + 1 jam = 4:00 p.m.",
+          caption: "Nota Bergambar 9: Masalah Penerbangan Merentasi Zon Masa"
+        },
+        question: "Sebuah kapal terbang berlepas dari Kuala Lumpur (GMT +8) pada pukul 8:00 a.m. menuju ke Tokyo (GMT +9). Tempoh penerbangan ialah 7 jam. Pukul berapakah waktu tempatan Tokyo semasa kapal terbang itu mendarat?",
+        steps: [
+          "Kira waktu mendarat mengikut waktu Kuala Lumpur: 8:00 a.m. + 7 jam = 3:00 p.m.",
+          "Tukarkan kepada waktu tempatan Tokyo (GMT +9, iaitu +1 jam lebih awal).",
+          "3:00 p.m. + 1 jam = 4:00 p.m."
+        ],
+        options: ["2:00 p.m.", "3:00 p.m.", "4:00 p.m.", "5:00 p.m."],
+        answer: 2,
+        explanation: "Waktu KL semasa tiba = 3:00 p.m., tambah 1 jam beza zon Tokyo = 4:00 p.m."
+      },
+      {
+        sp: "4.2.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Penerbangan KL (GMT +8) ke London (GMT 0)",
+          part1: "Berlepas KL: 11:00 p.m. + 13 jam terbang = 12:00 t/hari (KL)",
+          part2: "Waktu London (-8 jam): 4:00 a.m. (hari berikutnya)",
+          splitPct: 55,
+          formula: "11:00 p.m. (Isnin) + 13 jam - 8 jam = 4:00 a.m. (Selasa)",
+          caption: "Nota Bergambar 10: Penerbangan ke Barat (Tolak Beza Zon Masa)"
+        },
+        question: "Aiman berlepas dari Kuala Lumpur (GMT +8) pada pukul 11:00 p.m. hari Isnin ke London (GMT 0). Penerbangan mengambil masa 13 jam. Nyatakan waktu dan hari dia tiba di London.",
+        steps: [
+          "Waktu KL semasa tiba: 11:00 p.m. (Isnin) + 13 jam = 12:00 tengah hari (Selasa).",
+          "London (GMT 0) adalah 8 jam lebih lewat daripada KL (GMT +8).",
+          "12:00 tengah hari (Selasa) - 8 jam = 4:00 a.m. hari Selasa."
+        ],
+        options: [
+          "4:00 a.m. (Selasa)",
+          "8:00 p.m. (Selasa)",
+          "4:00 p.m. (Isnin)",
+          "12:00 a.m. (Selasa)"
+        ],
+        answer: 0,
+        explanation: "Tiba pada 12:00 tengah hari Selasa waktu KL, tolak 8 jam = 4:00 a.m. hari Selasa waktu London."
+      }
+    ],
+    quiz: [
+      {
+        visual: {
+          type: "earth_time",
+          caption: "Rajah 1"
+        },
+        question: "Bumi berputar lengkap di atas paksinya dalam tempoh berapa jam?",
+        options: ["12 jam", "24 jam", "30 jam", "365 jam"],
+        answer: 1,
+        explanation: "Bumi mengambil masa 24 jam untuk melengkapkan satu putaran penuh."
+      },
+      {
+        question: "Garisan longitud rujukan utama bagi zon masa dunia dikenali sebagai...",
+        options: ["Garisan Khatulistiwa", "Meridian Greenwich (GMT 0)", "Garisan Sartan", "Kutub Utara"],
+        answer: 1,
+        explanation: "Meridian Greenwich (GMT 0) menjadi rujukan utama zon masa antarabangsa."
+      },
+      {
+        visual: {
+          type: "timezone",
+          west: { city: "London", gmt: "GMT 0", time: "9:00 a.m." },
+          center: { city: "Beza = +8 jam", gmt: "GMT +8", time: "Tambah 8 jam" },
+          east: { city: "Kuala Lumpur", gmt: "GMT +8", time: "?" },
+          caption: "Rajah 2"
+        },
+        question: "Jika waktu di London (GMT 0) ialah 9:00 a.m., pukul berapakah waktu di Kuala Lumpur (GMT +8)?",
+        options: ["1:00 a.m.", "5:00 p.m.", "4:00 p.m.", "6:00 p.m."],
+        answer: 1,
+        explanation: "9:00 a.m. + 8 jam = 5:00 p.m."
+      },
+      {
+        question: "Waktu di Kuala Lumpur (GMT +8) ialah 6:00 p.m. Hitung waktu di London (GMT 0).",
+        options: ["10:00 a.m.", "2:00 a.m.", "11:00 a.m.", "9:00 a.m."],
+        answer: 0,
+        explanation: "6:00 p.m. tolak 8 jam = 10:00 a.m."
+      },
+      {
+        question: "Bandar P berada di zon GMT +3 dan Bandar Q berada di zon GMT +9. Berapakah beza masa antara kedua-dua bandar itu?",
+        options: ["3 jam", "6 jam", "9 jam", "12 jam"],
+        answer: 1,
+        explanation: "9 - 3 = 6 jam."
+      },
+      {
+        visual: {
+          type: "timezone",
+          west: { city: "Chicago", gmt: "GMT -6", time: "Barat" },
+          center: { city: "GMT 0", gmt: "6 + 8", time: "Merentas GMT 0" },
+          east: { city: "Singapura", gmt: "GMT +8", time: "Timur" },
+          caption: "Rajah 3"
+        },
+        question: "Hitung beza masa antara Chicago (GMT -6) dengan Singapura (GMT +8).",
+        options: ["2 jam", "8 jam", "14 jam", "16 jam"],
+        answer: 2,
+        explanation: "6 + 8 = 14 jam."
+      },
+      {
+        question: "Waktu di Sydney (GMT +10) ialah 11:30 a.m. Pukul berapakah waktu di Kuala Lumpur (GMT +8)?",
+        options: ["9:30 a.m.", "1:30 p.m.", "10:30 a.m.", "8:30 a.m."],
+        answer: 0,
+        explanation: "Kuala Lumpur 2 jam lebih lewat daripada Sydney: 11:30 a.m. - 2 jam = 9:30 a.m."
+      },
+      {
+        question: "Waktu di Kuala Lumpur (GMT +8) ialah jam 2100. Nyatakan waktu di Seoul (GMT +9) dalam sistem 24 jam.",
+        options: ["Jam 2000", "Jam 2200", "Jam 2300", "Jam 1000"],
+        answer: 1,
+        explanation: "Seoul 1 jam lebih awal: Jam 2100 + 1 jam = Jam 2200."
+      },
+      {
+        question: "Waktu di Greenwich (GMT 0) ialah 1:30 a.m. hari Rabu. New York berada di zon GMT -5. Nyatakan waktu dan hari di New York.",
+        options: [
+          "8:30 p.m. (Selasa)",
+          "6:30 a.m. (Rabu)",
+          "8:30 a.m. (Selasa)",
+          "7:30 p.m. (Selasa)"
+        ],
+        answer: 0,
+        explanation: "1:30 a.m. Rabu tolak 5 jam = 8:30 p.m. hari Selasa."
+      },
+      {
+        question: "Antara bandar berikut, yang manakah mengalami waktu PALING AWAL?",
+        options: [
+          "Dubai (GMT +4)",
+          "Bangkok (GMT +7)",
+          "Tokyo (GMT +9)",
+          "Auckland (GMT +12)"
+        ],
+        answer: 3,
+        explanation: "Auckland (GMT +12) mempunyai nilai positif paling besar di sebelah timur, maka waktunya paling awal."
+      },
+      {
+        question: "Waktu di Jakarta (GMT +7) ialah 4:45 p.m. Hitung waktu di Makkah (GMT +3).",
+        options: ["12:45 p.m.", "8:45 p.m.", "1:45 p.m.", "11:45 a.m."],
+        answer: 0,
+        explanation: "Beza masa = 7 - 3 = 4 jam. 4:45 p.m. - 4 jam = 12:45 p.m."
+      },
+      {
+        question: "Jika waktu di Los Angeles (GMT -8) ialah 3:00 p.m. hari Ahad, pukul berapakah waktu di Greenwich (GMT 0)?",
+        options: [
+          "7:00 a.m. (Ahad)",
+          "11:00 p.m. (Ahad)",
+          "11:00 a.m. (Isnin)",
+          "7:00 p.m. (Ahad)"
+        ],
+        answer: 1,
+        explanation: "Greenwich 8 jam lebih awal daripada Los Angeles: 3:00 p.m. + 8 jam = 11:00 p.m. hari Ahad."
+      },
+      {
+        visual: {
+          type: "bar_model",
+          topLabel: "Penerbangan KL (GMT +8) → Dubai (GMT +4)",
+          part1: "Berlepas KL: 2:00 p.m. + 7 jam terbang = 9:00 p.m. (KL)",
+          part2: "Waktu Dubai (-4 jam): 5:00 p.m.",
+          splitPct: 55,
+          formula: "2:00 p.m. + 7 jam - 4 jam = 5:00 p.m.",
+          caption: "Rajah 4: Penerbangan ke Dubai"
+        },
+        question: "Penerbangan dari Kuala Lumpur (GMT +8) ke Dubai (GMT +4) mengambil masa 7 jam. Jika pesawat berlepas pada pukul 2:00 p.m. waktu KL, pukul berapakah ia tiba mengikut waktu Dubai?",
+        options: ["5:00 p.m.", "9:00 p.m.", "1:00 a.m.", "6:00 p.m."],
+        answer: 0,
+        explanation: "Tiba waktu KL = 9:00 p.m., tolak 4 jam beza zon Dubai = 5:00 p.m."
+      },
+      {
+        question: "Perlawanan bola sepak di Madrid (GMT +1) bermula pada pukul 8:00 p.m. Pukul berapakah penonton di Kuala Lumpur (GMT +8) menonton siaran langsung itu?",
+        options: [
+          "1:00 a.m. (hari berikutnya)",
+          "3:00 a.m. (hari berikutnya)",
+          "1:00 p.m. (hari sama)",
+          "4:00 a.m. (hari berikutnya)"
+        ],
+        answer: 1,
+        explanation: "Beza masa = 8 - 1 = 7 jam. 8:00 p.m. + 7 jam = 3:00 a.m. hari berikutnya."
+      },
+      {
+        question: "Beza masa antara Bandar X dengan Bandar Y (GMT +8) ialah 5 jam. Jika Bandar X lebih lewat daripada Bandar Y, apakah zon masa Bandar X?",
+        options: ["GMT +3", "GMT +13", "GMT -5", "GMT +5"],
+        answer: 0,
+        explanation: "Lebih lewat 5 jam daripada GMT +8: 8 - 5 = GMT +3."
+      },
+      {
+        question: "Sebuah kapal terbang berlepas dari Singapura (GMT +8) pada jam 0930 dan tiba di Perth (GMT +8) pada jam 1445. Hitung tempoh penerbangan itu.",
+        options: ["4 jam 15 minit", "5 jam 15 minit", "5 jam 45 minit", "6 jam 15 minit"],
+        answer: 1,
+        explanation: "Zon masa sama (GMT +8), jadi tempoh = 1445 - 0930 = 5 jam 15 minit."
+      },
+      {
+        question: "Waktu di Paris (GMT +1) ialah 10:20 a.m. Pukul berapakah waktu di Istanbul (GMT +3)?",
+        options: ["8:20 a.m.", "12:20 p.m.", "1:20 p.m.", "11:20 a.m."],
+        answer: 1,
+        explanation: "Istanbul 2 jam lebih awal daripada Paris: 10:20 a.m. + 2 jam = 12:20 p.m."
+      },
+      {
+        question: "Mesyuarat dalam talian diadakan pada pukul 9:00 a.m. waktu London (GMT 0). Jika mesyuarat itu berlangsung selama 2 jam 30 minit, pukul berapakah ia tamat mengikut waktu Malaysia (GMT +8)?",
+        options: ["5:00 p.m.", "7:30 p.m.", "6:30 p.m.", "8:30 p.m."],
+        answer: 1,
+        explanation: "Mula waktu Malaysia = 9:00 a.m. + 8 jam = 5:00 p.m. Tamat = 5:00 p.m. + 2 jam 30 minit = 7:30 p.m."
+      },
+      {
+        question: "Mengapakah waktu di sebelah timur lebih awal berbanding waktu di sebelah barat?",
+        options: [
+          "Kerana Bumi berputar dari arah timur ke barat",
+          "Kerana Bumi berputar dari arah barat ke timur",
+          "Kerana Matahari bergerak mengelilingi Bumi",
+          "Kerana tarikan graviti Bulan"
+        ],
+        answer: 1,
+        explanation: "Putaran Bumi dari barat ke timur menyebabkan kawasan timur menghadap Matahari terlebih dahulu."
+      },
+      {
+        question: "Waktu di Tokyo (GMT +9) ialah 1:00 a.m. hari Jumaat. Hitung waktu dan hari di Kuala Lumpur (GMT +8).",
+        options: [
+          "12:00 tengah malam (Khamis)",
+          "2:00 a.m. (Jumaat)",
+          "12:00 tengah hari (Khamis)",
+          "11:00 p.m. (Khamis)"
+        ],
+        answer: 0,
+        explanation: "Kuala Lumpur 1 jam lebih lewat daripada Tokyo: 1:00 a.m. Jumaat - 1 jam = 12:00 tengah malam Khamis."
+      }
+    ]
   }
 ];
