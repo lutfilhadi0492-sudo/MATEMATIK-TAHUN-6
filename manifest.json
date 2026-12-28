@@ -1,16 +1,18 @@
 {
-  "name": "4RaisyaAdelia",
-  "short_name": "4RaisyaAdelia",
-  "start_url": "/4RAISYAADELIA/",
-  "scope": "/4RAISYAADELIA/",
+  "name": "Kertas Latihan & UASA Matematik Tahun 6",
+  "short_name": "Matematik Thn 6",
+  "start_url": "/MATEMATIK-TAHUN-6/",
+  "scope": "/MATEMATIK-TAHUN-6/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#4f46e5",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait",
   "icons": [
     {
-      "src": "https://flaticon.com",
+      "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
