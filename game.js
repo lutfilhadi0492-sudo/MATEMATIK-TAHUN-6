@@ -1,151 +1,161 @@
-let chapIdx = 0;
-let mode = "lesson";
-let qIdx = 0;
-let quizScore = 0;
+const STORAGE_KEY = "uasa_math_tahun6_v1";
+let progress = JSON.parse(localStorage.getItem(STORAGE_KEY)) || {};
 
-// Muat rekod kemajuan daripada pelayar (LocalStorage)
-let progressData = JSON.parse(localStorage.getItem("mathLabProgress")) || {};
+let currentChapterIndex = 0;
+let currentMode = "guided";
+let currentQuestionIndex = 0;
+let answered = false;
 
-function saveProgress(index, score) {
-  const prevBest = progressData[index]?.bestScore || 0;
-  const bestScore = Math.max(prevBest, score);
-  progressData[index] = {
-    bestScore: bestScore,
-    mastered: bestScore >= 7
-  };
-  localStorage.setItem("mathLabProgress", JSON.stringify(progressData));
-  refreshDropdown();
+const chapterSelect = document.getElementById("chapterSelect");
+const tabGuided = document.getElementById("tabGuided");
+const tabQuiz = document.getElementById("tabQuiz");
+const cardArea = document.getElementById("cardArea");
+
+function saveProgress() {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+  renderDropdown();
 }
 
-function refreshDropdown() {
-  const sel = document.getElementById("chapterSelect");
-  const currentVal = sel.value || 0;
-  sel.innerHTML = "";
-  textbook.forEach((ch, i) => {
+function getChapterScore(chId) {
+  const data = progress[chId] || { guided: {}, quiz: {} };
+  const gCount = Object.values(data.guided).filter(Boolean).length;
+  const qCount = Object.values(data.quiz).filter(Boolean).length;
+  return { gCount, qCount, total: gCount + qCount };
+}
+
+function renderDropdown() {
+  chapterSelect.innerHTML = "";
+  CHAPTERS.forEach((ch, idx) => {
+    const { total } = getChapterScore(ch.id);
+    const maxTotal = ch.guided.length + ch.quiz.length;
+    const icon = total === maxTotal ? "✅" : "📄";
     const opt = document.createElement("option");
-    opt.value = i;
-    const rec = progressData[i];
-    if (rec && rec.mastered) {
-      opt.textContent = `✅ ${ch.title} (${rec.bestScore}/10)`;
-    } else if (rec) {
-      opt.textContent = `📝 ${ch.title} (Terbaik: ${rec.bestScore}/10)`;
-    } else {
-      opt.textContent = ch.title;
-    }
-    sel.appendChild(opt);
+    opt.value = idx;
+    opt.textContent = `${icon} ${ch.title} (${total}/${maxTotal})`;
+    if (idx === currentChapterIndex) opt.selected = true;
+    chapterSelect.appendChild(opt);
   });
-  sel.value = currentVal;
-}
-
-function init() {
-  refreshDropdown();
-  loadChapter(0);
-}
-
-function loadChapter(index) {
-  chapIdx = Number(index);
-  mode = "lesson";
-  qIdx = 0;
-  quizScore = 0;
-  renderQuestion();
 }
 
 function renderQuestion() {
-  const ch = textbook[chapIdx];
-  const list = mode === "lesson" ? ch.lessons : ch.quiz;
-  const item = list[qIdx];
+  answered = false;
+  const ch = CHAPTERS[currentChapterIndex];
+  const list = currentMode === "guided" ? ch.guided : ch.quiz;
 
-  document.getElementById("pillLearn").className = mode === "lesson" ? "stage-pill active" : "stage-pill";
-  document.getElementById("pillQuiz").className = mode === "quiz" ? "stage-pill quiz-active" : "stage-pill";
-  document.getElementById("progressFill").style.width = `${(qIdx / list.length) * 100}%`;
-
-  let html = `<div class="subtitle" style="font-size:0.9rem; margin-bottom:6px;">
-    ${mode === "lesson" ? `Latihan Berpandu ${qIdx + 1} daripada 5` : `Soalan Kuiz ${qIdx + 1} daripada 10`}
-  </div><h2 style="margin-top:0;">${item.q}</h2>`;
-
-  if (mode === "lesson") {
-    html += `<div class="visual-box">${item.visual}</div>`;
-    html += `<div class="guide-steps">${item.guide}</div>`;
+  if (currentQuestionIndex >= list.length) {
+    const { gCount, qCount } = getChapterScore(ch.id);
+    const score = currentMode === "guided" ? gCount : qCount;
+    cardArea.innerHTML = `
+      <div style="text-align:center; padding:24px 10px;">
+        <h2>🎉 Tamat ${currentMode === "guided" ? "Bahagian A: Belajar Berpandu" : "Bahagian B: Kuiz UASA"}</h2>
+        <p style="margin:12px 0 20px; color:#475569;">Markah Anda: <strong>${score} / ${list.length}</strong></p>
+        <button class="next-btn" onclick="restartSection()">Ulang Semula Bahagian Ini</button>
+      </div>
+    `;
+    return;
   }
 
-  html += `<div class="options" id="optGrid"></div>`;
-  html += `<div class="feedback" id="fbBox"></div>`;
-  html += `<button class="next-btn" id="nextBtn" onclick="advance()">Teruskan →</button>`;
-  document.getElementById("contentArea").innerHTML = html;
+  const item = list[currentQuestionIndex];
+  const letters = ["A", "B", "C", "D"];
+  const headerLeft = currentMode === "guided"
+    ? `NOTA BERGAMBAR & LANGKAH ${currentQuestionIndex + 1} / ${list.length}`
+    : `SOALAN ${currentQuestionIndex + 1} / ${list.length}`;
+  const headerRight = item.sp ? `Standard: ${item.sp}` : "Format UASA";
 
-  const grid = document.getElementById("optGrid");
-  item.options.forEach((optText, i) => {
-    const btn = document.createElement("button");
-    btn.textContent = optText;
-    btn.onclick = () => handleAnswer(i);
-    grid.appendChild(btn);
+  const visualHtml = (typeof renderExamDiagram === "function" && item.visual)
+    ? renderExamDiagram(item.visual)
+    : "";
+
+  let guidedHtml = "";
+  if (currentMode === "guided" && item.steps && item.steps.length > 0) {
+    guidedHtml = `
+      <div class="guided-box">
+        <h4>📌 Nota Bergambar & Langkah Penyelesaian:</h4>
+        <ol>${item.steps.map(s => `<li>${s}</li>`).join("")}</ol>
+      </div>
+    `;
+  }
+
+  cardArea.innerHTML = `
+    <div class="q-header">
+      <span>${headerLeft}</span>
+      <span>${headerRight}</span>
+    </div>
+    ${visualHtml}
+    <div class="question-stem">${currentQuestionIndex + 1}. ${item.question}</div>
+    ${guidedHtml}
+    <div class="options-list">
+      ${item.options.map((opt, i) => `
+        <button class="option-btn" data-index="${i}">
+          <span class="opt-letter">${letters[i]}</span>
+          <span>${opt}</span>
+        </button>
+      `).join("")}
+    </div>
+    <div id="feedbackContainer"></div>
+  `;
+
+  document.querySelectorAll(".option-btn").forEach(btn => {
+    btn.addEventListener("click", () => handleAnswer(parseInt(btn.dataset.index, 10)));
   });
 }
 
-function handleAnswer(selected) {
-  const ch = textbook[chapIdx];
-  const list = mode === "lesson" ? ch.lessons : ch.quiz;
-  const item = list[qIdx];
-  const fb = document.getElementById("fbBox");
-  document.querySelectorAll("#optGrid button").forEach(b => (b.disabled = true));
+function handleAnswer(selectedIdx) {
+  if (answered) return;
+  answered = true;
 
-  if (selected === item.ans) {
-    if (mode === "quiz") quizScore++;
-    fb.className = "feedback ok";
-    fb.innerHTML = `✅ <strong>Tahniah, tepat sekali!</strong> ${item.explain}`;
-  } else {
-    fb.className = "feedback no";
-    fb.innerHTML = `❌ <strong>Kurang tepat.</strong> ${item.explain}`;
+  const ch = CHAPTERS[currentChapterIndex];
+  const list = currentMode === "guided" ? ch.guided : ch.quiz;
+  const item = list[currentQuestionIndex];
+  const isCorrect = selectedIdx === item.answer;
+
+  if (!progress[ch.id]) progress[ch.id] = { guided: {}, quiz: {} };
+  if (isCorrect) {
+    progress[ch.id][currentMode][currentQuestionIndex] = true;
+    saveProgress();
   }
-  fb.style.display = "block";
-  document.getElementById("nextBtn").style.display = "block";
+
+  document.querySelectorAll(".option-btn").forEach((btn, idx) => {
+    btn.disabled = true;
+    if (idx === item.answer) btn.classList.add("correct");
+    else if (idx === selectedIdx && !isCorrect) btn.classList.add("wrong");
+  });
+
+  document.getElementById("feedbackContainer").innerHTML = `
+    <div class="feedback-box">
+      <div>
+        <strong>${isCorrect ? "✅ Jawapan Tepat!" : "❌ Kurang Tepat."}</strong>
+        <div style="font-size:0.9rem; margin-top:4px;">${item.explanation || ""}</div>
+      </div>
+      <button class="next-btn" onclick="nextQuestion()">Soalan Seterusnya →</button>
+    </div>
+  `;
 }
 
-function advance() {
-  const ch = textbook[chapIdx];
-  const list = mode === "lesson" ? ch.lessons : ch.quiz;
-  qIdx++;
+function nextQuestion() { currentQuestionIndex++; renderQuestion(); }
+function restartSection() { currentQuestionIndex = 0; renderQuestion(); }
 
-  if (qIdx < list.length) {
-    renderQuestion();
-  } else if (mode === "lesson") {
-    document.getElementById("progressFill").style.width = "100%";
-    document.getElementById("contentArea").innerHTML = `
-      <div class="summary">
-        <h2>🎉 Latihan Berpandu Tamat!</h2>
-        <p>Anda telah menyelesaikan 5 contoh berpandu untuk <strong>${ch.title}</strong>.<br>Sedia untuk menjawab 10 soalan kuiz tanpa bantuan?</p>
-        <button style="background:var(--purple); margin-top:12px;" onclick="startQuiz()">Mula Kuiz 10 Soalan 🏆</button>
-      </div>`;
-  } else {
-    document.getElementById("progressFill").style.width = "100%";
-    saveProgress(chapIdx, quizScore);
-    const passed = quizScore >= 7;
-    const nextChap = chapIdx + 1;
-    const hasNext = nextChap < textbook.length;
-
-    document.getElementById("contentArea").innerHTML = `
-      <div class="summary">
-        <h2>${passed ? "🏆 Tahniah, Bab Dikuasai!" : "📚 Teruskan Berlatih!"}</h2>
-        <div class="big-score">${quizScore} / 10</div>
-        <p>${passed ? "Rekod kemajuan anda telah disimpan!" : "Sila ulang kaji 5 latihan berpandu dan cuba kuiz semula untuk capai sekurang-kurangnya 7/10!"}</p>
-        <div style="display:flex; gap:10px; justify-content:center; margin-top:14px; flex-wrap:wrap;">
-          <button style="background:#334155;" onclick="loadChapter(${chapIdx})">Ulang Semula Bab ↻</button>
-          ${passed && hasNext ? `<button style="background:var(--success); color:#0f172a;" onclick="goNextChapter(${nextChap})">Tajuk Seterusnya →</button>` : ""}
-        </div>
-      </div>`;
-  }
-}
-
-function goNextChapter(nextIdx) {
-  document.getElementById("chapterSelect").value = nextIdx;
-  loadChapter(nextIdx);
-}
-
-function startQuiz() {
-  mode = "quiz";
-  qIdx = 0;
-  quizScore = 0;
+chapterSelect.addEventListener("change", e => {
+  currentChapterIndex = parseInt(e.target.value, 10);
+  currentQuestionIndex = 0;
   renderQuestion();
-}
+});
 
-init();
+tabGuided.addEventListener("click", () => {
+  currentMode = "guided";
+  currentQuestionIndex = 0;
+  tabGuided.classList.add("active");
+  tabQuiz.classList.remove("active");
+  renderQuestion();
+});
+
+tabQuiz.addEventListener("click", () => {
+  currentMode = "quiz";
+  currentQuestionIndex = 0;
+  tabQuiz.classList.add("active");
+  tabGuided.classList.remove("active");
+  renderQuestion();
+});
+
+renderDropdown();
+renderQuestion();
