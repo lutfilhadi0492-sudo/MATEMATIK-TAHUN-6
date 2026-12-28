@@ -3,35 +3,40 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Makmal Matematik Interaktif (12 Tahun)</title>
+  <title>Kertas Latihan & UASA Matematik Tahun 6 (12 Tahun)</title>
   <link rel="stylesheet" href="style.css" />
-  <link rel="manifest" href="manifest.json">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="4RaisyaAdelia">
-<link rel="apple-touch-icon" href="https://flaticon.com">
+  <link rel="manifest" href="manifest.json" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="4RaisyaAdelia" />
 </head>
 <body>
-  <div class="app">
-    <header>
-      <div>
-        <strong>📘 Makmal Matematik Interaktif</strong><br />
-        <small class="subtitle">Latihan & Kuiz Buku Teks (12 Tahun)</small>
+  <div class="exam-wrapper">
+    <header class="exam-header">
+      <div class="exam-title-block">
+        <span class="exam-code">KSSR SEMAKAN • TAHUN 6 (12 TAHUN)</span>
+        <h1>Kertas Latihan & Ujian Matematik</h1>
+        <p>10 Langkah Belajar Berpandu & 20 Soalan Kuiz Format UASA</p>
       </div>
-      <select class="chapter-select" id="chapterSelect" onchange="loadChapter(this.value)"></select>
+      <div class="exam-controls">
+        <label for="chapterSelect">Pilih Tajuk:</label>
+        <select id="chapterSelect"></select>
+      </div>
     </header>
 
-    <div class="stage-banner">
-      <div class="stage-pill active" id="pillLearn">📖 Tahap 1: Belajar Berpandu (5 Soalan)</div>
-      <div class="stage-pill" id="pillQuiz">🏆 Tahap 2: Kuiz Bab (10 Soalan)</div>
-    </div>
+    <nav class="exam-tabs">
+      <button id="tabGuided" class="tab-btn active">
+        📘 Bahagian A: Belajar Berpandu (10 Langkah)
+      </button>
+      <button id="tabQuiz" class="tab-btn">
+        📝 Bahagian B: Kuiz Format Peperiksaan (20 Soalan)
+      </button>
+    </nav>
 
-    <div class="card">
-      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
-      <div id="contentArea"></div>
-    </div>
+    <main id="cardArea" class="exam-paper"></main>
   </div>
 
+  <script src="visuals.js"></script>
   <script src="chapters.js"></script>
   <script src="game.js"></script>
 </body>
