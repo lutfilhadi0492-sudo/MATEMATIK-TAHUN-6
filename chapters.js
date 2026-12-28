@@ -1578,5 +1578,362 @@ const CHAPTERS = [
         explanation: "Kuala Lumpur 1 jam lebih lewat daripada Tokyo: 1:00 a.m. Jumaat - 1 jam = 12:00 tengah malam Khamis."
       }
     ]
+  },
+];
+  {
+    id: "t6_bab5",
+    title: "Tajuk 5: Ukuran dan Sukatan (Kaedah Unitari)",
+    guided: [
+      {
+        sp: "5.1.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Buku A: Tebal = 2 cm + 4 cm = 6 cm (3 kali tebal Buku B)",
+          part1: "Buku B: Tebal 2 cm → Jisim 500 g",
+          part2: "Buku A (6 cm): 3 × 500 g = 1 500 g = 1.5 kg",
+          splitPct: 35,
+          formula: "6 cm ÷ 2 cm = 3 kali ganda → 3 × 500 g = 1 500 g = 1.5 kg",
+          caption: "Nota Bergambar 1: Hubungan Panjang & Jisim (Buku Teks m/s 163)"
+        },
+        question: "Buku B mempunyai ketebalan 2 cm dan jisim 500 g. Buku A mempunyai panjang dan lebar yang sama tetapi tebalnya lebih 4 cm daripada Buku B. Hitung jisim, dalam kg, bagi Buku A.",
+        steps: [
+          "Cari ketebalan Buku A: 2 cm + 4 cm = 6 cm.",
+          "Bandingkan ketebalan: 6 cm ialah 3 kali ketebalan Buku B (6 ÷ 2 = 3).",
+          "Hitung jisim Buku A: 3 × 500 g = 1 500 g. Tukar ke kg: 1 500 ÷ 1 000 = 1.5 kg."
+        ],
+        options: ["1.0 kg", "1.5 kg", "2.0 kg", "2.5 kg"],
+        answer: 1,
+        explanation: "Tebal Buku A = 6 cm (3 × 2 cm). Jisim = 3 × 500 g = 1 500 g = 1.5 kg."
+      },
+      {
+        sp: "5.1.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Rod Besi 12 m dipotong kepada A (3 m), B (5 m) dan C (4 m)",
+          part1: "Langkah 1 (1 m): 2.664 kg ÷ 3 = 0.888 kg",
+          part2: "Langkah 2 (Rod B, 5 m): 5 × 0.888 kg = 4.44 kg",
+          splitPct: 48,
+          formula: "Kaedah Unitari: Cari nilai 1 unit (1 m) dahulu!",
+          caption: "Nota Bergambar 2: Masalah Rod Besi (Buku Teks m/s 163)"
+        },
+        question: "Sebatang rod besi 12 m dipotong kepada 3 bahagian: A (3 m), B (5 m) dan C (4 m). Jisim rod besi A ialah 2.664 kg. Berapakah jisim bagi rod besi yang terpanjang?",
+        steps: [
+          "Langkah 1: Cari jisim untuk 1 m rod besi → 2.664 kg ÷ 3 = 0.888 kg.",
+          "Langkah 2: Rod terpanjang ialah rod B (5 m).",
+          "Hitung jisim rod B: 5 × 0.888 kg = 4.440 kg (atau 4.44 kg)."
+        ],
+        options: ["3.552 kg", "4.44 kg", "5.328 kg", "0.888 kg"],
+        answer: 1,
+        explanation: "1 m = 2.664 ÷ 3 = 0.888 kg. Rod terpanjang (5 m) = 5 × 0.888 kg = 4.44 kg."
+      },
+      {
+        sp: "5.1.2",
+        visual: {
+          type: "bar_model",
+          topLabel: "Jarak 100 km menggunakan 8 ℓ petrol",
+          part1: "1 ℓ petrol = 100 km ÷ 8 = 12.5 km",
+          part2: "20 ℓ petrol = 20 × 12.5 km = 250 km",
+          splitPct: 45,
+          formula: "Cari jarak untuk 1 ℓ dahulu, kemudian darab 20 ℓ",
+          caption: "Nota Bergambar 3: Hubungan Panjang & Isi Padu Cecair"
+        },
+        question: "Sebuah kereta memerlukan 8 ℓ petrol untuk bergerak sejauh 100 km. Berapakah jarak yang dapat dilalui dengan 20 ℓ petrol?",
+        steps: [
+          "Cari jarak bagi 1 ℓ petrol: 100 km ÷ 8 = 12.5 km.",
+          "Darabkan dengan 20 ℓ: 20 × 12.5 km = 250 km.",
+          "Jawapan = 250 km."
+        ],
+        options: ["200 km", "225 km", "250 km", "280 km"],
+        answer: 2,
+        explanation: "1 ℓ = 12.5 km, maka 20 ℓ = 20 × 12.5 km = 250 km."
+      },
+      {
+        sp: "5.1.3",
+        visual: {
+          type: "bar_model",
+          topLabel: "500 g gula melarut dalam 2.5 ℓ air",
+          part1: "1 ℓ air = 500 g ÷ 2.5 = 200 g gula",
+          part2: "4 ℓ air = 4 × 200 g = 800 g gula",
+          splitPct: 45,
+          formula: "500 g ÷ 2.5 ℓ = 200 g setiap 1 ℓ",
+          caption: "Nota Bergambar 4: Hubungan Jisim & Isi Padu Cecair"
+        },
+        question: "Sebanyak 500 g gula dilarutkan ke dalam 2.5 ℓ air untuk membuat air sirap. Berapakah jisim gula yang diperlukan untuk 4 ℓ air dengan kepekatan yang sama?",
+        steps: [
+          "Cari jisim gula bagi 1 ℓ air: 500 g ÷ 2.5 = 5 000 ÷ 25 = 200 g.",
+          "Darabkan dengan 4 ℓ air: 4 × 200 g = 800 g.",
+          "Jawapan = 800 g (atau 0.8 kg)."
+        ],
+        options: ["600 g", "750 g", "800 g", "1 000 g"],
+        answer: 2,
+        explanation: "1 ℓ air perlukan 200 g gula. Untuk 4 ℓ = 4 × 200 g = 800 g."
+      },
+      {
+        sp: "5.1.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "6 m kain berjisim 1.44 kg",
+          part1: "1 m kain = 1.44 kg ÷ 6 = 0.24 kg (240 g)",
+          part2: "2.5 m kain = 2.5 × 240 g = 600 g",
+          splitPct: 50,
+          formula: "1.44 kg = 1 440 g → 1 440 g ÷ 6 = 240 g/m",
+          caption: "Nota Bergambar 5: Kaedah Unitari Melibatkan Perpuluhan"
+        },
+        question: "Jisim bagi 6 m gulung kain ialah 1.44 kg. Hitung jisim, dalam g, bagi 2.5 m kain yang sama.",
+        steps: [
+          "Tukar 1.44 kg kepada gram: 1.44 × 1 000 = 1 440 g.",
+          "Cari jisim 1 m kain: 1 440 g ÷ 6 = 240 g.",
+          "Hitung jisim 2.5 m: 2.5 × 240 g = 600 g."
+        ],
+        options: ["480 g", "540 g", "600 g", "720 g"],
+        answer: 2,
+        explanation: "1 m = 240 g. Maka 2.5 m = 2.5 × 240 g = 600 g."
+      },
+      {
+        sp: "5.1.2",
+        visual: {
+          type: "bar_model",
+          topLabel: "Panjang Paip: 15 m | Isi Padu Air: 450 ℓ",
+          part1: "1 m paip menampung: 450 ℓ ÷ 15 = 30 ℓ",
+          part2: "8 m paip = 8 × 30 ℓ = 240 ℓ",
+          splitPct: 53,
+          formula: "450 ℓ ÷ 15 m = 30 ℓ/m",
+          caption: "Nota Bergambar 6: Isi Padu Air Mengikut Panjang Paip"
+        },
+        question: "Sebatang paip sepanjang 15 m dapat menampung 450 ℓ air. Berapakah isi padu air di dalam bahagian paip sepanjang 8 m?",
+        steps: [
+          "Cari isi padu bagi 1 m paip: 450 ℓ ÷ 15 = 30 ℓ.",
+          "Darabkan dengan 8 m: 8 × 30 ℓ = 240 ℓ.",
+          "Jawapan = 240 ℓ."
+        ],
+        options: ["210 ℓ", "240 ℓ", "270 ℓ", "300 ℓ"],
+        answer: 1,
+        explanation: "1 m = 30 ℓ. Untuk 8 m = 8 × 30 ℓ = 240 ℓ."
+      },
+      {
+        sp: "5.1.3",
+        visual: {
+          type: "bar_model",
+          topLabel: "3 botol minyak = 4.5 ℓ (Jisim = 4.05 kg)",
+          part1: "1 botol (1.5 ℓ) = 4.05 kg ÷ 3 = 1.35 kg",
+          part2: "5 botol = 5 × 1.35 kg = 6.75 kg",
+          splitPct: 45,
+          formula: "Cari jisim 1 botol dahulu: 4.05 kg ÷ 3 = 1.35 kg",
+          caption: "Nota Bergambar 7: Perbandingan Bilangan Botol, Isi Padu & Jisim"
+        },
+        question: "Jisim bagi 3 botol minyak masak yang setiap satunya berisi 1.5 ℓ ialah 4.05 kg. Hitung jisim bagi 5 botol minyak masak yang sama.",
+        steps: [
+          "Cari jisim 1 botol minyak masak: 4.05 kg ÷ 3 = 1.35 kg.",
+          "Darabkan dengan 5 botol: 5 × 1.35 kg = 6.75 kg.",
+          "Jawapan = 6.75 kg."
+        ],
+        options: ["5.40 kg", "6.25 kg", "6.75 kg", "7.50 kg"],
+        answer: 2,
+        explanation: "1 botol = 1.35 kg, maka 5 botol = 5 × 1.35 kg = 6.75 kg."
+      },
+      {
+        sp: "5.2.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Tali Asal: 10 m | Jisim Asal: 800 g",
+          part1: "Dipotong & Digunakan: 3.5 m (280 g)",
+          part2: "Baki Tali: 6.5 m → 6.5 × 80 g = 520 g",
+          splitPct: 35,
+          formula: "1 m = 80 g | Baki = 10 m - 3.5 m = 6.5 m",
+          caption: "Nota Bergambar 8: Masalah Melibatkan Baki Panjang & Jisim"
+        },
+        question: "Segulung tali sepanjang 10 m mempunyai jisim 800 g. Jika 3.5 m daripada tali itu dipotong, berapakah jisim, dalam g, baki tali yang tinggal?",
+        steps: [
+          "Cari jisim 1 m tali: 800 g ÷ 10 = 80 g.",
+          "Cari baki panjang tali: 10 m - 3.5 m = 6.5 m.",
+          "Hitung jisim baki tali: 6.5 × 80 g = 520 g."
+        ],
+        options: ["280 g", "480 g", "520 g", "560 g"],
+        answer: 2,
+        explanation: "1 m = 80 g. Baki tali = 6.5 m × 80 g = 520 g."
+      },
+      {
+        sp: "5.2.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Jumlah Jus Oren: 3.6 ℓ (3 600 mℓ)",
+          part1: "4 biji jag = 3 600 mℓ → 1 jag = 900 mℓ",
+          part2: "1 jag diisi ke dalam 6 gelas = 900 ÷ 6 = 150 mℓ",
+          splitPct: 50,
+          formula: "3 600 mℓ ÷ 4 ÷ 6 = 150 mℓ setiap gelas",
+          caption: "Nota Bergambar 9: Pembahagian Berturut-turut Isi Padu Cecair"
+        },
+        question: "Sebanyak 3.6 ℓ jus oren dituang sama banyak ke dalam 4 biji jag. Setiap jag pula dituang sama banyak ke dalam 6 biji gelas. Berapakah isi padu, dalam mℓ, jus di dalam sebiji gelas?",
+        steps: [
+          "Tukar 3.6 ℓ kepada mℓ: 3.6 × 1 000 = 3 600 mℓ.",
+          "Isi padu 1 jag: 3 600 mℓ ÷ 4 = 900 mℓ.",
+          "Isi padu 1 gelas: 900 mℓ ÷ 6 = 150 mℓ."
+        ],
+        options: ["120 mℓ", "150 mℓ", "180 mℓ", "225 mℓ"],
+        answer: 1,
+        explanation: "3 600 mℓ ÷ 4 = 900 mℓ; kemudian 900 mℓ ÷ 6 = 150 mℓ."
+      },
+      {
+        sp: "5.2.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Jarak Rumah ke Sekolah: 2.4 km (Pergi & Balik = 4.8 km/hari)",
+          part1: "5 hari persekolahan = 5 × 4.8 km = 24 km",
+          part2: "Petrol (1 km = 0.08 ℓ): 24 × 0.08 ℓ = 1.92 ℓ",
+          splitPct: 50,
+          formula: "Jarak 5 hari = 24 km → Petrol = 24 × 0.08 ℓ = 1.92 ℓ",
+          caption: "Nota Bergambar 10: Masalah Harian Jarak & Petrol (KBAT)"
+        },
+        question: "Jarak dari rumah Encik Hadi ke sekolah ialah 2.4 km. Dia memandu pergi dan balik setiap hari selama 5 hari. Jika keretanya menggunakan 0.08 ℓ petrol bagi setiap 1 km, hitung jumlah isi padu petrol yang digunakan.",
+        steps: [
+          "Jarak pergi dan balik sehari: 2.4 km × 2 = 4.8 km.",
+          "Jumlah jarak selama 5 hari: 4.8 km × 5 = 24 km.",
+          "Jumlah petrol digunakan: 24 × 0.08 ℓ = 1.92 ℓ."
+        ],
+        options: ["0.96 ℓ", "1.44 ℓ", "1.92 ℓ", "2.40 ℓ"],
+        answer: 2,
+        explanation: "Jumlah jarak = 2.4 × 2 × 5 = 24 km. Petrol = 24 × 0.08 ℓ = 1.92 ℓ."
+      }
+    ],
+    quiz: [
+      {
+        visual: {
+          type: "bar_model",
+          topLabel: "Dawai 4 m berjisim 320 g",
+          part1: "1 m = 80 g",
+          part2: "7 m = ?",
+          splitPct: 40,
+          formula: "(320 g ÷ 4) × 7",
+          caption: "Rajah 1"
+        },
+        question: "Jisim bagi 4 m dawai ialah 320 g. Hitung jisim bagi 7 m dawai yang sama.",
+        options: ["480 g", "560 g", "640 g", "720 g"],
+        answer: 1,
+        explanation: "1 m = 320 ÷ 4 = 80 g. Maka 7 m = 7 × 80 g = 560 g."
+      },
+      {
+        question: "Sebuah kereta bergerak sejauh 180 km menggunakan 15 ℓ petrol. Berapakah jarak yang dapat dilalui dengan 1 ℓ petrol?",
+        options: ["10 km", "12 km", "15 km", "18 km"],
+        answer: 1,
+        explanation: "180 km ÷ 15 ℓ = 12 km."
+      },
+      {
+        question: "Jisim 5 bungkus garam yang sama ialah 2.25 kg. Berapakah jisim, dalam g, bagi 2 bungkus garam itu?",
+        options: ["450 g", "850 g", "900 g", "1 125 g"],
+        answer: 2,
+        explanation: "1 bungkus = 2 250 g ÷ 5 = 450 g. Maka 2 bungkus = 900 g."
+      },
+      {
+        question: "Sebanyak 1.8 ℓ air sirap dibahagikan sama banyak ke dalam 9 biji cawan. Hitung isi padu, dalam mℓ, air sirap dalam 4 biji cawan.",
+        options: ["200 mℓ", "600 mℓ", "800 mℓ", "900 mℓ"],
+        answer: 2,
+        explanation: "1 cawan = 1 800 mℓ ÷ 9 = 200 mℓ. Maka 4 cawan = 4 × 200 mℓ = 800 mℓ."
+      },
+      {
+        visual: {
+          type: "bar_model",
+          topLabel: "Kayu P (2 m) = 1.4 kg | Kayu Q = 3 kali panjang Kayu P",
+          part1: "Kayu P: 2 m (1.4 kg)",
+          part2: "Kayu Q: 6 m (? kg)",
+          splitPct: 33,
+          formula: "3 × 1.4 kg",
+          caption: "Rajah 2"
+        },
+        question: "Panjang kayu P ialah 2 m dan jisimnya 1.4 kg. Panjang kayu Q ialah 3 kali panjang kayu P. Hitung jisim kayu Q.",
+        options: ["2.8 kg", "4.2 kg", "4.8 kg", "5.6 kg"],
+        answer: 1,
+        explanation: "Jisim kayu Q = 3 × 1.4 kg = 4.2 kg."
+      },
+      {
+        question: "Seorang pelari berlari sejauh 2.5 km dalam masa 10 minit. Dengan kelajuan yang sama, berapakah jarak yang dilaluinya dalam 24 minit?",
+        options: ["5.0 km", "5.5 km", "6.0 km", "6.5 km"],
+        answer: 2,
+        explanation: "1 minit = 0.25 km. Dalam 24 minit = 24 × 0.25 km = 6.0 km."
+      },
+      {
+        question: "Sebanyak 350 g tepung digunakan untuk membuat 14 biji kuih. Berapakah jisim tepung, dalam kg, untuk membuat 40 biji kuih yang sama?",
+        options: ["0.8 kg", "1.0 kg", "1.2 kg", "1.4 kg"],
+        answer: 1,
+        explanation: "1 biji kuih = 350 g ÷ 14 = 25 g. 40 biji = 40 × 25 g = 1 000 g = 1.0 kg."
+      },
+      {
+        question: "Isi padu 6 tin cat ialah 15 ℓ dan jumlah jisimnya ialah 18.6 kg. Hitung jisim bagi 1 tin cat.",
+        options: ["2.5 kg", "3.1 kg", "3.6 kg", "4.2 kg"],
+        answer: 1,
+        explanation: "18.6 kg ÷ 6 = 3.1 kg."
+      },
+      {
+        question: "Sebatang paip bocor menitis 45 mℓ air setiap 3 minit. Berapakah isi padu air, dalam ℓ, yang menitis dalam masa 1 jam?",
+        options: ["0.45 ℓ", "0.9 ℓ", "1.35 ℓ", "2.7 ℓ"],
+        answer: 1,
+        explanation: "1 minit = 15 mℓ. 1 jam (60 minit) = 60 × 15 mℓ = 900 mℓ = 0.9 ℓ."
+      },
+      {
+        question: "Panjang reben biru ialah 4.5 m dan jisimnya 90 g. Reben merah daripada jenis yang sama berjisim 150 g. Berapakah panjang reben merah?",
+        options: ["6.0 m", "6.5 m", "7.5 m", "8.0 m"],
+        answer: 2,
+        explanation: "1 m = 90 g ÷ 4.5 = 20 g. Panjang reben merah = 150 g ÷ 20 g = 7.5 m."
+      },
+      {
+        question: "Sebanyak 2.4 kg gula dibungkus sama banyak ke dalam 8 paket. Berapakah jisim, dalam g, bagi 3 paket gula itu?",
+        options: ["300 g", "600 g", "900 g", "1 200 g"],
+        answer: 2,
+        explanation: "1 paket = 2 400 g ÷ 8 = 300 g. 3 paket = 900 g."
+      },
+      {
+        question: "Sebuah mesin mencetak 120 helai kertas dalam 4 minit. Berapa lama masa diambil untuk mencetak 450 helai kertas?",
+        options: ["12 minit", "15 minit", "18 minit", "20 minit"],
+        answer: 1,
+        explanation: "1 minit = 30 helai. 450 ÷ 30 = 15 minit."
+      },
+      {
+        question: "Jarak 12 km pada peta diwakili oleh 3 cm. Berapakah jarak sebenar bagi 7.5 cm pada peta itu?",
+        options: ["24 km", "28 km", "30 km", "32 km"],
+        answer: 2,
+        explanation: "1 cm = 12 km ÷ 3 = 4 km. Maka 7.5 cm = 7.5 × 4 km = 30 km."
+      },
+      {
+        question: "Sebanyak 4.2 ℓ susu segar dicampur dengan 1.8 ℓ air. Campuran itu dituang sama banyak ke dalam 12 botol. Hitung isi padu, dalam mℓ, setiap botol.",
+        options: ["450 mℓ", "500 mℓ", "550 mℓ", "600 mℓ"],
+        answer: 1,
+        explanation: "Jumlah = 6.0 ℓ = 6 000 mℓ. 6 000 mℓ ÷ 12 = 500 mℓ."
+      },
+      {
+        question: "Jisim 8 biji epal yang sama saiz ialah 1.28 kg. Hitung jisim bagi 5 biji epal tersebut.",
+        options: ["0.64 kg", "0.75 kg", "0.80 kg", "0.96 kg"],
+        answer: 2,
+        explanation: "1 biji = 1.28 kg ÷ 8 = 0.16 kg. 5 biji = 5 × 0.16 kg = 0.80 kg."
+      },
+      {
+        question: "Sebatang tiang sepanjang 9 m berjisim 27.9 kg. Jika 2 m dipotong daripada tiang itu, berapakah jisim bahagian yang tinggal?",
+        options: ["6.2 kg", "18.6 kg", "21.7 kg", "24.8 kg"],
+        answer: 2,
+        explanation: "1 m = 27.9 ÷ 9 = 3.1 kg. Baki 7 m = 7 × 3.1 kg = 21.7 kg."
+      },
+      {
+        question: "Untuk membuat 500 mℓ air teh, 15 g serbuk teh digunakan. Berapakah serbuk teh yang diperlukan untuk 2.5 ℓ air teh?",
+        options: ["60 g", "75 g", "90 g", "105 g"],
+        answer: 1,
+        explanation: "2.5 ℓ = 2 500 mℓ (5 kali ganda 500 mℓ). 5 × 15 g = 75 g."
+      },
+      {
+        question: "Panjang langkah Amin ialah 0.65 m. Berapakah jarak, dalam m, yang dilaluinya selepas mengambil 40 langkah?",
+        options: ["24 m", "26 m", "28 m", "30 m"],
+        answer: 1,
+        explanation: "40 × 0.65 m = 26 m."
+      },
+      {
+        question: "Sebuah tangki diisi penuh dengan 48 ℓ air dalam masa 6 minit. Berapakah isi padu air di dalam tangki selepas 4 minit 30 saat?",
+        options: ["32 ℓ", "36 ℓ", "40 ℓ", "42 ℓ"],
+        answer: 1,
+        explanation: "1 minit = 8 ℓ. Dalam 4.5 minit = 4.5 × 8 ℓ = 36 ℓ."
+      },
+      {
+        question: "Sebanyak 3 gulung tali setiap satunya 4.2 m digabungkan dan dipotong kepada 7 bahagian sama panjang. Hitung panjang setiap bahagian.",
+        options: ["1.6 m", "1.8 m", "2.1 m", "2.4 m"],
+        answer: 1,
+        explanation: "Jumlah panjang = 3 × 4.2 m = 12.6 m. 12.6 m ÷ 7 = 1.8 m."
+      }
+    ]
   }
 ];
