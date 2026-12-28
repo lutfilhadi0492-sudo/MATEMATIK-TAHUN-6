@@ -1935,5 +1935,360 @@ const CHAPTERS = [
         explanation: "Jumlah panjang = 3 × 4.2 m = 12.6 m. 12.6 m ÷ 7 = 1.8 m."
       }
     ]
+  },
+];
+  {
+    id: "t6_bab6",
+    title: "Tajuk 6: Ruang (Poligon Sekata & Bulatan)",
+    guided: [
+      {
+        sp: "6.1.1",
+        visual: {
+          type: "polygon",
+          sides: 3,
+          angle: "60°",
+          side: "4 cm",
+          caption: "Nota Bergambar 1: Segi Tiga Sama Sisi (Buku Teks m/s 174-176)"
+        },
+        question: "Rajah di atas menunjukkan sebuah segi tiga sama sisi dengan panjang sisi 4 cm. Berapakah nilai setiap sudut pedalamannya apabila diukur dengan protraktor?",
+        steps: [
+          "Segi tiga sama sisi mempunyai 3 sisi yang sama panjang.",
+          "Ketiga-tiga sudut pedalamannya juga sama besar (180° ÷ 3).",
+          "Setiap sudut pedalaman segi tiga sama sisi ialah 60°."
+        ],
+        options: ["45°", "60°", "90°", "120°"],
+        answer: 1,
+        explanation: "Setiap sudut pedalaman bagi segi tiga sama sisi ialah 60°."
+      },
+      {
+        sp: "6.1.1",
+        visual: {
+          type: "polygon",
+          sides: 4,
+          angle: "90°",
+          side: "5 unit",
+          caption: "Nota Bergambar 2: Segi Empat Sama pada Kertas Grid (Buku Teks m/s 178)"
+        },
+        question: "Apakah nilai setiap sudut pedalaman bagi sebuah segi empat sama?",
+        steps: [
+          "Segi empat sama mempunyai 4 sisi sama panjang dan 4 bucu bersudut tegak.",
+          "Hasil tambah sudut pedalaman segi empat ialah 360° (360° ÷ 4).",
+          "Setiap sudut pedalamannya ialah 90°."
+        ],
+        options: ["60°", "90°", "108°", "135°"],
+        answer: 1,
+        explanation: "Setiap sudut pedalaman segi empat sama ialah sudut tegak 90°."
+      },
+      {
+        sp: "6.1.1",
+        visual: {
+          type: "polygon",
+          sides: 5,
+          angle: "108°",
+          side: "5 cm",
+          caption: "Nota Bergambar 3: Pentagon Sekata (Buku Teks m/s 179)"
+        },
+        question: "Untuk melukis sebuah pentagon sekata menggunakan pembaris dan protraktor, berapakah nilai sudut pedalaman yang perlu diukur pada setiap bucu?",
+        steps: [
+          "Pentagon sekata mempunyai 5 sisi sama panjang.",
+          "Hasil tambah sudut pedalamannya ialah 540°.",
+          "Nilai setiap sudut pedalaman = 540° ÷ 5 = 108°."
+        ],
+        options: ["90°", "108°", "120°", "135°"],
+        answer: 1,
+        explanation: "Setiap sudut pedalaman bagi pentagon sekata ialah 108°."
+      },
+      {
+        sp: "6.1.1",
+        visual: {
+          type: "polygon",
+          sides: 6,
+          angle: "120°",
+          side: "4 cm",
+          caption: "Nota Bergambar 4: Heksagon Sekata (Buku Teks m/s 180)"
+        },
+        question: "Rajah di atas menunjukkan sebuah heksagon sekata. Nyatakan nilai bagi setiap sudut pedalamannya.",
+        steps: [
+          "Heksagon sekata mempunyai 6 sisi yang sama panjang.",
+          "Hasil tambah sudut pedalamannya ialah 720°.",
+          "Setiap sudut pedalaman = 720° ÷ 6 = 120°."
+        ],
+        options: ["108°", "120°", "128.5°", "135°"],
+        answer: 1,
+        explanation: "Setiap sudut pedalaman bagi heksagon sekata ialah 120°."
+      },
+      {
+        sp: "6.1.1",
+        visual: {
+          type: "polygon",
+          sides: 8,
+          angle: "135°",
+          side: "4 cm",
+          caption: "Nota Bergambar 5: Oktagon Sekata (Buku Teks m/s 183)"
+        },
+        question: "Sebuah oktagon sekata mempunyai 8 sisi sama panjang. Berapakah nilai setiap sudut pedalamannya?",
+        steps: [
+          "Oktagon sekata mempunyai 8 sisi sama panjang (heptagon 7 sisi = 128.5°).",
+          "Hasil tambah sudut pedalaman oktagon ialah 1 080°.",
+          "Setiap sudut pedalaman = 1 080° ÷ 8 = 135°."
+        ],
+        options: ["120°", "128.5°", "135°", "140°"],
+        answer: 2,
+        explanation: "Setiap sudut pedalaman bagi oktagon sekata ialah 135°."
+      },
+      {
+        sp: "6.2.1",
+        visual: {
+          type: "circle",
+          p1: "P",
+          p2: "Q",
+          p3: "T",
+          info: "O = Pusat | PQ = Diameter | OT = Jejari",
+          caption: "Nota Bergambar 6: Ciri-ciri Bulatan (Buku Teks m/s 186 & 189)"
+        },
+        question: "Berdasarkan rajah bulatan di atas, garis lurus PQ menghubungkan dua titik pada lilitan dan melalui pusat bulatan O. Apakah nama garis lurus PQ?",
+        steps: [
+          "Titik O di tengah-tengah ialah Pusat Bulatan.",
+          "Garis OT dari pusat ke lilitan ialah Jejari.",
+          "Garis PQ yang merentasi pusat bulatan dari lilitan ke lilitan ialah Diameter."
+        ],
+        options: ["Jejari", "Diameter", "Lilitan", "Perentas"],
+        answer: 1,
+        explanation: "Garis lurus yang menghubungkan dua titik pada lilitan dan melalui pusat bulatan O ialah Diameter."
+      },
+      {
+        sp: "6.2.2",
+        visual: {
+          type: "circle",
+          p1: "P",
+          p2: "T",
+          p3: "H",
+          info: "Jejari OH = 3.5 cm → Diameter PT = 2 × 3.5 cm = 7 cm",
+          caption: "Nota Bergambar 7: Hubungan Jejari dan Diameter (Buku Teks m/s 189)"
+        },
+        question: "O ialah pusat bulatan. Panjang jejari OH ialah 3.5 cm. Hitung panjang diameter PT.",
+        steps: [
+          "Gunakan rumus hubungan: Diameter = 2 × Jejari.",
+          "Panjang OH = 3.5 cm.",
+          "Diameter PT = 2 × 3.5 cm = 7 cm."
+        ],
+        options: ["1.75 cm", "3.5 cm", "7 cm", "10.5 cm"],
+        answer: 2,
+        explanation: "Diameter adalah dua kali panjang jejari: 2 × 3.5 cm = 7 cm."
+      },
+      {
+        sp: "6.2.2",
+        visual: {
+          type: "circle",
+          p1: "A",
+          p2: "B",
+          p3: "C",
+          info: "Jejari Bulatan Asal = 12 cm | Bulatan Baharu = 1/3 × 12 cm",
+          caption: "Nota Bergambar 8: Soalan Cerdas Minda (Buku Teks m/s 189)"
+        },
+        question: "Sebuah bulatan mempunyai jejari 12 cm. Sebuah bulatan lain dilukis dengan jejari berukuran satu pertiga (1/3) daripada jejari bulatan itu. Berapakah jejari bulatan baharu?",
+        steps: [
+          "Jejari bulatan asal = 12 cm.",
+          "Kira 1/3 daripada 12 cm: (1/3) × 12 cm = 4 cm.",
+          "Jejari bulatan baharu ialah 4 cm (dan diameternya 8 cm)."
+        ],
+        options: ["3 cm", "4 cm", "6 cm", "8 cm"],
+        answer: 1,
+        explanation: "1/3 × 12 cm = 4 cm."
+      },
+      {
+        sp: "6.3.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Perimeter Bingkai Heksagon Sekata (6 sisi sama) = 120 cm",
+          part1: "6 sisi sama panjang",
+          part2: "1 sisi = 120 cm ÷ 6 = 20 cm",
+          splitPct: 50,
+          formula: "Panjang 1 sisi = Perimeter ÷ Bilangan Sisi = 120 ÷ 6 = 20 cm",
+          caption: "Nota Bergambar 9: Soalan Celik Minda No. 3 (Buku Teks m/s 192)"
+        },
+        question: "Anding hendak menghasilkan sebuah bingkai gambar berbentuk heksagon sekata (6 sisi sama panjang). Perimeter bingkai gambar itu ialah 120 cm. Berapakah panjang setiap sisi bingkai gambar itu?",
+        steps: [
+          "Heksagon sekata mempunyai 6 sisi yang sama panjang.",
+          "Bahagikan jumlah perimeter dengan 6: 120 cm ÷ 6.",
+          "Panjang setiap sisi = 20 cm."
+        ],
+        options: ["15 cm", "20 cm", "24 cm", "30 cm"],
+        answer: 1,
+        explanation: "120 cm ÷ 6 sisi = 20 cm setiap sisi."
+      },
+      {
+        sp: "6.3.1",
+        visual: {
+          type: "circle",
+          p1: "M",
+          p2: "N",
+          p3: "R",
+          info: "Jejari = 8 cm → Diameter = 16 cm (Muat dalam papan 25 cm × 25 cm)",
+          caption: "Nota Bergambar 10: Masalah Chee Cheong (Buku Teks m/s 192)"
+        },
+        question: "Chee Cheong hendak menghasilkan bentuk bulatan berjejari 8 cm daripada sekeping papan berukuran 25 cm × 25 cm. Berapakah lebar penuh (diameter) bulatan itu?",
+        steps: [
+          "Lebar penuh sebuah bulatan ialah diameternya.",
+          "Diameter = 2 × Jejari = 2 × 8 cm = 16 cm.",
+          "Kerana 16 cm lebih kecil daripada 25 cm, bulatan itu muat dipotong daripada papan tersebut."
+        ],
+        options: ["8 cm", "12 cm", "16 cm", "32 cm"],
+        answer: 2,
+        explanation: "Diameter = 2 × 8 cm = 16 cm."
+      }
+    ],
+    quiz: [
+      {
+        visual: {
+          type: "polygon",
+          sides: 5,
+          angle: "108°",
+          side: "6.5 cm",
+          caption: "Rajah 1"
+        },
+        question: "Poligon sekata dalam Rajah 1 mempunyai 5 sisi sama panjang berukuran 6.5 cm. Berapakah nilai setiap sudut pedalamannya?",
+        options: ["90°", "108°", "120°", "135°"],
+        answer: 1,
+        explanation: "Pentagon sekata (5 sisi) mempunyai sudut pedalaman 108°."
+      },
+      {
+        question: "Alat geometri yang digunakan untuk mengukur nilai sudut pedalaman poligon sekata ialah...",
+        options: ["Jangka lukis", "Protraktor (jangka sudut)", "Sesiku set", "Pembaris meter"],
+        answer: 1,
+        explanation: "Protraktor digunakan untuk mengukur dan menandakan sudut dalam unit darjah (°)."
+      },
+      {
+        visual: {
+          type: "polygon",
+          sides: 7,
+          angle: "128.5°",
+          side: "4 cm",
+          caption: "Rajah 2 (Buku Teks m/s 182)"
+        },
+        question: "Apakah nama poligon sekata yang mempunyai 7 sisi sama panjang dan sudut pedalaman 128.5°?",
+        options: ["Heksagon sekata", "Heptagon sekata", "Oktagon sekata", "Pentagon sekata"],
+        answer: 1,
+        explanation: "Poligon 7 sisi ialah Heptagon sekata dengan sudut pedalaman 128.5°."
+      },
+      {
+        question: "Setiap sudut pedalaman bagi sebuah oktagon sekata ialah 135°. Berapakah bilangan sisi oktagon sekata?",
+        options: ["6", "7", "8", "9"],
+        answer: 2,
+        explanation: "Oktagon mempunyai 8 sisi sama panjang."
+      },
+      {
+        question: "Sebuah segi tiga sama sisi mempunyai panjang sisi 5 cm. Berapakah nilai setiap sudut pedalamannya?",
+        options: ["50°", "60°", "90°", "180°"],
+        answer: 1,
+        explanation: "Sudut pedalaman segi tiga sama sisi sentiasa 60°."
+      },
+      {
+        visual: {
+          type: "circle",
+          p1: "A",
+          p2: "B",
+          p3: "C",
+          info: "O ialah pusat bulatan",
+          caption: "Rajah 3"
+        },
+        question: "Berdasarkan Rajah 3, titik O yang terletak tepat di tengah-tengah bulatan dikenali sebagai...",
+        options: ["Lilitan bulatan", "Pusat bulatan", "Jejari", "Diameter"],
+        answer: 1,
+        explanation: "Titik tetap di tengah-tengah bulatan ialah pusat bulatan."
+      },
+      {
+        question: "Garis lurus yang menghubungkan pusat bulatan dengan sebarang titik pada lilitan bulatan ialah...",
+        options: ["Diameter", "Jejari", "Lilitan", "Sudut"],
+        answer: 1,
+        explanation: "Jejari menghubungkan pusat bulatan ke lilitan bulatan."
+      },
+      {
+        question: "Lengkungan tertutup yang merupakan sempadan luar suatu bentuk bulatan dipanggil...",
+        options: ["Jejari", "Diameter", "Lilitan bulatan", "Pusat bulatan"],
+        answer: 2,
+        explanation: "Sempadan luar bulatan ialah lilitan bulatan."
+      },
+      {
+        question: "Panjang diameter sebuah bulatan ialah 18 cm. Hitung panjang jejarinya.",
+        options: ["6 cm", "9 cm", "18 cm", "36 cm"],
+        answer: 1,
+        explanation: "Jejari = Diameter ÷ 2 = 18 cm ÷ 2 = 9 cm."
+      },
+      {
+        question: "Panjang jejari sebuah bulatan ialah 4.7 cm. Berapakah panjang diameternya?",
+        options: ["2.35 cm", "8.4 cm", "9.4 cm", "14.1 cm"],
+        answer: 2,
+        explanation: "Diameter = 2 × 4.7 cm = 9.4 cm."
+      },
+      {
+        question: "Cikgu Awang melukis satu bulatan di tengah padang berjejari 0.3 m. Nyatakan diameter bulatan itu dalam cm.",
+        options: ["30 cm", "60 cm", "15 cm", "300 cm"],
+        answer: 1,
+        explanation: "0.3 m = 30 cm. Diameter = 2 × 30 cm = 60 cm."
+      },
+      {
+        question: "Encik Gopal menyusun batu-bata membentuk sempadan pentagon sekata. Panjang satu sisi ialah 5 m. Hitung jumlah panjang sempadan (perimeter) taman itu.",
+        options: ["15 m", "20 m", "25 m", "30 m"],
+        answer: 2,
+        explanation: "Pentagon ada 5 sisi: 5 × 5 m = 25 m."
+      },
+      {
+        question: "Bapa Halina membina kolam renang berbentuk bulatan dengan jejari 3 m. Berapakah jarak merentasi tengah kolam itu dari hujung ke hujung?",
+        options: ["1.5 m", "3 m", "6 m", "9 m"],
+        answer: 2,
+        explanation: "Jarak merentasi tengah melalui pusat = diameter = 2 × 3 m = 6 m."
+      },
+      {
+        question: "Sebuah ruang rehat berbentuk oktagon sekata mempunyai panjang setiap sisi 5 m. Hitung perimeter ruang rehat itu.",
+        options: ["30 m", "35 m", "40 m", "45 m"],
+        answer: 2,
+        explanation: "Oktagon ada 8 sisi: 8 × 5 m = 40 m."
+      },
+      {
+        question: "Perimeter sebuah segi empat sama ialah 36 cm. Berapakah panjang satu sisinya?",
+        options: ["6 cm", "8 cm", "9 cm", "12 cm"],
+        answer: 2,
+        explanation: "36 cm ÷ 4 sisi = 9 cm."
+      },
+      {
+        question: "Antara pernyataan berikut, yang manakah BENAR tentang bulatan?",
+        options: [
+          "Panjang jejari adalah dua kali panjang diameter",
+          "Semua jejari dalam satu bulatan mempunyai panjang yang sama",
+          "Diameter tidak melalui pusat bulatan",
+          "Bulatan mempunyai 4 bucu"
+        ],
+        answer: 1,
+        explanation: "Semua jejari yang dilukis dari pusat ke lilitan bulatan adalah sama panjang."
+      },
+      {
+        question: "Ibu Mei Hwa hendak meletakkan kek bulat berdiameter 22 cm di atas papan pelapik kek. Saiz papan manakah yang paling sesuai?",
+        options: ["15 cm × 15 cm", "20 cm × 20 cm", "25 cm × 25 cm", "18 cm × 18 cm"],
+        answer: 2,
+        explanation: "Papan mesti lebih besar daripada diameter kek (22 cm), maka 25 cm × 25 cm paling sesuai."
+      },
+      {
+        question: "Sebuah heksagon sekata dilukis dengan panjang setiap sisi 5.3 cm. Hitung jumlah panjang kesemua sisinya.",
+        options: ["26.5 cm", "31.8 cm", "37.1 cm", "42.4 cm"],
+        answer: 1,
+        explanation: "6 × 5.3 cm = 31.8 cm."
+      },
+      {
+        question: "Bulatan P berjejari 10 cm manakala Bulatan Q mempunyai diameter 16 cm. Hitung beza panjang jejari kedua-dua bulatan itu.",
+        options: ["2 cm", "4 cm", "6 cm", "8 cm"],
+        answer: 0,
+        explanation: "Jejari Bulatan Q = 16 ÷ 2 = 8 cm. Beza jejari = 10 cm - 8 cm = 2 cm."
+      },
+      {
+        question: "Berapakah hasil tambah semua sudut pedalaman bagi sebuah pentagon sekata?",
+        options: ["360°", "540°", "720°", "900°"],
+        answer: 1,
+        explanation: "5 sudut × 108° = 540°."
+      }
+    ]
   }
 ];
+
+
+
