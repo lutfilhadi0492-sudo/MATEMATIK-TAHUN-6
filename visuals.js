@@ -242,6 +242,30 @@ function renderExamDiagram(v) {
         <div class="diagram-caption">${v.caption || "Carta Nilai Tempat hingga 10 Juta"}</div>
       </div>`;
   }
+  // 10. POLIGON SEKATA & SUDUT PEDALAMAN (Tajuk 6, m/s 178-182)
+  if (v.type === "polygon") {
+    const sides = v.sides || 5;
+    const angleTxt = v.angle || "108°";
+    const sideTxt = v.side || "5 cm";
+    const cx = 120, cy = 82, r = 54, pts = [], coords = [];
+    for (let i = 0; i < sides; i++) {
+      const ang = (Math.PI * 2 * i) / sides - Math.PI / 2;
+      const x = +(cx + r * Math.cos(ang)).toFixed(1);
+      const y = +(cy + r * Math.sin(ang)).toFixed(1);
+      pts.push(`${x},${y}`);
+      coords.push({ x, y });
+    }
+    return `
+      <div class="exam-diagram">
+        <svg width="240" height="168" viewBox="0 0 240 168">
+          <polygon points="${pts.join(" ")}" fill="#eff6ff" stroke="#0f172a" stroke-width="2.2"/>
+          <circle cx="${coords[0].x}" cy="${coords[0].y}" r="14" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="3,2"/>
+          <text x="${coords[0].x}" y="${coords[0].y + 24}" fill="#dc2626" font-size="11" font-weight="bold" text-anchor="middle">${angleTxt}</text>
+          <text x="120" y="154" fill="#1d4ed8" font-size="11" font-weight="bold" text-anchor="middle">Panjang setiap sisi = ${sideTxt}</text>
+        </svg>
+        <div class="diagram-caption">${v.caption || `Poligon Sekata (${sides} sisi, sudut ${angleTxt})`}</div>
+      </div>`;
+  }
 
   return "";
 }
