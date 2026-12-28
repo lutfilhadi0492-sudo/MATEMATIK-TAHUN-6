@@ -62,9 +62,9 @@ function renderQuestion() {
     : `SOALAN ${currentQuestionIndex + 1} / ${list.length}`;
   const headerRight = item.sp ? `Standard: ${item.sp}` : "Format UASA";
 
-  const visualHtml = (typeof renderExamDiagram === "function" && item.visual)
-    ? renderExamDiagram(item.visual)
-    : "";
+const visualHtml = (typeof renderExamDiagram === "function")
+ ? renderExamDiagram(item.visual, item.question)
+ : "";
 
   let guidedHtml = "";
   if (currentMode === "guided" && item.steps && item.steps.length > 0) {
