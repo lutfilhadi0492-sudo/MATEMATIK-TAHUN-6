@@ -11,6 +11,47 @@ const tabGuided = document.getElementById("tabGuided");
 const tabQuiz = document.getElementById("tabQuiz");
 const cardArea = document.getElementById("cardArea");
 
+// Enjin Bunyi Terbina Dalam (Web Audio API — Tiada fail luar diperlukan)
+function playFeedbackSound(isCorrect) {
+  try {
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    const ctx = new AudioCtx();
+    const now = ctx.currentTime;
+
+    if (isCorrect) {
+      // Bunyi betul: dua nada ceria menaik (C5 -> G5)
+      [523.25, 783.99].forEach((freq, i) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = "triangle";
+        osc.frequency.setValueAtTime(freq, now + i * 0.12);
+        gain.gain.setValueAtTime(0.22, now + i * 0.12);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.12 + 0.35);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now + i * 0.12);
+        osc.stop(now + i * 0.12 + 0.36);
+      });
+    } else {
+      // Bunyi salah: dua nada rendah lembut (E3 -> C3)
+      [164.81, 130.81].forEach((freq, i) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = "sawtooth";
+        osc.frequency.setValueAtTime(freq, now + i * 0.16);
+        gain.gain.setValueAtTime(0.14, now + i * 0.16);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.16 + 0.25);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now + i * 0.16);
+        osc.stop(now + i * 0.16 + 0.26);
+      });
+    }
+  } catch (e) {
+    // Abaikan jika pelayar menyekat audio
+  }
+}
+
 function saveProgress() {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
   renderDropdown();
@@ -48,7 +89,7 @@ function renderQuestion() {
     cardArea.innerHTML = `
       <div style="text-align:center; padding:24px 10px;">
         <h2>🎉 Tamat ${currentMode === "guided" ? "Bahagian A: Belajar Berpandu" : "Bahagian B: Kuiz UASA"}</h2>
-        <p style="margin:12px 0 20px; color:#475569;">Markah Anda: <strong>${score} / ${list.length}</strong></p>
+        <p style="margin:12px 0 20px; color:#94a3b8;">Markah Anda: <strong style="color:#38bdf8;">${score} / ${list.length}</strong></p>
         <button class="next-btn" onclick="restartSection()">Ulang Semula Bahagian Ini</button>
       </div>
     `;
@@ -62,9 +103,9 @@ function renderQuestion() {
     : `SOALAN ${currentQuestionIndex + 1} / ${list.length}`;
   const headerRight = item.sp ? `Standard: ${item.sp}` : "Format UASA";
 
-const visualHtml = (typeof renderExamDiagram === "function")
- ? renderExamDiagram(item.visual, item.question)
- : "";
+  const visualHtml = (typeof renderExamDiagram === "function")
+    ? renderExamDiagram(item.visual, item.question)
+    : "";
 
   let guidedHtml = "";
   if (currentMode === "guided" && item.steps && item.steps.length > 0) {
@@ -109,6 +150,8 @@ function handleAnswer(selectedIdx) {
   const item = list[currentQuestionIndex];
   const isCorrect = selectedIdx === item.answer;
 
+  playFeedbackSound(isCorrect);
+
   if (!progress[ch.id]) progress[ch.id] = { guided: {}, quiz: {} };
   if (isCorrect) {
     progress[ch.id][currentMode][currentQuestionIndex] = true;
@@ -125,7 +168,7 @@ function handleAnswer(selectedIdx) {
     <div class="feedback-box">
       <div>
         <strong>${isCorrect ? "✅ Jawapan Tepat!" : "❌ Kurang Tepat."}</strong>
-        <div style="font-size:0.9rem; margin-top:4px;">${item.explanation || ""}</div>
+        <div style="font-size:0.9rem; margin-top:4px; color:#cbd5e1;">${item.explanation || ""}</div>
       </div>
       <button class="next-btn" onclick="nextQuestion()">Soalan Seterusnya →</button>
     </div>
