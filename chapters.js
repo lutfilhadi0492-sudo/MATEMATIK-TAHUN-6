@@ -2287,6 +2287,384 @@ const CHAPTERS = [
         explanation: "5 sudut × 108° = 540°."
       }
     ]
+  },
+];
+  {
+    id: "t6_bab7",
+    title: "Tajuk 7: Koordinat, Nisbah dan Kadaran",
+    guided: [
+      {
+        sp: "7.1.1",
+        visual: {
+          type: "coord",
+          max: 6,
+          showDistance: true,
+          points: [
+            { label: "Rumah Khairil", x: 1, y: 4 },
+            { label: "Perhentian Bas", x: 4, y: 2 }
+          ],
+          caption: "Nota Bergambar 1: Satah Cartes | Skala: 1 unit mewakili 1 km (Buku Teks m/s 196)"
+        },
+        question: "Berdasarkan Satah Cartes di atas (Skala: 1 unit = 1 km), nyatakan jarak mengufuk dan jarak mencancang sebenar dari Rumah Khairil (1, 4) ke Perhentian Bas (4, 2).",
+        steps: [
+          "Koordinat Rumah Khairil = (1, 4) dan Perhentian Bas = (4, 2).",
+          "Jarak mengufuk (beza paksi-x): 4 unit - 1 unit = 3 unit = 3 km.",
+          "Jarak mencancang (beza paksi-y): 4 unit - 2 unit = 2 unit = 2 km."
+        ],
+        options: [
+          "3 km mengufuk, 2 km mencancang",
+          "2 km mengufuk, 3 km mencancang",
+          "4 km mengufuk, 2 km mencancang",
+          "5 km mengufuk, 6 km mencancang"
+        ],
+        answer: 0,
+        explanation: "Mengufuk = 4 - 1 = 3 km; Mencancang = 4 - 2 = 2 km."
+      },
+      {
+        sp: "7.1.1",
+        visual: {
+          type: "coord",
+          max: 7,
+          showDistance: true,
+          points: [
+            { label: "Taman C", x: 1, y: 1 },
+            { label: "Taman A", x: 6, y: 5 }
+          ],
+          caption: "Nota Bergambar 2: Skala 1 : 100 000 (1 cm = 100 000 cm = 1 km) (Buku Teks m/s 195)"
+        },
+        question: "Satah Cartes di atas menggunakan Skala 1 : 100 000 (1 unit = 1 km). Hitung jarak mengufuk dan jarak mencancang sebenar Taman A (6, 5) dari Taman C (1, 1).",
+        steps: [
+          "Skala 1 : 100 000 bermaksud 1 cm pada grid = 100 000 cm = 1 000 m = 1 km.",
+          "Jarak mengufuk: 6 - 1 = 5 unit → 5 × 1 km = 5 km.",
+          "Jarak mencancang: 5 - 1 = 4 unit → 4 × 1 km = 4 km."
+        ],
+        options: [
+          "4 km mengufuk, 5 km mencancang",
+          "5 km mengufuk, 4 km mencancang",
+          "6 km mengufuk, 5 km mencancang",
+          "7 km mengufuk, 6 km mencancang"
+        ],
+        answer: 1,
+        explanation: "Mengufuk = 6 - 1 = 5 km; Mencancang = 5 - 1 = 4 km."
+      },
+      {
+        sp: "7.1.1",
+        visual: {
+          type: "coord",
+          max: 6,
+          showDistance: true,
+          points: [
+            { label: "Rumah Farid", x: 1, y: 1 },
+            { label: "Masjid", x: 6, y: 1 }
+          ],
+          caption: "Nota Bergambar 3: Jarak Mengufuk Sahaja | Skala 1 unit = 1 km (Buku Teks m/s 194)"
+        },
+        question: "Rumah Farid terletak di (1, 1) dan Masjid terletak di (6, 1). Dengan skala 1 unit mewakili 1 km, berapakah jarak mengufuk Masjid dari Rumah Farid?",
+        steps: [
+          "Kedua-dua lokasi berada pada aras paksi-y yang sama (y = 1), jadi jarak mencancang ialah 0 km.",
+          "Kira jarak mengufuk pada paksi-x: 6 unit - 1 unit = 5 unit.",
+          "5 unit × 1 km = 5 km."
+        ],
+        options: ["4 km", "5 km", "6 km", "7 km"],
+        answer: 1,
+        explanation: "6 - 1 = 5 unit × 1 km = 5 km."
+      },
+      {
+        sp: "7.2.1",
+        visual: {
+          type: "ratio",
+          a: 2,
+          b: 3,
+          labelA: "12 unit (÷ 6 = 2)",
+          labelB: "18 unit (÷ 6 = 3)",
+          caption: "Nota Bergambar 4: Mempermudah Nisbah 12 : 18 = 2 : 3 (Buku Teks m/s 200)"
+        },
+        question: "Nyatakan nisbah 12 : 18 dalam bentuk termudah.",
+        steps: [
+          "Cari pembahagi sepunya terbesar bagi 12 dan 18, iaitu 6.",
+          "Bahagi kedua-dua nombor dengan 6: (12 ÷ 6) : (18 ÷ 6).",
+          "Nisbah dalam bentuk termudah ialah 2 : 3."
+        ],
+        options: ["6 : 9", "4 : 6", "2 : 3", "3 : 2"],
+        answer: 2,
+        explanation: "12 ÷ 6 = 2 dan 18 ÷ 6 = 3, maka bentuk termudah ialah 2 : 3."
+      },
+      {
+        sp: "7.2.1",
+        visual: {
+          type: "ratio",
+          a: 2,
+          b: 6,
+          labelA: "Ayam: 2 kg",
+          labelB: "Jumlah (Ayam + Kambing): 6 kg",
+          caption: "Nota Bergambar 5: Samakan Unit Dahulu! 2 kg : 6 kg = 1 : 3 (Buku Teks m/s 201)"
+        },
+        question: "Ravi membeli 2 kg daging ayam dan 4 000 g daging kambing. Nyatakan nisbah jisim daging ayam kepada JUMLAH jisim daging ayam dan daging kambing.",
+        steps: [
+          "Samakan unit dahulu: 4 000 g = 4 kg.",
+          "Jumlah jisim = 2 kg + 4 kg = 6 kg.",
+          "Nisbah ayam kepada jumlah = 2 : 6, permudahkan (÷ 2) = 1 : 3."
+        ],
+        options: ["1 : 2", "1 : 3", "2 : 3", "1 : 4"],
+        answer: 1,
+        explanation: "2 kg : (2 kg + 4 kg) = 2 : 6 = 1 : 3."
+      },
+      {
+        sp: "7.2.1",
+        visual: {
+          type: "ratio",
+          a: 5,
+          b: 2,
+          labelA: "Jumlah Harga: RM60 (÷ 12 = 5)",
+          labelB: "Kemeja-T: RM24 (÷ 12 = 2)",
+          caption: "Nota Bergambar 6: Nisbah Jumlah Harga kepada Harga Kemeja-T (Buku Teks m/s 201)"
+        },
+        question: "Harga sehelai kemeja-T ialah RM24 dan sehelai kemeja lengan panjang ialah RM36. Nyatakan nisbah jumlah harga kedua-dua baju kepada harga kemeja-T.",
+        steps: [
+          "Hitung jumlah harga: RM24 + RM36 = RM60.",
+          "Tulis nisbah jumlah harga kepada harga kemeja-T: 60 : 24.",
+          "Bahagi kedua-dua nombor dengan 12: (60 ÷ 12) : (24 ÷ 12) = 5 : 2."
+        ],
+        options: ["2 : 3", "3 : 2", "5 : 2", "2 : 5"],
+        answer: 2,
+        explanation: "Jumlah harga = RM60. Nisbah 60 : 24 dipermudahkan (÷ 12) menjadi 5 : 2."
+      },
+      {
+        sp: "7.3.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Panjang Garis RT = 42 cm (Nisbah RS : Panjang Penuh ST = 3 : 7)",
+          part1: "RS = 3 bahagian",
+          part2: "ST (Penuh) = 7 bahagian = 42 cm",
+          splitPct: 43,
+          formula: "1 bahagian = 42 cm ÷ 7 = 6 cm → RS = 3 × 6 cm = 18 cm",
+          caption: "Nota Bergambar 7: Soalan Uji Minda No. 3 (Buku Teks m/s 212)"
+        },
+        question: "Panjang garis lurus ST ialah 42 cm. Diberi nisbah panjang bahagian RS kepada panjang penuh ST ialah 3 : 7. Cari panjang RS.",
+        steps: [
+          "7 bahagian mewakili panjang penuh ST = 42 cm.",
+          "Cari nilai 1 bahagian: 42 cm ÷ 7 = 6 cm.",
+          "Panjang RS (3 bahagian) = 3 × 6 cm = 18 cm."
+        ],
+        options: ["12 cm", "18 cm", "21 cm", "24 cm"],
+        answer: 1,
+        explanation: "1 bahagian = 42 ÷ 7 = 6 cm. Panjang RS = 3 × 6 cm = 18 cm."
+      },
+      {
+        sp: "7.4.1",
+        visual: {
+          type: "ratio",
+          a: 5,
+          b: 3,
+          labelA: "Umur Isaac: 13 + 7 = 20 tahun",
+          labelB: "Umur Adik: 5 + 7 = 12 tahun",
+          caption: "Nota Bergambar 8: Nisbah Umur Selepas 7 Tahun (Buku Teks m/s 212)"
+        },
+        question: "Umur Isaac ialah 13 tahun dan adiknya berumur 5 tahun. Nyatakan nisbah umur Isaac kepada umur adiknya SELEPAS 7 TAHUN.",
+        steps: [
+          "Tambahkan 7 tahun pada umur kedua-duanya.",
+          "Umur Isaac = 13 + 7 = 20 tahun; Umur adik = 5 + 7 = 12 tahun.",
+          "Nisbah 20 : 12 dipermudahkan (÷ 4) = 5 : 3."
+        ],
+        options: ["13 : 5", "5 : 3", "3 : 5", "4 : 3"],
+        answer: 1,
+        explanation: "Selepas 7 tahun: 20 : 12 dipermudahkan (÷ 4) menjadi 5 : 3."
+      },
+      {
+        sp: "7.4.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Jumlah Wang Martin = RM90 (Nisbah Makanan : Tambang = 2 : 3)",
+          part1: "Makanan = 2 bahagian (RM36)",
+          part2: "Tambang = 3 bahagian (RM54)",
+          splitPct: 40,
+          formula: "Jumlah bahagian = 2 + 3 = 5 bahagian → 1 bahagian = RM90 ÷ 5 = RM18",
+          caption: "Nota Bergambar 9: Masalah Martin (Buku Teks m/s 212)"
+        },
+        question: "Martin ada RM90. Nisbah wang yang dibelanjakan untuk makanan kepada tambang teksi ialah 2 : 3. Berapakah wang yang dibelanjakan untuk makanan?",
+        steps: [
+          "Jumlah bahagian nisbah = 2 + 3 = 5 bahagian.",
+          "Nilai 1 bahagian = RM90 ÷ 5 = RM18.",
+          "Wang untuk makanan (2 bahagian) = 2 × RM18 = RM36."
+        ],
+        options: ["RM18", "RM36", "RM45", "RM54"],
+        answer: 1,
+        explanation: "1 bahagian = RM90 ÷ 5 = RM18. Makanan (2 bahagian) = RM36."
+      },
+      {
+        sp: "7.4.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Jumlah Pelancong = 104 orang (Thailand : Korea = 4 : 9)",
+          part1: "Thailand = 4 bahagian (32 orang)",
+          part2: "Korea = 9 bahagian (72 orang) | Beza = 5 bahagian",
+          splitPct: 31,
+          formula: "1 bahagian = 104 ÷ (4 + 9) = 8 orang → Beza = (9 - 4) × 8 = 40 orang",
+          caption: "Nota Bergambar 10: Masalah Pelancong Thailand & Korea (Buku Teks m/s 212)"
+        },
+        question: "Nisbah bilangan pelancong Thailand kepada Korea ialah 4 : 9. Jumlah pelancong ialah 104 orang. Berapakah BEZA antara bilangan pelancong Thailand dengan Korea?",
+        steps: [
+          "Jumlah bahagian = 4 + 9 = 13 bahagian.",
+          "1 bahagian = 104 ÷ 13 = 8 orang.",
+          "Beza bahagian = 9 - 4 = 5 bahagian → 5 × 8 = 40 orang."
+        ],
+        options: ["32 orang", "40 orang", "45 orang", "72 orang"],
+        answer: 1,
+        explanation: "1 bahagian = 104 ÷ 13 = 8. Beza = 5 bahagian × 8 = 40 orang."
+      }
+    ],
+    quiz: [
+      {
+        visual: {
+          type: "coord",
+          max: 6,
+          showDistance: true,
+          points: [
+            { label: "G", x: 1, y: 1 },
+            { label: "F", x: 5, y: 4 }
+          ],
+          caption: "Rajah 1 (Skala: 1 cm mewakili 1 km)"
+        },
+        question: "Berdasarkan Rajah 1 (1 unit = 1 km), berapakah jarak mengufuk dan jarak mencancang pasar mini F (5, 4) dari pasar mini G (1, 1)?",
+        options: [
+          "4 km mengufuk, 3 km mencancang",
+          "3 km mengufuk, 4 km mencancang",
+          "5 km mengufuk, 4 km mencancang",
+          "6 km mengufuk, 5 km mencancang"
+        ],
+        answer: 0,
+        explanation: "Mengufuk = 5 - 1 = 4 km; Mencancang = 4 - 1 = 3 km."
+      },
+      {
+        question: "Skala pada peta ialah 1 : 100 000. Jika jarak mengufuk sebenar antara P dan Q ialah 7 000 m, berapakah jarak mengufuk P dari Q pada Satah Cartes?",
+        options: ["0.7 cm", "7 cm", "70 cm", "700 cm"],
+        answer: 1,
+        explanation: "100 000 cm = 1 000 m = 1 km. Maka 7 000 m = 7 km = 7 cm pada peta."
+      },
+      {
+        visual: {
+          type: "coord",
+          max: 6,
+          showDistance: true,
+          points: [
+            { label: "Bandar V", x: 1, y: 1 },
+            { label: "Kampung W", x: 4, y: 5 }
+          ],
+          caption: "Rajah 2 (Skala: 1 unit = 1 km)"
+        },
+        question: "Jarak Bandar V (1, 1) dari Kampung W (4, 5) ialah s jarak mengufuk dan t jarak mencancang. Cari nilai s dan t.",
+        options: [
+          "s = 3 km, t = 4 km",
+          "s = 4 km, t = 3 km",
+          "s = 4 km, t = 5 km",
+          "s = 5 km, t = 4 km"
+        ],
+        answer: 0,
+        explanation: "s (mengufuk) = 4 - 1 = 3 km; t (mencancang) = 5 - 1 = 4 km."
+      },
+      {
+        question: "Nyatakan nisbah 36 kepada 20 dalam bentuk termudah.",
+        options: ["18 : 10", "9 : 5", "6 : 4", "5 : 9"],
+        answer: 1,
+        explanation: "Bahagi 36 dan 20 dengan 4 → 9 : 5."
+      },
+      {
+        question: "Permudahkan nisbah 8 : 14.",
+        options: ["2 : 7", "4 : 7", "4 : 8", "7 : 4"],
+        answer: 1,
+        explanation: "Bahagi kedua-dua nombor dengan 2 → 4 : 7."
+      },
+      {
+        question: "Nyatakan nisbah RM25 kepada RM40 dalam bentuk termudah.",
+        options: ["5 : 8", "8 : 5", "5 : 10", "25 : 4"],
+        answer: 0,
+        explanation: "Bahagi 25 dan 40 dengan 5 → 5 : 8."
+      },
+      {
+        question: "Permudahkan nisbah 64 : 72 kepada bentuk termudah.",
+        options: ["8 : 9", "9 : 8", "16 : 18", "4 : 9"],
+        answer: 0,
+        explanation: "Bahagi 64 dan 72 dengan 8 → 8 : 9."
+      },
+      {
+        question: "Nisbah P : Q ialah 3 : 7. Cari nilai P jika nilai Q ialah 35.",
+        options: ["12", "15", "21", "28"],
+        answer: 1,
+        explanation: "7 bahagian = 35 → 1 bahagian = 5. Nilai P = 3 × 5 = 15."
+      },
+      {
+        question: "Nisbah nilai A kepada nilai B ialah 8 : 3. Nilai A ialah 24. Cari nilai B.",
+        options: ["6", "8", "9", "12"],
+        answer: 2,
+        explanation: "8 bahagian = 24 → 1 bahagian = 3. Nilai B = 3 × 3 = 9."
+      },
+      {
+        question: "Dalam suatu resipi, nisbah bilangan sudu besar garam kepada bilangan sudu besar lada hitam ialah 2 : 3. Jika 10 g garam digunakan, berapakah jisim lada hitam?",
+        options: ["12 g", "15 g", "20 g", "30 g"],
+        answer: 1,
+        explanation: "2 bahagian = 10 g → 1 bahagian = 5 g. Lada hitam (3 bahagian) = 3 × 5 g = 15 g."
+      },
+      {
+        question: "Kasim dan Jamil berkongsi wang membeli baju berharga RM48. Nisbah wang Kasim kepada wang Jamil ialah 5 : 7. Berapakah wang yang dikeluarkan oleh Kasim?",
+        options: ["RM16", "RM20", "RM24", "RM28"],
+        answer: 1,
+        explanation: "Jumlah bahagian = 5 + 7 = 12. 1 bahagian = RM48 ÷ 12 = RM4. Kasim = 5 × RM4 = RM20."
+      },
+      {
+        question: "Nyatakan nisbah 300 m kepada 1.5 km dalam bentuk termudah.",
+        options: ["1 : 5", "2 : 1", "1 : 50", "3 : 15"],
+        answer: 0,
+        explanation: "1.5 km = 1 500 m. Nisbah 300 : 1 500 dipermudahkan (÷ 300) = 1 : 5."
+      },
+      {
+        question: "Dalam sebuah kotak terdapat 6 biji epal merah dan 10 biji epal hijau. Nyatakan nisbah epal merah kepada JUMLAH semua epal.",
+        options: ["3 : 5", "3 : 8", "5 : 8", "6 : 10"],
+        answer: 1,
+        explanation: "Jumlah epal = 6 + 10 = 16. Nisbah 6 : 16 dipermudahkan (÷ 2) = 3 : 8."
+      },
+      {
+        question: "Nisbah bilangan guli biru kepada guli kuning ialah 4 : 7. Jika terdapat 28 biji guli kuning, hitung jumlah semua guli.",
+        options: ["16", "44", "48", "56"],
+        answer: 1,
+        explanation: "7 bahagian = 28 → 1 bahagian = 4. Jumlah (11 bahagian) = 11 × 4 = 44 biji."
+      },
+      {
+        question: "Koordinat titik R ialah (2, 5) dan titik T ialah (6, 2). Jika 1 unit mewakili 2 km, berapakah jarak mengufuk sebenar dari R ke T?",
+        options: ["4 km", "6 km", "8 km", "10 km"],
+        answer: 2,
+        explanation: "Beza unit mengufuk = 6 - 2 = 4 unit. Jarak sebenar = 4 × 2 km = 8 km."
+      },
+      {
+        question: "Harga 5 batang pen ialah RM12.50. Hitung harga bagi 8 batang pen yang sama.",
+        options: ["RM18.00", "RM20.00", "RM22.50", "RM25.00"],
+        answer: 1,
+        explanation: "1 pen = RM12.50 ÷ 5 = RM2.50. 8 pen = 8 × RM2.50 = RM20.00."
+      },
+      {
+        question: "Nisbah wang simpanan Alia kepada Bala ialah 3 : 5. Beza simpanan mereka ialah RM40. Berapakah simpanan Bala?",
+        options: ["RM60", "RM80", "RM100", "RM120"],
+        answer: 2,
+        explanation: "Beza = 5 - 3 = 2 bahagian = RM40 → 1 bahagian = RM20. Bala = 5 × RM20 = RM100."
+      },
+      {
+        question: "Nyatakan nisbah 45 minit kepada 2 jam dalam bentuk termudah.",
+        options: ["3 : 8", "9 : 4", "45 : 2", "3 : 4"],
+        answer: 0,
+        explanation: "2 jam = 120 minit. Nisbah 45 : 120 dipermudahkan (÷ 15) = 3 : 8."
+      },
+      {
+        question: "Sebuah peta dilukis dengan skala 1 : 100 000. Berapakah jarak sebenar, dalam km, bagi garis sepanjang 8.5 cm pada peta itu?",
+        options: ["0.85 km", "8.5 km", "85 km", "850 km"],
+        answer: 1,
+        explanation: "1 cm = 1 km, maka 8.5 cm = 8.5 km."
+      },
+      {
+        question: "Nisbah bilangan murid lelaki kepada murid perempuan di Tahun 6 ialah 5 : 4. Jika terdapat 36 orang murid di dalam kelas itu, berapakah bilangan murid lelaki?",
+        options: ["16", "18", "20", "24"],
+        answer: 2,
+        explanation: "Jumlah = 5 + 4 = 9 bahagian = 36 → 1 bahagian = 4. Lelaki = 5 × 4 = 20 orang."
+      }
+    ]
   }
 ];
 
