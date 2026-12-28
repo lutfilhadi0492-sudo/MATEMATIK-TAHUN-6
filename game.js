@@ -246,3 +246,31 @@ tabQuiz.addEventListener("click", () => {
 
 renderDropdown();
 renderQuestion();
+// Penjana Carta Sifir 1 hingga 12
+const sifirToggleBtn = document.getElementById("sifirToggleBtn");
+const sifirModal = document.getElementById("sifirModal");
+const closeSifirBtn = document.getElementById("closeSifirBtn");
+const sifirGridContainer = document.getElementById("sifirGridContainer");
+
+function buildSifirChart() {
+  if (!sifirGridContainer) return;
+  let html = "";
+  for (let n = 1; n <= 12; n++) {
+    let rows = "";
+    for (let m = 1; m <= 12; m++) {
+      rows += `<div class="sifir-row"><span>${m} × ${n} =</span><strong>${m * n}</strong></div>`;
+    }
+    html += `<div class="sifir-card"><h4>Sifir ${n}</h4>${rows}</div>`;
+  }
+  sifirGridContainer.innerHTML = html;
+}
+
+if (sifirToggleBtn && sifirModal && closeSifirBtn) {
+  buildSifirChart();
+  sifirToggleBtn.addEventListener("click", () => sifirModal.classList.remove("hidden"));
+  closeSifirBtn.addEventListener("click", () => sifirModal.classList.add("hidden"));
+  sifirModal.addEventListener("click", e => {
+    if (e.target === sifirModal) sifirModal.classList.add("hidden");
+  });
+}
+
