@@ -1,5 +1,10 @@
 const STORAGE_KEY = "uasa_math_tahun6_v1";
+const SOUND_KEY = "uasa_math_sound_enabled";
+const NAME_KEY = "uasa_math_student_name";
+
 let progress = JSON.parse(localStorage.getItem(STORAGE_KEY)) || {};
+let soundEnabled = localStorage.getItem(SOUND_KEY) !== "false";
+let studentName = localStorage.getItem(NAME_KEY) || "Raisya Adelia";
 
 let currentChapterIndex = 0;
 let currentMode = "guided";
@@ -7,19 +12,35 @@ let currentQuestionIndex = 0;
 let answered = false;
 
 const chapterSelect = document.getElementById("chapterSelect");
+const soundToggleBtn = document.getElementById("soundToggleBtn");
 const tabGuided = document.getElementById("tabGuided");
 const tabQuiz = document.getElementById("tabQuiz");
 const cardArea = document.getElementById("cardArea");
 
-// Enjin Bunyi Terbina Dalam (Web Audio API — Tiada fail luar diperlukan)
+function updateSoundButton() {
+  if (!soundToggleBtn) return;
+  soundToggleBtn.textContent = soundEnabled ? "🔊 Bunyi: ON" : "🔇 Bunyi: OFF";
+  soundToggleBtn.classList.toggle("muted", !soundEnabled);
+}
+
+if (soundToggleBtn) {
+  updateSoundButton();
+  soundToggleBtn.addEventListener("click", () => {
+    soundEnabled = !soundEnabled;
+    localStorage.setItem(SOUND_KEY, soundEnabled);
+    updateSoundButton();
+    if (soundEnabled) playFeedbackSound(true);
+  });
+}
+
 function playFeedbackSound(isCorrect) {
+  if (!soundEnabled) return;
   try {
     const AudioCtx = window.AudioContext || window.webkitAudioContext;
     const ctx = new AudioCtx();
     const now = ctx.currentTime;
 
     if (isCorrect) {
-      // Bunyi betul: dua nada ceria menaik (C5 -> G5)
       [523.25, 783.99].forEach((freq, i) => {
         const osc = ctx.createOscillator();
         const gain = ctx.createGain();
@@ -33,7 +54,6 @@ function playFeedbackSound(isCorrect) {
         osc.stop(now + i * 0.12 + 0.36);
       });
     } else {
-      // Bunyi salah: dua nada rendah lembut (E3 -> C3)
       [164.81, 130.81].forEach((freq, i) => {
         const osc = ctx.createOscillator();
         const gain = ctx.createGain();
@@ -47,9 +67,7 @@ function playFeedbackSound(isCorrect) {
         osc.stop(now + i * 0.16 + 0.26);
       });
     }
-  } catch (e) {
-    // Abaikan jika pelayar menyekat audio
-  }
+  } catch (e) {}
 }
 
 function saveProgress() {
@@ -62,6 +80,13 @@ function getChapterScore(chId) {
   const gCount = Object.values(data.guided).filter(Boolean).length;
   const qCount = Object.values(data.quiz).filter(Boolean).length;
   return { gCount, qCount, total: gCount + qCount };
+}
+
+function updateCertName(val) {
+  studentName = val.trim() || "Murid Cemerlang";
+  localStorage.setItem(NAME_KEY, studentName);
+  const displayEl = document.getElementById("certNameDisplay");
+  if (displayEl) displayEl.textContent = studentName.toUpperCase();
 }
 
 function renderDropdown() {
@@ -86,11 +111,30 @@ function renderQuestion() {
   if (currentQuestionIndex >= list.length) {
     const { gCount, qCount } = getChapterScore(ch.id);
     const score = currentMode === "guided" ? gCount : qCount;
+    const pct = Math.round((score / list.length) * 100);
+    const grade = pct >= 80 ? "A (Cemerlang)" : pct >= 65 ? "B (Kepujian)" : pct >= 50 ? "C (Baik)" : "D (Usaha Lagi)";
+    const today = new Date().toLocaleDateString("ms-MY", { day: "numeric", month: "long", year: "numeric" });
+    const modeLabel = currentMode === "guided" ? "Bahagian A: Belajar Berpandu" : "Bahagian B: Kuiz Format UASA";
+
     cardArea.innerHTML = `
-      <div style="text-align:center; padding:24px 10px;">
-        <h2>🎉 Tamat ${currentMode === "guided" ? "Bahagian A: Belajar Berpandu" : "Bahagian B: Kuiz UASA"}</h2>
-        <p style="margin:12px 0 20px; color:#94a3b8;">Markah Anda: <strong style="color:#38bdf8;">${score} / ${list.length}</strong></p>
-        <button class="next-btn" onclick="restartSection()">Ulang Semula Bahagian Ini</button>
+      <div class="cert-box">
+        <h3>🏅 SIJIL PENCAPAIAN MATEMATIK TAHUN 6</h3>
+        <p style="font-size:0.9rem; opacity:0.85;">KSSR Semakan • Makmal Matematik Interaktif</p>
+        <p style="margin-top:14px;">Dengan ini disahkan bahawa</p>
+        <div id="certNameDisplay" style="font-size:1.45rem; font-weight:800; color:#38bdf8; margin:6px 0; text-decoration:underline;">
+          ${studentName.toUpperCase()}
+        </div>
+        <input class="cert-input" type="text" value="${studentName}" placeholder="Taip nama murid di sini..." oninput="updateCertName(this.value)" />
+        <p style="margin-top:8px;">telah berjaya menamatkan latihan bagi:</p>
+        <p style="font-weight:700; font-size:1.05rem; margin:4px 0;">${ch.title} (${modeLabel})</p>
+        <div style="margin:14px auto; padding:10px 18px; border:1.5px solid #475569; border-radius:8px; display:inline-block;">
+          <strong>Markah: ${score} / ${list.length} (${pct}%) • Gred: ${grade}</strong>
+        </div>
+        <p style="font-size:0.85rem; opacity:0.8;">Tarikh: ${today}</p>
+        <div class="cert-actions">
+          <button class="print-btn" onclick="window.print()">🖨️ Cetak / Simpan PDF Sijil</button>
+          <button class="next-btn" onclick="restartSection()">🔄 Ulang Semula Bahagian Ini</button>
+        </div>
       </div>
     `;
     return;
