@@ -1,8 +1,7 @@
 // visuals.js — Enjin Nota Bergambar & Rajah Peperiksaan UASA (Tahun 6)
 
-function renderExamDiagram(v) {
-  if (!v || !v.type) return "";
-
+function renderExamDiagram(v, qText = "") {
+if (!v && qText) v = autoDetectVisual(qText);
   // 1. NOTA BERGAMBAR: PUTARAN BUMI SIANG & MALAM (Tajuk 4)
   if (v.type === "earth_time") {
     return `
@@ -275,4 +274,99 @@ function renderExamDiagram(v) {
   }
 
   return "";
+}
+function autoDetectVisual(q) {
+const qL = q.toLowerCase();
+
+// Tajuk 4: Zon Masa & Waktu (GMT)
+const gmtMatches = [...q.matchAll(/GMT\s*([+-]?\d+)/gi)];
+if (gmtMatches.length >= 2) {
+ const g1 = parseInt(gmtMatches[0][1], 10), g2 = parseInt(gmtMatches[1][1], 10);
+ const left = g1 <= g2 ? g1 : g2, right = g1 <= g2 ? g2 : g1;
+ return {
+   type: "timezone",
+   west: { city: "Bandar A", gmt: `GMT ${left >= 0 ? "+" + left : left}`, time: "Lebih Lewat" },
+   center: { city: "Garis Zon Masa", gmt: "Rujukan", time: "Bandingkan Zon" },
+   east: { city: "Bandar B", gmt: `GMT ${right >= 0 ? "+" + right : right}`, time: "Lebih Awal" },
+   caption: "Rajah Garis Zon Masa Dunia"
+ };
+}
+if (qL.includes("gmt") || qL.includes("waktu") || qL.includes("pukul") || qL.includes("jam")) {
+ return {
+   type: "bar_model",
+   topLabel: "Garis Masa: Waktu Mula / Rujukan → Waktu Akhir",
+   part1: "Timur (GMT +): Tambah (+) Jam",
+   part2: "Barat (GMT -): Tolak (-) Jam",
+   splitPct: 50,
+   formula: "Semak arah Timur (+) atau Barat (-)",
+   caption: "Rajah Panduan Masa & Zon Waktu"
+ };
+}
+
+// Tajuk 6: Poligon & Bulatan
+const polyList = [
+ { k: "segi tiga", s: 3, a: "60°" }, { k: "segi empat sama", s: 4, a: "90°" },
+ { k: "pentagon", s: 5, a: "108°" }, { k: "heksagon", s: 6, a: "120°" },
+ { k: "heptagon", s: 7, a: "128.5°" }, { k: "oktagon", s: 8, a: "135°" }
+];
+for (const p of polyList) {
+ if (qL.includes(p.k)) return { type: "polygon", sides: p.s, angle: p.a, side: "s", caption: `Rajah Poligon Sekata (${p.s} sisi)` };
+}
+if (qL.includes("jejari") || qL.includes("diameter") || qL.includes("bulatan") || qL.includes("lilitan")) {
+ return { type: "circle", info: "Diameter = 2 × Jejari", caption: "Rajah Bulatan berpusat di O" };
+}
+
+// Tajuk 7: Koordinat & Nisbah
+const coords = [...q.matchAll(/\(\s*(\d+)\s*,\s*(\d+)\s*\)/g)];
+if (coords.length >= 2) {
+ return {
+   type: "coord", max: 7, showDistance: true,
+   points: [
+     { label: "A", x: +coords[0][1], y: +coords[0][2] },
+     { label: "B", x: +coords[1][1], y: +coords[1][2] }
+   ],
+   caption: "Rajah Satah Cartes"
+ };
+}
+const ratioM = q.match(/(\d+)\s*:\s*(\d+)/);
+if (ratioM && !qL.includes("skala")) {
+ const a = Math.min(+ratioM[1], 8), b = Math.min(+ratioM[2], 8);
+ if (a >= 1 && b >= 1) return { type: "ratio", a, b, caption: `Perwakilan Nisbah ${ratioM[1]} : ${ratioM[2]}` };
+}
+
+// Tajuk 8: Carta Pai & Kebolehjadian
+if (qL.includes("carta pai") || qL.includes("sudut sektor")) {
+ return {
+   type: "pie",
+   slices: [
+     { label: "180° (1/2)", short: "180°", deg: 180 },
+     { label: "90° (1/4)", short: "90°", deg: 90 },
+     { label: "45° (1/8)", short: "45°", deg: 45 },
+     { label: "45° (1/8)", short: "45°", deg: 45 }
+   ],
+   caption: "Rajah Rujukan Sudut Carta Pai (360°)"
+ };
+}
+if (qL.includes("kebolehjadian") || qL.includes("mustahil") || qL.includes("pasti") || qL.includes("dadu")) {
+ return {
+   type: "bar_model",
+   topLabel: "Skala Kebolehjadian: Mustahil (0%) → Pasti (100%)",
+   part1: "Tidak Mungkin: Mustahil",
+   part2: "Mungkin: Kecil | Sama | Besar | Pasti",
+   splitPct: 35,
+   formula: "Bandingkan peluang berlaku vs tidak berlaku",
+   caption: "Rajah Skala Kebolehjadian"
+ };
+}
+
+// Default Model Bar untuk Tajuk 1, 2, 3, 5 & Data
+return {
+ type: "bar_model",
+ topLabel: "Kenal Pasti Maklumat Diberi dalam Soalan",
+ part1: "Langkah 1: Samakan unit / nilai",
+ part2: "Langkah 2: Kira nilai yang dicari (?)",
+ splitPct: 50,
+ formula: "Gunakan kaedah bentuk lazim / unitari / perbandingan",
+ caption: "Rajah Panduan Penyelesaian Masalah"
+};
 }
