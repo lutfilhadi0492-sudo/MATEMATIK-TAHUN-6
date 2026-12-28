@@ -21,7 +21,10 @@
       <div class="exam-controls">
         <div class="control-top-row">
           <label for="chapterSelect">Pilih Tajuk:</label>
-          <button id="soundToggleBtn" class="sound-btn" type="button">🔊 Bunyi: ON</button>
+          <div class="header-btns">
+            <button id="sifirToggleBtn" class="sifir-btn" type="button">✖️ Sifir 1–12</button>
+            <button id="soundToggleBtn" class="sound-btn" type="button">🔊 Bunyi: ON</button>
+          </div>
         </div>
         <select id="chapterSelect"></select>
       </div>
@@ -39,8 +42,22 @@
     <main id="cardArea" class="exam-paper"></main>
   </div>
 
+  <!-- Pop-up Carta Sifir 1 - 12 -->
+  <div id="sifirModal" class="modal-overlay hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>📊 Carta Sifir Darab (1 hingga 12)</h3>
+        <button id="closeSifirBtn" class="close-modal-btn" type="button">✖ Tutup</button>
+      </div>
+      <div id="sifirGridContainer" class="sifir-grid"></div>
+    </div>
+  </div>
+
   <script src="visuals.js"></script>
   <script src="chapters.js"></script>
   <script src="game.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+  </script>
 </body>
 </html>
