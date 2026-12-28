@@ -420,8 +420,7 @@ const CHAPTERS = [
         explanation: "3 200 000 - 1 800 000 = 1 400 000. Kemudian 1 400 000 + 650 000 = 2 050 000."
       }
     ]
-  },
-];
+   },
   {
     id: "t6_bab2",
     title: "Tajuk 2: Pecahan, Perpuluhan dan Peratus",
@@ -796,7 +795,6 @@ const CHAPTERS = [
       }
     ]
   },
-];
   {
     id: "t6_bab3",
     title: "Tajuk 3: Wang (Perniagaan & Celik Kewangan)",
@@ -1177,7 +1175,6 @@ const CHAPTERS = [
       }
     ]
   },
-];
   {
     id: "t6_bab4",
     title: "Tajuk 4: Masa dan Waktu (Zon Masa Dunia)",
@@ -1579,7 +1576,6 @@ const CHAPTERS = [
       }
     ]
   },
-];
   {
     id: "t6_bab5",
     title: "Tajuk 5: Ukuran dan Sukatan (Kaedah Unitari)",
@@ -1936,7 +1932,6 @@ const CHAPTERS = [
       }
     ]
   },
-];
   {
     id: "t6_bab6",
     title: "Tajuk 6: Ruang (Poligon Sekata & Bulatan)",
@@ -2288,7 +2283,6 @@ const CHAPTERS = [
       }
     ]
   },
-];
   {
     id: "t6_bab7",
     title: "Tajuk 7: Koordinat, Nisbah dan Kadaran",
