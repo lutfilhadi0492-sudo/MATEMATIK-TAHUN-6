@@ -2665,6 +2665,403 @@ const CHAPTERS = [
         explanation: "Jumlah = 5 + 4 = 9 bahagian = 36 → 1 bahagian = 4. Lelaki = 5 × 4 = 20 orang."
       }
     ]
+  },
+];
+  {
+    id: "t6_bab8",
+    title: "Tajuk 8: Pengurusan Data dan Kebolehjadian",
+    guided: [
+      {
+        sp: "8.1.1",
+        visual: {
+          type: "pie",
+          slices: [
+            { label: "Bas (40%)", short: "40%", pct: 40 },
+            { label: "Kereta (30%)", short: "30%", pct: 30 },
+            { label: "Basikal (20%)", short: "20%", pct: 20 },
+            { label: "Jalan Kaki (10%)", short: "10%", pct: 10 }
+          ],
+          caption: "Nota Bergambar 1: Carta Pai Cara Murid ke Sekolah (Jumlah = 200 orang)"
+        },
+        question: "Carta pai di atas menunjukkan cara 200 orang murid datang ke sekolah. Berapakah bilangan murid yang menaiki BAS?",
+        steps: [
+          "Lihat petunjuk pada carta pai: Bas mewakili 40% daripada keseluruhan bulatan (100%).",
+          "Darabkan peratusan dengan jumlah murid: 40% × 200.",
+          "(40/100) × 200 = 40 × 2 = 80 orang murid."
+        ],
+        options: ["40 orang", "60 orang", "80 orang", "100 orang"],
+        answer: 2,
+        explanation: "40% × 200 = 80 orang murid."
+      },
+      {
+        sp: "8.1.1",
+        visual: {
+          type: "pie",
+          slices: [
+            { label: "Merah (35%)", short: "35%", pct: 35 },
+            { label: "Biru (25%)", short: "25%", pct: 25 },
+            { label: "Hijau (25%)", short: "25%", pct: 25 },
+            { label: "Kuning (?%)", short: "?%", pct: 15 }
+          ],
+          caption: "Nota Bergambar 2: Mencari Peratusan Bahagian yang Tidak Dinyatakan (Jumlah = 100%)"
+        },
+        question: "Carta pai menunjukkan rumah sukan 120 orang murid: Merah (35%), Biru (25%), Hijau (25%) dan selebihnya Kuning. Hitung bilangan murid Rumah Kuning.",
+        steps: [
+          "Satu bulatan penuh carta pai bersamaan 100%.",
+          "Cari peratus Rumah Kuning: 100% - (35% + 25% + 25%) = 100% - 85% = 15%.",
+          "Hitung bilangan murid: 15% × 120 = (15/100) × 120 = 18 orang."
+        ],
+        options: ["15 orang", "18 orang", "20 orang", "24 orang"],
+        answer: 1,
+        explanation: "Peratus Kuning = 15%. Bilangan murid = 15% × 120 = 18 orang."
+      },
+      {
+        sp: "8.1.1",
+        visual: {
+          type: "pie",
+          slices: [
+            { label: "Nasi Lemak (50%)", short: "180°", pct: 50 },
+            { label: "Mi Goreng (25%)", short: "90°", pct: 25 },
+            { label: "Roti Canai (25%)", short: "90°", pct: 25 }
+          ],
+          caption: "Nota Bergambar 3: Sudut Sektor pada Carta Pai (Bulatan Penuh = 360°)"
+        },
+        question: "Satu bulatan penuh carta pai mempunyai sudut 360°. Jika sektor Mi Goreng mewakili 1/4 daripada bulatan (25%), berapakah sudut sektornya?",
+        steps: [
+          "Sudut satu bulatan penuh ialah 360°.",
+          "1/4 daripada 360° = 360° ÷ 4 = 90° (sudut tegak).",
+          "Manakala separuh bulatan (50%) = 180°."
+        ],
+        options: ["45°", "90°", "120°", "180°"],
+        answer: 1,
+        explanation: "25% (1/4) daripada 360° = 90°."
+      },
+      {
+        sp: "8.1.1",
+        visual: {
+          type: "bar",
+          items: [
+            { label: "Isnin", val: 30 },
+            { label: "Selasa", val: 45 },
+            { label: "Rabu", val: 25 },
+            { label: "Khamis", val: 50 }
+          ],
+          caption: "Nota Bergambar 4: Carta Palang Jualan Buku Latihan"
+        },
+        question: "Berdasarkan carta palang di atas, hitung BEZA antara jualan buku pada hari Khamis dengan hari Rabu.",
+        steps: [
+          "Baca nilai palang tertinggi (Khamis) = 50 buah.",
+          "Baca nilai palang terendah (Rabu) = 25 buah.",
+          "Beza = 50 - 25 = 25 buah buku."
+        ],
+        options: ["15 buah", "20 buah", "25 buah", "30 buah"],
+        answer: 2,
+        explanation: "50 - 25 = 25 buah buku."
+      },
+      {
+        sp: "8.1.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Min (Purata) = Jumlah Semua Nilai ÷ Bilangan Data",
+          part1: "Data: 12, 15, 18, 15 → Jumlah = 60",
+          part2: "Min = 60 ÷ 4 = 15",
+          splitPct: 55,
+          formula: "Mod = Paling kerap | Median = Nilai tengah (susun menaik) | Min = Purata",
+          caption: "Nota Bergambar 5: Rumus Mod, Median, Min dan Julat"
+        },
+        question: "Diberi set data markah kuiz: 12, 15, 18, 15. Hitung nilai MIN (purata) bagi data tersebut.",
+        steps: [
+          "Jumlahkan semua nilai data: 12 + 15 + 18 + 15 = 60.",
+          "Bahagikan dengan bilangan data (4 nombor): 60 ÷ 4 = 15.",
+          "Nilai Min = 15 (dan Mod juga 15 kerana muncul 2 kali)."
+        ],
+        options: ["14", "15", "16", "18"],
+        answer: 1,
+        explanation: "Min = (12 + 15 + 18 + 15) ÷ 4 = 60 ÷ 4 = 15."
+      },
+      {
+        sp: "8.2.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Skala Kebolehjadian: Pasti → Kemungkinan Besar → Sama Kemungkinan → Kemungkinan Kecil → Mustahil",
+          part1: "Mustahil (0%): Tidak mungkin berlaku",
+          part2: "Pasti (100%): Tetap akan berlaku",
+          splitPct: 50,
+          formula: "5 Tahap Kebolehjadian dalam Matematik Tahun 6",
+          caption: "Nota Bergambar 6: Lima Tahap Kebolehjadian Suatu Peristiwa"
+        },
+        question: "Sebuah kotak hanya mengandungi 10 biji guli MERAH. Apakah kebolehjadian mengambil sebiji guli BIRU dari kotak itu?",
+        steps: [
+          "Kotak itu hanya ada guli merah dan langsung tiada guli biru.",
+          "Peristiwa mendapat guli biru tidak mungkin berlaku sama sekali.",
+          "Maka, kebolehjadiannya ialah MUSTAHIL."
+        ],
+        options: [
+          "Pasti",
+          "Kemungkinan besar",
+          "Kemungkinan kecil",
+          "Mustahil"
+        ],
+        answer: 3,
+        explanation: "Tiada guli biru di dalam kotak, maka peristiwa itu Mustahil berlaku."
+      },
+      {
+        sp: "8.2.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "1 Tahun = 12 Bulan (Januari hingga Disember)",
+          part1: "Selepas bulan Mac ialah bulan April",
+          part2: "Kebenaran fakta = 100% berlaku",
+          splitPct: 50,
+          formula: "Peristiwa yang sentiasa benar = PASTI",
+          caption: "Nota Bergambar 7: Kebolehjadian 'Pasti'"
+        },
+        question: "Apakah kebolehjadian bahawa bulan selepas bulan Julai ialah bulan Ogos?",
+        steps: [
+          "Dalam kalendar, selepas bulan Julai sentiasa bulan Ogos.",
+          "Peristiwa ini 100% benar dan tidak akan berubah.",
+          "Maka, kebolehjadiannya ialah PASTI."
+        ],
+        options: [
+          "Mustahil",
+          "Kemungkinan kecil",
+          "Sama kemungkinan",
+          "Pasti"
+        ],
+        answer: 3,
+        explanation: "Selepas Julai sentiasa Ogos, maka peristiwa ini Pasti berlaku."
+      },
+      {
+        sp: "8.2.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Lambungan Duit Syiling Adil (2 Permukaan: Kepala & Bunga)",
+          part1: "Kepala (1 peluang = 50%)",
+          part2: "Bunga (1 peluang = 50%)",
+          splitPct: 50,
+          formula: "Bilangan peluang sama banyak (50% vs 50%) = SAMA KEMUNGKINAN",
+          caption: "Nota Bergambar 8: Kebolehjadian 'Sama Kemungkinan'"
+        },
+        question: "Sekeping duit syiling adil dilambung sekali. Apakah kebolehjadian untuk mendapat permukaan 'Kepala'?",
+        steps: [
+          "Duit syiling mempunyai 2 permukaan sahaja: Kepala dan Bunga.",
+          "Peluang mendapat Kepala (1) adalah sama dengan peluang mendapat Bunga (1).",
+          "Maka, kebolehjadiannya ialah SAMA KEMUNGKINAN."
+        ],
+        options: [
+          "Pasti",
+          "Kemungkinan besar",
+          "Sama kemungkinan",
+          "Kemungkinan kecil"
+        ],
+        answer: 2,
+        explanation: "Kedua-dua permukaan mempunyai peluang yang sama rata (1 daripada 2), iaitu Sama Kemungkinan."
+      },
+      {
+        sp: "8.2.1",
+        visual: {
+          type: "bar_model",
+          topLabel: "Jumlah Bola dalam Beg = 10 biji (8 Merah, 2 Kuning)",
+          part1: "Bola Merah: 8 biji (Majoriti / Lebih banyak)",
+          part2: "Bola Kuning: 2 biji (Minoriti)",
+          splitPct: 80,
+          formula: "Bilangan jauh lebih banyak (tetapi bukan semua) = KEMUNGKINAN BESAR",
+          caption: "Nota Bergambar 9: Kebolehjadian 'Kemungkinan Besar'"
+        },
+        question: "Sebuah beg mengandungi 8 biji bola merah dan 2 biji bola kuning. Apakah kebolehjadian mengeluarkan sebiji bola MERAH secara rawak?",
+        steps: [
+          "Bilangan bola merah (8) jauh lebih banyak daripada bola kuning (2).",
+          "Namun ia bukan 'Pasti' kerana masih ada 2 biji bola kuning.",
+          "Maka, kebolehjadiannya ialah KEMUNGKINAN BESAR."
+        ],
+        options: [
+          "Pasti",
+          "Kemungkinan besar",
+          "Sama kemungkinan",
+          "Kemungkinan kecil"
+        ],
+        answer: 1,
+        explanation: "Bola merah lebih banyak (8 daripada 10), tetapi masih ada bola kuning, jadi Kemungkinan Besar."
+      },
+      {
+        sp: "8.3.1",
+        visual: {
+          type: "pie",
+          slices: [
+            { label: "Sains (45%)", short: "45%", pct: 45 },
+            { label: "Matematik (30%)", short: "30%", pct: 30 },
+            { label: "Bahasa Melayu (15%)", short: "15%", pct: 15 },
+            { label: "Sejarah (10%)", short: "10%", pct: 10 }
+          ],
+          caption: "Nota Bergambar 10: Penyelesaian Masalah Carta Pai (Jumlah = 80 murid)"
+        },
+        question: "Carta pai menunjukkan subjek kegemaran 80 orang murid. Hitung BEZA bilangan murid yang meminati Sains (45%) dengan Sejarah (10%).",
+        steps: [
+          "Cari beza peratus dahulu: 45% - 10% = 35%.",
+          "Darabkan 35% dengan jumlah murid (80): (35/100) × 80.",
+          "35 × 0.8 = 28 orang murid."
+        ],
+        options: ["24 orang", "28 orang", "32 orang", "36 orang"],
+        answer: 1,
+        explanation: "Beza peratus = 35%. 35% × 80 = 28 orang murid."
+      }
+    ],
+    quiz: [
+      {
+        visual: {
+          type: "pie",
+          slices: [
+            { label: "Epal (50%)", short: "50%", pct: 50 },
+            { label: "Oren (25%)", short: "25%", pct: 25 },
+            { label: "Mangga (15%)", short: "15%", pct: 15 },
+            { label: "Pisang (10%)", short: "10%", pct: 10 }
+          ],
+          caption: "Rajah 1 (Jumlah Buah = 160 biji)"
+        },
+        question: "Berdasarkan Carta Pai Rajah 1 (jumlah 160 biji buah), berapakah bilangan buah OREN?",
+        options: ["25 biji", "40 biji", "50 biji", "80 biji"],
+        answer: 1,
+        explanation: "25% × 160 = 40 biji buah oren."
+      },
+      {
+        question: "Dalam satu carta pai, sektor A ialah 35%, sektor B ialah 40%, dan selebihnya ialah sektor C. Berapakah peratusan sektor C?",
+        options: ["15%", "20%", "25%", "30%"],
+        answer: 2,
+        explanation: "100% - (35% + 40%) = 25%."
+      },
+      {
+        question: "Berapakah sudut sektor bagi bahagian yang mewakili 50% dalam sebuah carta pai?",
+        options: ["90°", "120°", "180°", "360°"],
+        answer: 2,
+        explanation: "50% (separuh bulatan) = 180°."
+      },
+      {
+        visual: {
+          type: "bar",
+          items: [
+            { label: "Merah", val: 40 },
+            { label: "Biru", val: 55 },
+            { label: "Hijau", val: 35 },
+            { label: "Kuning", val: 50 }
+          ],
+          caption: "Rajah 2: Mata Rumah Sukan"
+        },
+        question: "Berdasarkan carta palang dalam Rajah 2, hitung jumlah mata bagi keempat-empat rumah sukan itu.",
+        options: ["160", "170", "180", "190"],
+        answer: 2,
+        explanation: "40 + 55 + 35 + 50 = 180."
+      },
+      {
+        question: "Cari MOD bagi set data berikut: 6, 8, 9, 8, 7, 8, 10.",
+        options: ["7", "8", "9", "10"],
+        answer: 1,
+        explanation: "Mod ialah nilai paling kerap muncul, iaitu 8 (muncul 3 kali)."
+      },
+      {
+        question: "Tentukan MEDIAN bagi set nombor: 14, 10, 19, 12, 16.",
+        options: ["12", "14", "16", "19"],
+        answer: 1,
+        explanation: "Susun menaik: 10, 12, 14, 16, 19. Nilai tengah ialah 14."
+      },
+      {
+        question: "Hitung JULAT bagi markah berikut: 65, 82, 54, 90, 73.",
+        options: ["28", "36", "44", "90"],
+        answer: 1,
+        explanation: "Julat = Nilai maksimum (90) - Nilai minimum (54) = 36."
+      },
+      {
+        question: "Hitung MIN bagi wang saku 5 orang murid: RM4, RM6, RM5, RM8, RM7.",
+        options: ["RM5", "RM6", "RM7", "RM30"],
+        answer: 1,
+        explanation: "Min = (4 + 6 + 5 + 8 + 7) ÷ 5 = 30 ÷ 5 = RM6."
+      },
+      {
+        question: "Apakah kebolehjadian bahawa ikan dapat hidup di darat tanpa air selama sebulan?",
+        options: ["Pasti", "Kemungkinan besar", "Kemungkinan kecil", "Mustahil"],
+        answer: 3,
+        explanation: "Peristiwa ini tidak mungkin berlaku, maka Mustahil."
+      },
+      {
+        question: "Apakah kebolehjadian bahawa hari selepas hari Jumaat ialah hari Sabtu?",
+        options: ["Mustahil", "Kemungkinan kecil", "Sama kemungkinan", "Pasti"],
+        answer: 3,
+        explanation: "Selepas Jumaat sentiasa Sabtu, maka Pasti."
+      },
+      {
+        question: "Sebiji dadu adil enam muka dilambung sekali. Apakah kebolehjadian mendapat nombor ganjil (1, 3, atau 5)?",
+        options: ["Mustahil", "Kemungkinan kecil", "Sama kemungkinan", "Pasti"],
+        answer: 2,
+        explanation: "Ada 3 nombor ganjil (1, 3, 5) dan 3 nombor genap (2, 4, 6), maka peluangnya Sama Kemungkinan."
+      },
+      {
+        question: "Di dalam sebuah kotak terdapat 1 biji pen biru dan 19 biji pen hitam. Apakah kebolehjadian mengambil pen BIRU secara rawak?",
+        options: ["Mustahil", "Kemungkinan kecil", "Kemungkinan besar", "Pasti"],
+        answer: 1,
+        explanation: "Pen biru hanya 1 daripada 20 batang (sangat sedikit), maka Kemungkinan Kecil."
+      },
+      {
+        question: "Sebuah bakul ada 15 biji mangga manis dan 2 biji mangga masam. Apakah kebolehjadian mengambil sebiji mangga MANIS?",
+        options: ["Pasti", "Kemungkinan besar", "Sama kemungkinan", "Kemungkinan kecil"],
+        answer: 1,
+        explanation: "Mangga manis jauh lebih banyak (15 daripada 17), maka Kemungkinan Besar."
+      },
+      {
+        visual: {
+          type: "pie",
+          slices: [
+            { label: "Simpanan (30%)", short: "30%", pct: 30 },
+            { label: "Makanan (45%)", short: "45%", pct: 45 },
+            { label: "Buku (25%)", short: "25%", pct: 25 }
+          ],
+          caption: "Rajah 3: Perbelanjaan Bulanan (Jumlah = RM400)"
+        },
+        question: "Berdasarkan Carta Pai Rajah 3 (jumlah wang RM400), berapakah wang yang disimpan oleh Aisyah?",
+        options: ["RM100", "RM120", "RM150", "RM180"],
+        answer: 1,
+        explanation: "Simpanan = 30% × RM400 = RM120."
+      },
+      {
+        question: "Min bagi 4 nombor ialah 15. Jika tiga daripada nombor itu ialah 12, 14, dan 16, cari nombor yang keempat.",
+        options: ["15", "16", "18", "20"],
+        answer: 2,
+        explanation: "Jumlah 4 nombor = 4 × 15 = 60. Nombor keempat = 60 - (12 + 14 + 16) = 60 - 42 = 18."
+      },
+      {
+        question: "Dalam satu ujian, 25% daripada 80 orang murid mendapat gred A. Berapakah bilangan murid yang TIDAK mendapat gred A?",
+        options: ["20 orang", "40 orang", "60 orang", "75 orang"],
+        answer: 2,
+        explanation: "75% tidak mendapat gred A: 75% × 80 = 60 orang murid."
+      },
+      {
+        question: "Sebuah bekas mempunyai 6 guli merah, 6 guli hijau dan 6 guli kuning. Apakah kebolehjadian mengambil guli ungu?",
+        options: ["Mustahil", "Kemungkinan kecil", "Sama kemungkinan", "Pasti"],
+        answer: 0,
+        explanation: "Tiada guli ungu di dalam bekas, maka Mustahil."
+      },
+      {
+        question: "Jualan nasi lemak selama 4 hari ialah 45, 50, 55, dan 70 bungkus. Hitung min jualan sehari.",
+        options: ["50 bungkus", "52 bungkus", "55 bungkus", "60 bungkus"],
+        answer: 2,
+        explanation: "(45 + 50 + 55 + 70) ÷ 4 = 220 ÷ 4 = 55 bungkus."
+      },
+      {
+        question: "Satu sektor dalam carta pai mewakili 20% daripada 250 orang pelawat. Hitung bilangan pelawat bagi sektor itu.",
+        options: ["25 orang", "40 orang", "50 orang", "60 orang"],
+        answer: 2,
+        explanation: "20% × 250 = 50 orang pelawat."
+      },
+      {
+        question: "Manakah antara peristiwa berikut mempunyai kebolehjadian 'Kemungkinan Kecil'?",
+        options: [
+          "Matahari terbit di sebelah barat",
+          "Memilih huruf vokal daripada perkataan 'MATEMATIK' secara rawak",
+          "Memilih nombor 6 apabila melambung sebiji dadu sekali",
+          "Air mendidih pada suhu 100°C"
+        ],
+        answer: 2,
+        explanation: "Peluang mendapat nombor 6 pada dadu hanya 1 daripada 6 (1/6), iaitu Kemungkinan Kecil."
+      }
+    ]
   }
 ];
 
