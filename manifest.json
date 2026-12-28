@@ -1,6 +1,7 @@
 {
   "name": "Kertas Latihan & UASA Matematik Tahun 6",
   "short_name": "Matematik Thn 6",
+  "description": "Aplikasi latihan interaktif dan kuiz format UASA Matematik Tahun 6 KSSR Semakan lengkap dengan nota bergambar dan carta sifir.",
   "start_url": "/MATEMATIK-TAHUN-6/",
   "scope": "/MATEMATIK-TAHUN-6/",
   "display": "standalone",
@@ -9,10 +10,16 @@
   "orientation": "portrait",
   "icons": [
     {
-      "src": "icon-512.png",
+      "src": "https://github.io",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "https://github.io",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "maskable"
     }
   ]
 }
